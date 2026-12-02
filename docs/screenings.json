@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:58:09.576830+03:00",
+  "generated_at": "2026-12-02T06:17:33.491778+03:00",
   "window_start": "2026-12-02",
   "window_end": "2026-12-08",
   "statuses": [
@@ -7,85 +7,85 @@
       "venue": "domkino",
       "ok": true,
       "count": 66,
-      "fetched_at": "2026-12-02T02:58:23.639547+03:00",
+      "fetched_at": "2026-12-02T06:17:45.082246+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 14.063
+      "seconds": 11.59
     },
     {
       "venue": "rodina",
       "ok": true,
       "count": 83,
-      "fetched_at": "2026-12-02T02:58:55.570193+03:00",
+      "fetched_at": "2026-12-02T06:18:24.771193+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
-      "requests": 20,
-      "seconds": 31.931
+      "requests": 26,
+      "seconds": 39.689
     },
     {
       "venue": "avrora",
       "ok": true,
       "count": 52,
-      "fetched_at": "2026-12-02T02:59:02.686578+03:00",
+      "fetched_at": "2026-12-02T06:18:31.061358+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 7.116
+      "seconds": 6.29
     },
     {
       "venue": "poravkino",
       "ok": true,
       "count": 56,
-      "fetched_at": "2026-12-02T02:59:08.403976+03:00",
+      "fetched_at": "2026-12-02T06:18:36.689898+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 5.717
+      "seconds": 5.629
     },
     {
       "venue": "lenfilm",
       "ok": true,
       "count": 24,
-      "fetched_at": "2026-12-02T02:59:15.438856+03:00",
+      "fetched_at": "2026-12-02T06:18:43.592477+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 9,
-      "seconds": 7.035
+      "seconds": 6.903
     },
     {
       "venue": "outcinema",
       "ok": true,
       "count": 14,
-      "fetched_at": "2026-12-02T02:59:15.782046+03:00",
+      "fetched_at": "2026-12-02T06:18:44.222660+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 1,
-      "seconds": 0.343
+      "seconds": 0.63
     },
     {
       "venue": "mirage",
       "ok": true,
       "count": 185,
-      "fetched_at": "2026-12-02T02:59:24.580981+03:00",
+      "fetched_at": "2026-12-02T06:18:52.348792+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 8.799
+      "seconds": 8.126
     }
   ],
   "screenings": [
@@ -280,31 +280,56 @@
     },
     {
       "venue": "rodina",
-      "source_id": "2d2deb6f7d28",
+      "source_id": "f7bbc52e378b",
       "title": "Дворняшка",
       "start": "2026-12-02T10:20:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 1 зал",
+      "price_min": 200,
+      "price_max": 200,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/dvornyashka-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "6+",
+        "duration_min": 85,
+        "synopsis": "Наш дворовый пёс совсем не похож на роскошных собак, участвующих в самых престижных выставках. Он не грезит большими победами и не ждёт признания: его главная мечта — обрести семью, которая примет его таким, какой он есть. В поисках дома он отправляется на большое соревнование, где ему предстоит потеснить местных…",
+        "director": "Янис Белаид, Жереми Дегрюсон",
+        "genres": [
+          "мультфильм",
+          "комедия",
+          "приключения",
+          "семейный"
+        ],
+        "country": "Бельгия, Франция"
+      }
     },
     {
       "venue": "rodina",
-      "source_id": "0e73f4787ba5",
+      "source_id": "07f4555be241",
       "title": "Колотун и волшебное королевство",
       "start": "2026-12-02T10:25:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Большой зал",
+      "price_min": 250,
+      "price_max": 250,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/kolotun-i-volshebnoe-korolevstvo-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "6+",
+        "duration_min": 116,
+        "synopsis": "Ссора в машине, случайный сугроб — и вот мама, папа и сын Снегиревы уже не в пробке по дороге на новогодний праздник, а в волшебном королевстве. Они нечаянно выпускают из заточения злого мага Колотуна, а с магами, особенно злыми, шутки плохи. Теперь, чтобы вернуться домой и спасти оба мира, Снегиревым предстоит…",
+        "director": "Олег Гусев",
+        "genres": [
+          "фэнтези",
+          "приключения",
+          "семейный"
+        ],
+        "country": "Пушкинская карта, Россия"
+      }
     },
     {
       "venue": "poravkino",
@@ -334,17 +359,29 @@
     },
     {
       "venue": "rodina",
-      "source_id": "2854d72fdc6f",
+      "source_id": "a9dfb9c6a7a6",
       "title": "Александр I",
       "start": "2026-12-02T10:30:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 2 зал",
+      "price_min": 200,
+      "price_max": 200,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/aleksandr-i-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "12+",
+        "duration_min": 101,
+        "synopsis": "Екатерина II всегда знала, что ее преемником станет не сын Павел, а любимый внук Александр. С самых ранних лет его воспитывали как будущего правителя — в жесткой дисциплине и с блестящим образованием. Став наконец императором, Александр был намерен продолжить реформы своих предшественников — отменить крепостное право…",
+        "director": "Морад Абдель-Фаттах",
+        "genres": [
+          "история",
+          "биография",
+          "драма"
+        ],
+        "country": "Пушкинская карта, Россия"
+      }
     },
     {
       "venue": "avrora",
@@ -667,17 +704,27 @@
     },
     {
       "venue": "rodina",
-      "source_id": "f180f2deb42c",
+      "source_id": "ec9782718ef7",
       "title": "Лес. Хранитель жизни",
       "start": "2026-12-02T12:00:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 1 зал",
+      "price_min": 250,
+      "price_max": 250,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/les-hranitel-zhizni-2025",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2025,
+        "age": "6+",
+        "duration_min": 70,
+        "synopsis": "Рассказ о первозданных лесах — мире тонких взаимосвязей, которые формировались тысячи лет. Здесь растут кедры, ели, пихты, а на европейском континенте массивы таких лесов сохранились только на севере России.",
+        "director": "Ирина Шапман, Владислав Гришин",
+        "genres": [
+          "документальный"
+        ],
+        "country": "Пушкинская карта, Россия"
+      }
     },
     {
       "venue": "mirage",
@@ -751,17 +798,29 @@
     },
     {
       "venue": "rodina",
-      "source_id": "412f11d1898c",
+      "source_id": "87ae5ab04de4",
       "title": "Голодные игры: Рассвет Жатвы",
       "start": "2026-12-02T12:30:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 2 зал",
+      "price_min": 250,
+      "price_max": 250,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/golodnye-igry-rassvet-zhatvy-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 158,
+        "synopsis": "Молодой Хеймитч Эбернети из 12-го дистрикта участвует в легендарных 50-х Голодных играх. Но шансов уцелеть у него немного — в последний раз трибут из его района побеждал на играх сорок лет назад.",
+        "director": "Фрэнсис Лоуренс",
+        "genres": [
+          "приключения",
+          "триллер",
+          "фантастика"
+        ],
+        "country": "США"
+      }
     },
     {
       "venue": "poravkino",
@@ -792,17 +851,28 @@
     },
     {
       "venue": "rodina",
-      "source_id": "9fd04f0708ca",
+      "source_id": "596d70cf9a41",
       "title": "Увидеть всё",
       "start": "2026-12-02T12:40:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Большой зал",
+      "price_min": 300,
+      "price_max": 300,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/uvidet-vsyo-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 174,
+        "synopsis": "Элизабет Холмс была одной из самых молодых миллиардерш мира, пока её компания не оказалась в центре крупнейшего мошеннического скандала в истории Кремниевой долины. Потеряв всё своё состояние и получив тюремный срок, за месяц до заключения она приглашает в свой дом съёмочную группу во главе с комиком-авангардистом. Но…",
+        "director": "Нэйтан Филдер, Ланс Оппенгейм",
+        "genres": [
+          "документальный",
+          "биография"
+        ],
+        "country": "США"
+      }
     },
     {
       "venue": "avrora",
@@ -854,7 +924,7 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 180,
+        "free_places": 178,
         "online_sale": true
       }
     },
@@ -937,17 +1007,29 @@
     },
     {
       "venue": "rodina",
-      "source_id": "dff490aa367b",
+      "source_id": "ad5f3942e091",
       "title": "Александр I",
       "start": "2026-12-02T13:25:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 1 зал",
+      "price_min": 250,
+      "price_max": 250,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/aleksandr-i-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "12+",
+        "duration_min": 101,
+        "synopsis": "Екатерина II всегда знала, что ее преемником станет не сын Павел, а любимый внук Александр. С самых ранних лет его воспитывали как будущего правителя — в жесткой дисциплине и с блестящим образованием. Став наконец императором, Александр был намерен продолжить реформы своих предшественников — отменить крепостное право…",
+        "director": "Морад Абдель-Фаттах",
+        "genres": [
+          "история",
+          "биография",
+          "драма"
+        ],
+        "country": "Пушкинская карта, Россия"
+      }
     },
     {
       "venue": "avrora",
@@ -1350,17 +1432,30 @@
     },
     {
       "venue": "rodina",
-      "source_id": "9d8c6d579d5b",
+      "source_id": "450a59d07d81",
       "title": "Дворняшка",
       "start": "2026-12-02T15:25:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 2 зал",
+      "price_min": 250,
+      "price_max": 250,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/dvornyashka-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "6+",
+        "duration_min": 85,
+        "synopsis": "Наш дворовый пёс совсем не похож на роскошных собак, участвующих в самых престижных выставках. Он не грезит большими победами и не ждёт признания: его главная мечта — обрести семью, которая примет его таким, какой он есть. В поисках дома он отправляется на большое соревнование, где ему предстоит потеснить местных…",
+        "director": "Янис Белаид, Жереми Дегрюсон",
+        "genres": [
+          "мультфильм",
+          "комедия",
+          "приключения",
+          "семейный"
+        ],
+        "country": "Бельгия, Франция"
+      }
     },
     {
       "venue": "avrora",
@@ -1391,17 +1486,28 @@
     },
     {
       "venue": "rodina",
-      "source_id": "3191f1bae5d4",
+      "source_id": "1f12a2255dc5",
       "title": "Увидеть всё (версия с субтитрами)",
       "start": "2026-12-02T15:30:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 1 зал",
+      "price_min": 300,
+      "price_max": 300,
       "language": "SUB",
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/uvidet-vsyo-versiya-s-subtitrami-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 174,
+        "synopsis": "Элизабет Холмс была одной из самых молодых миллиардерш мира, пока её компания не оказалась в центре крупнейшего мошеннического скандала в истории Кремниевой долины. Потеряв всё своё состояние и получив тюремный срок, за месяц до заключения она приглашает в свой дом съёмочную группу во главе с комиком-авангардистом. Но…",
+        "director": "Нэйтан Филдер, Лэнс Оппенгейм",
+        "genres": [
+          "документальный",
+          "биография"
+        ],
+        "country": "США"
+      }
     },
     {
       "venue": "poravkino",
@@ -1503,17 +1609,29 @@
     },
     {
       "venue": "rodina",
-      "source_id": "97ff6fe9af56",
+      "source_id": "1f16170ce097",
       "title": "Голодные игры: Рассвет Жатвы",
       "start": "2026-12-02T16:00:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Большой зал",
+      "price_min": 350,
+      "price_max": 350,
       "language": "SUB",
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/golodnye-igry-rassvet-zhatvy-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 158,
+        "synopsis": "Молодой Хеймитч Эбернети из 12-го дистрикта участвует в легендарных 50-х Голодных играх. Но шансов уцелеть у него немного — в последний раз трибут из его района побеждал на играх сорок лет назад.",
+        "director": "Фрэнсис Лоуренс",
+        "genres": [
+          "приключения",
+          "триллер",
+          "фантастика"
+        ],
+        "country": "США"
+      }
     },
     {
       "venue": "outcinema",
@@ -1763,17 +1881,27 @@
     },
     {
       "venue": "rodina",
-      "source_id": "86d0b42f3ca5",
+      "source_id": "5012dc22707c",
       "title": "Было не было",
       "start": "2026-12-02T17:00:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 2 зал",
+      "price_min": 300,
+      "price_max": 300,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/bylo-ne-bylo-2025",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2025,
+        "age": "18+",
+        "duration_min": 88,
+        "synopsis": "Кира сбегает на север в поисках отца. Ей известны только имя и фамилия. Петя местный, но тоже сбежал — от самого себя. Он убеждает Киру, что знает, где ее отец. У каждого из них свои вопросы к прошлому, и только один человек может дать ответы. Им придется пересечь Кольский полуостров, чтобы найти его.",
+        "director": "Тимофей Анисимов",
+        "genres": [
+          "драма"
+        ],
+        "country": "Россия"
+      }
     },
     {
       "venue": "mirage",
@@ -2147,17 +2275,29 @@
     },
     {
       "venue": "rodina",
-      "source_id": "aa7b2df05049",
+      "source_id": "05d161c61462",
       "title": "Александр I",
       "start": "2026-12-02T18:50:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 1 зал",
+      "price_min": 350,
+      "price_max": 350,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/aleksandr-i-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "12+",
+        "duration_min": 101,
+        "synopsis": "Екатерина II всегда знала, что ее преемником станет не сын Павел, а любимый внук Александр. С самых ранних лет его воспитывали как будущего правителя — в жесткой дисциплине и с блестящим образованием. Став наконец императором, Александр был намерен продолжить реформы своих предшественников — отменить крепостное право…",
+        "director": "Морад Абдель-Фаттах",
+        "genres": [
+          "история",
+          "биография",
+          "драма"
+        ],
+        "country": "Пушкинская карта, Россия"
+      }
     },
     {
       "venue": "avrora",
@@ -2181,7 +2321,7 @@
           "драма"
         ],
         "country": "Россия",
-        "free_places": 62,
+        "free_places": 61,
         "online_sale": true
       }
     },
@@ -2237,31 +2377,53 @@
     },
     {
       "venue": "rodina",
-      "source_id": "fc1342cf84c7",
+      "source_id": "de6d449edaa3",
       "title": "TheatreHD: Баден-Баден: Любовный напиток",
       "start": "2026-12-02T19:00:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 2 зал",
+      "price_min": 950,
+      "price_max": 950,
       "language": "SUB",
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/theatrehd-baden-baden-lyubovnyj-napitok-2012",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2012,
+        "age": "16+",
+        "duration_min": 135,
+        "synopsis": "Билеты на «Любовный напиток» Троицкого фестиваля в Баден-Бадене разлетелись мгновенно, а критики до сих пор вспоминают этот спектакль как одну из самых смелых и обаятельных интерпретаций доницеттиевского шедевра. Всё потому, что за режиссёрский пульт встал Роландо Вильясон – тенор, который решил, что одной лишь партии…",
+        "director": "Роландо Вильясон",
+        "genres": [
+          "комедия",
+          "мелодрама",
+          "музыка"
+        ],
+        "country": "Германия"
+      }
     },
     {
       "venue": "rodina",
-      "source_id": "17b8056f13fd",
+      "source_id": "553f352d147a",
       "title": "Великий утешитель. Эхо 28 ММФАФ",
       "start": "2026-12-02T19:00:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Большой зал",
+      "price_min": 400,
+      "price_max": 400,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/velikij-uteshitel-eho-28-mmfaf-1933",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 1933,
+        "age": "6+",
+        "duration_min": 95,
+        "synopsis": "По мотивам рассказов и биографии О. Генри. В «трёхслойном» сюжете переплетаются биография писателя, отбывающего срок в тюрьме, сюжет его новеллы о медвежатнике Джимми Валентайне и реальность читательницы Дульси, которая ждёт своего «Великого утешителя» (так О. Генри назвал Корней Чуковский). Первый звуковой…",
+        "director": "Лев Кулешов",
+        "genres": [
+          "драма"
+        ],
+        "country": "СССР, Россия"
+      }
     },
     {
       "venue": "poravkino",
@@ -2603,17 +2765,28 @@
     },
     {
       "venue": "rodina",
-      "source_id": "84d3d98b61c0",
+      "source_id": "0a96e716fad8",
       "title": "Лиля",
       "start": "2026-12-02T20:40:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Большой зал",
+      "price_min": 400,
+      "price_max": 400,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/lilya-2026",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 146,
+        "synopsis": "1915 год, Первая мировая война. В Петрограде молодой поэт-футурист Владимир Маяковский знакомится с семейной парой — Лилей и Осипом Бриками. Он читает им свою поэму «Облако в штанах», Лиля и Осип сразу и навсегда влюбляются в поэзию Маяковского, понимая, что перед ними необыкновенный талант, поэтический гений. А…",
+        "director": "Вера Сторожева",
+        "genres": [
+          "драма",
+          "мелодрама"
+        ],
+        "country": "Россия"
+      }
     },
     {
       "venue": "avrora",
@@ -2638,7 +2811,7 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 56,
+        "free_places": 55,
         "online_sale": true
       }
     },
@@ -2803,17 +2976,27 @@
     },
     {
       "venue": "rodina",
-      "source_id": "710d88653947",
+      "source_id": "796a982b1bc4",
       "title": "Любовь и ярость",
       "start": "2026-12-02T21:20:00+03:00",
-      "hall": null,
-      "price_min": null,
-      "price_max": null,
+      "hall": "Малый 2 зал",
+      "price_min": 350,
+      "price_max": 350,
       "language": null,
       "tags": [],
-      "url": null,
+      "url": "https://rodinakino.ru/events/lyubov-i-yarost-2025",
       "source_url": "https://rodinakino.ru/?date=2026/12/02",
-      "extra": {}
+      "extra": {
+        "year": 2025,
+        "age": "18+",
+        "duration_min": 103,
+        "synopsis": "Вдовец Пьетро всю жизнь посвятил дочери-подростку. Но когда он впервые за долгие годы решает устроить личную жизнь и приводит в дом новую женщину, идеальная семья превращается в поле битвы. Теперь Пьетро разрывается между отцовским инстинктом и голосом разума.",
+        "director": "Ивано Де Маттео",
+        "genres": [
+          "драма"
+        ],
+        "country": "Италия"
+      }
     },
     {
       "venue": "domkino",
@@ -9653,7 +9836,7 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 148,
+        "free_places": 147,
         "online_sale": true
       }
     },
@@ -11362,7 +11545,7 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 194,
+        "free_places": 192,
         "online_sale": true
       }
     },
