@@ -3,84 +3,84 @@
     "venue": "domkino",
     "ok": true,
     "count": 59,
-    "fetched_at": "2026-12-07T16:35:34.219361+03:00",
+    "fetched_at": "2026-12-07T18:17:52.351123+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 7,
-    "seconds": 16.259
+    "seconds": 35.26
   },
   {
     "venue": "rodina",
-    "ok": true,
+    "ok": false,
     "count": 113,
     "fetched_at": "2026-12-07T16:36:24.751595+03:00",
-    "stale": false,
+    "stale": true,
     "suspicious": false,
-    "error": null,
+    "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='rodinakino.ru', port=443): Max retries exceeded with url: /?date=2026/12/07 (Caused by ConnectTimeoutError(<HTTPSConnection(host='rodinakino.ru', port=443) at 0x7e76775651c0>, 'Connection to rodinakino.ru timed out. (connect timeout=5.0)'))",
     "warning": null,
-    "requests": 31,
-    "seconds": 50.532
+    "requests": 4,
+    "seconds": 27.998
   },
   {
     "venue": "avrora",
     "ok": true,
-    "count": 26,
-    "fetched_at": "2026-12-07T16:36:32.201956+03:00",
+    "count": 30,
+    "fetched_at": "2026-12-07T18:18:51.540424+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
-    "requests": 8,
-    "seconds": 7.45
+    "requests": 10,
+    "seconds": 31.191
   },
   {
     "venue": "poravkino",
     "ok": true,
-    "count": 125,
-    "fetched_at": "2026-12-07T16:36:38.453239+03:00",
+    "count": 123,
+    "fetched_at": "2026-12-07T18:18:58.023194+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 7,
-    "seconds": 6.251
+    "seconds": 6.483
   },
   {
     "venue": "lenfilm",
     "ok": true,
-    "count": 23,
-    "fetched_at": "2026-12-07T16:36:46.189575+03:00",
+    "count": 22,
+    "fetched_at": "2026-12-07T18:19:05.797904+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 9,
-    "seconds": 7.736
+    "seconds": 7.775
   },
   {
     "venue": "outcinema",
     "ok": true,
     "count": 21,
-    "fetched_at": "2026-12-07T16:36:46.720581+03:00",
+    "fetched_at": "2026-12-07T18:19:06.393128+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 1,
-    "seconds": 0.531
+    "seconds": 0.595
   },
   {
     "venue": "mirage",
     "ok": true,
-    "count": 103,
-    "fetched_at": "2026-12-07T16:36:56.320997+03:00",
+    "count": 99,
+    "fetched_at": "2026-12-07T18:19:20.714980+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 7,
-    "seconds": 9.6
+    "seconds": 14.322
   }
 ]
