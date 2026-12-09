@@ -1,1052 +1,94 @@
 {
-  "generated_at": "2026-12-09T06:17:25.962953+03:00",
+  "generated_at": "2026-12-09T19:52:19.464468+03:00",
   "window_start": "2026-12-09",
   "window_end": "2026-12-15",
   "statuses": [
     {
       "venue": "domkino",
       "ok": true,
-      "count": 58,
-      "fetched_at": "2026-12-09T06:17:42.376803+03:00",
+      "count": 57,
+      "fetched_at": "2026-12-09T19:52:36.311164+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 16.414
+      "seconds": 16.847
     },
     {
       "venue": "rodina",
       "ok": true,
-      "count": 92,
-      "fetched_at": "2026-12-09T06:18:32.420738+03:00",
+      "count": 79,
+      "fetched_at": "2026-12-09T19:53:17.408961+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
-      "requests": 31,
-      "seconds": 50.044
+      "requests": 27,
+      "seconds": 41.098
     },
     {
       "venue": "avrora",
       "ok": true,
-      "count": 55,
-      "fetched_at": "2026-12-09T06:18:40.596862+03:00",
+      "count": 46,
+      "fetched_at": "2026-12-09T19:53:24.640137+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 8.175
+      "seconds": 7.231
     },
     {
       "venue": "poravkino",
       "ok": true,
-      "count": 55,
-      "fetched_at": "2026-12-09T06:18:46.751244+03:00",
+      "count": 69,
+      "fetched_at": "2026-12-09T19:53:30.526260+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 6.154
+      "seconds": 5.886
     },
     {
       "venue": "lenfilm",
       "ok": true,
-      "count": 25,
-      "fetched_at": "2026-12-09T06:18:54.649342+03:00",
+      "count": 23,
+      "fetched_at": "2026-12-09T19:53:37.297299+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
-      "requests": 9,
-      "seconds": 7.898
+      "requests": 8,
+      "seconds": 6.771
     },
     {
       "venue": "outcinema",
       "ok": true,
       "count": 15,
-      "fetched_at": "2026-12-09T06:18:55.159586+03:00",
+      "fetched_at": "2026-12-09T19:53:37.835715+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 1,
-      "seconds": 0.51
+      "seconds": 0.538
     },
     {
       "venue": "mirage",
       "ok": true,
-      "count": 190,
-      "fetched_at": "2026-12-09T06:19:04.798319+03:00",
+      "count": 165,
+      "fetched_at": "2026-12-09T19:53:48.375989+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 9.639
+      "seconds": 10.54
     }
   ],
   "screenings": [
-    {
-      "venue": "poravkino",
-      "source_id": "45626",
-      "title": "Александр I",
-      "start": "2026-12-09T09:30:00+03:00",
-      "hall": "3",
-      "price_min": 150,
-      "price_max": 150,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Морад Абдель-Фаттах",
-        "original_title": "Александр I",
-        "duration_min": 115,
-        "age": 16,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45629",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T09:30:00+03:00",
-      "hall": "Премьер",
-      "price_min": 150,
-      "price_max": 150,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45628",
-      "title": "Дива",
-      "start": "2026-12-09T09:30:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 150,
-      "price_max": 150,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Анна Меликян",
-        "original_title": "Дива",
-        "duration_min": 130,
-        "age": 16,
-        "genres": [
-          "драма",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45627",
-      "title": "Мазерати",
-      "start": "2026-12-09T09:30:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 150,
-      "price_max": 150,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Роберт Мореско",
-        "original_title": "Мазерати",
-        "duration_min": 100,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45631",
-      "title": "Очень сказочные дела",
-      "start": "2026-12-09T09:30:00+03:00",
-      "hall": "1",
-      "price_min": 150,
-      "price_max": 150,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Миша Семичев, Роман Ким",
-        "original_title": "Очень сказочные дела",
-        "duration_min": 130,
-        "age": 18,
-        "genres": [
-          "комедия",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45630",
-      "title": "Плетёный муж",
-      "start": "2026-12-09T09:30:00+03:00",
-      "hall": "2",
-      "price_min": 150,
-      "price_max": 150,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания, Австралия",
-        "director": "Алекс Хьюстон Фишер, Элинор Уилсон",
-        "original_title": "Плетеный муж",
-        "duration_min": 110,
-        "age": 18,
-        "genres": [
-          "драма",
-          "комедия",
-          "мелодрама",
-          "фантастика",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45632",
-      "title": "Рождение империи",
-      "start": "2026-12-09T09:35:00+03:00",
-      "hall": "4",
-      "price_min": 150,
-      "price_max": 150,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Андрей Кравчук, Алексей Нужный",
-        "original_title": "Рождение империи",
-        "duration_min": 150,
-        "age": 12,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "aeee653d1df1",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T10:00:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 200,
-      "price_max": 200,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/golodnye-igry-rassvet-zhatvy-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 158,
-        "synopsis": "Молодой Хеймитч Эбернети из 12-го дистрикта участвует в легендарных 50-х Голодных играх. Но шансов уцелеть у него немного — в последний раз трибут из его района побеждал на играх сорок лет назад.",
-        "director": "Фрэнсис Лоуренс",
-        "genres": [
-          "приключения",
-          "триллер",
-          "фантастика"
-        ],
-        "country": "США"
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "8089c0f42c06",
-      "title": "Дива",
-      "start": "2026-12-09T10:00:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/diva-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "16+",
-        "duration_min": 125,
-        "synopsis": "Юная Майя обладает феноменальным голосом и мгновенно становится сенсацией большой сцены. Невероятный успех вызывает зависть у признанных примадонн, и вокруг певицы складывается заговор. Майя открывает обратную сторону триумфа и пытается понять, чем же на самом деле является её голос ― даром, способным изменить судьбу…",
-        "director": "Анна Меликян",
-        "genres": [
-          "драма",
-          "фэнтези"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "1b0198a5f8ad",
-      "title": "Мазерати",
-      "start": "2026-12-09T10:10:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 200,
-      "price_max": 200,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/mazerati-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 92,
-        "synopsis": "В 1914 году Альфьери Мазерати открывает свою автомастерскую, а вскоре вместе с младшими братьями Биндо и Эрнесто они создают свой первый спортивный автомобиль. Так начинается история одной из известнейших автомобильных марок — Maserati. Семейному бизнесу предстоит нелегкий путь и соперничество с такими гигантами…",
-        "director": "Роберт Мореско",
-        "genres": [
-          "драма",
-          "биография",
-          "спорт"
-        ],
-        "country": "США, Германия, Великобритания"
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45633",
-      "title": "Плетёный муж",
-      "start": "2026-12-09T10:20:00+03:00",
-      "hall": "VIP",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания, Австралия",
-        "director": "Алекс Хьюстон Фишер, Элинор Уилсон",
-        "original_title": "Плетеный муж",
-        "duration_min": 110,
-        "age": 18,
-        "genres": [
-          "драма",
-          "комедия",
-          "мелодрама",
-          "фантастика",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "6ecb3d50-1225-4137-9d11-bc3d8461adfa",
-      "title": "Дворняшка",
-      "start": "2026-12-09T10:50:00+03:00",
-      "hall": "2",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/6ecb3d50-1225-4137-9d11-bc3d8461adfa/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "приключения",
-          "мультфильм"
-        ],
-        "age": "6+",
-        "film_id": 7696
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "ac090664-1a55-4a8a-8d0a-a446e0bdfb8e",
-      "title": "Рождение империи",
-      "start": "2026-12-09T11:00:00+03:00",
-      "hall": "6",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/ac090664-1a55-4a8a-8d0a-a446e0bdfb8e/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "драма",
-          "биография",
-          "история"
-        ],
-        "age": "12+",
-        "film_id": 7643
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "af55c6cc-19c3-481e-9306-b33d6f6383cf",
-      "title": "Вершина",
-      "start": "2026-12-09T11:05:00+03:00",
-      "hall": "3",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/af55c6cc-19c3-481e-9306-b33d6f6383cf/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "драма"
-        ],
-        "age": "18+",
-        "film_id": 7703
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "23f09b21-324d-1ed3-cd72-2109bd55d6e7",
-      "title": "Мазерати",
-      "start": "2026-12-09T11:05:00+03:00",
-      "hall": "7",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/23f09b21-324d-1ed3-cd72-2109bd55d6e7/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "драма",
-          "биография",
-          "спорт"
-        ],
-        "age": "18+",
-        "price_raw": "35000 ₽",
-        "film_id": 7707
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b102c923f00005400fbe4bc",
-      "title": "Лиля",
-      "start": "2026-12-09T11:15:00+03:00",
-      "hall": "Большой",
-      "price_min": 350,
-      "price_max": 500,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-09",
-      "extra": {
-        "release_id": 26080,
-        "year": 2026,
-        "duration_min": 146,
-        "age": "18+",
-        "genres": [
-          "драма",
-          "биография"
-        ],
-        "country": "Россия",
-        "free_places": 429,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45634",
-      "title": "Александр I",
-      "start": "2026-12-09T11:25:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Морад Абдель-Фаттах",
-        "original_title": "Александр I",
-        "duration_min": 115,
-        "age": 16,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b101a133f0000bd008ada75",
-      "title": "Порох",
-      "start": "2026-12-09T11:30:00+03:00",
-      "hall": "Малый",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-09",
-      "extra": {
-        "release_id": 10086571,
-        "year": 1985,
-        "duration_min": 92,
-        "age": "12+",
-        "genres": [
-          "военная драма"
-        ],
-        "country": "СССР",
-        "free_places": 110,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "lenfilm",
-      "source_id": "6b0ebfc84000004f00f67d8d",
-      "title": "Дневник Бриджит Джонс (версия с субтитрами)",
-      "start": "2026-12-09T11:35:00+03:00",
-      "hall": "1",
-      "price_min": 250,
-      "price_max": 250,
-      "language": null,
-      "tags": [
-        "SUB"
-      ],
-      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-09",
-      "extra": {
-        "release_id": 26322,
-        "year": 2001,
-        "duration_min": 97,
-        "age": "18+",
-        "genres": [
-          "романтическая комедия"
-        ],
-        "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 188,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45635",
-      "title": "Лиля",
-      "start": "2026-12-09T11:35:00+03:00",
-      "hall": "2",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Вера Сторожева",
-        "original_title": "Лиля",
-        "duration_min": 150,
-        "age": 18,
-        "genres": [
-          "драма",
-          "мелодрама"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "973558fa-3e68-4ff9-8ef3-f94e05318cd0",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T11:40:00+03:00",
-      "hall": "1",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/973558fa-3e68-4ff9-8ef3-f94e05318cd0/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "приключения",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7662
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45636",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T11:40:00+03:00",
-      "hall": "3",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45638",
-      "title": "Гнев улья",
-      "start": "2026-12-09T11:55:00+03:00",
-      "hall": "1",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2025,
-        "country": "США, Великобритания",
-        "director": "Эндрю Паттерсон",
-        "original_title": "Гнев улья",
-        "duration_min": 140,
-        "age": 18,
-        "genres": [
-          "детектив",
-          "драма",
-          "комедия",
-          "криминал"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45637",
-      "title": "Очень сказочные дела",
-      "start": "2026-12-09T11:55:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Миша Семичев, Роман Ким",
-        "original_title": "Очень сказочные дела",
-        "duration_min": 130,
-        "age": 18,
-        "genres": [
-          "комедия",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "4b7b325de8fb",
-      "title": "Вершина",
-      "start": "2026-12-09T11:55:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/vershina-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 113,
-        "synopsis": "В лагерь альпинистов ночью прибывает человек-загадка Дмитрий Зорин, который сразу начинает раздражать всех вокруг. Никто не знает, кто он и зачем здесь, но в составе группы любителей из десяти человек ему предстоит подняться на вершину горы под присмотром трех гидов. Опытные проводники знают, что погода портится и…",
-        "director": "Юрий Быков",
-        "genres": [
-          "триллер",
-          "драма"
-        ],
-        "country": "Россия"
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "9b294a34-8302-4785-a22a-a10dab560263",
-      "title": "Скрудж",
-      "start": "2026-12-09T12:10:00+03:00",
-      "hall": "5",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/9b294a34-8302-4785-a22a-a10dab560263/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "16+",
-        "film_id": 7559
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45639",
-      "title": "Скрудж",
-      "start": "2026-12-09T12:15:00+03:00",
-      "hall": "4",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "director": "Тай Уэст",
-        "original_title": "Скрудж",
-        "duration_min": 115,
-        "age": 12,
-        "genres": [
-          "драма",
-          "комедия",
-          "триллер",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "afe72937-5b06-4ad2-b88e-655f48c58805",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T12:20:00+03:00",
-      "hall": "4",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/afe72937-5b06-4ad2-b88e-655f48c58805/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "приключения",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7662
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "01040b901276",
-      "title": "Лиля",
-      "start": "2026-12-09T12:20:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 270,
-      "price_max": 270,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/lilya-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 146,
-        "synopsis": "1915 год, Первая мировая война. В Петрограде молодой поэт-футурист Владимир Маяковский знакомится с семейной парой — Лилей и Осипом Бриками. Он читает им свою поэму «Облако в штанах», Лиля и Осип сразу и навсегда влюбляются в поэзию Маяковского, понимая, что перед ними необыкновенный талант, поэтический гений. А…",
-        "director": "Вера Сторожева",
-        "genres": [
-          "драма",
-          "мелодрама"
-        ],
-        "country": "Россия"
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45640",
-      "title": "Рокки — это я",
-      "start": "2026-12-09T12:25:00+03:00",
-      "hall": "VIP",
-      "price_min": 550,
-      "price_max": 550,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Питер Фаррелли",
-        "original_title": "Рокки – это я",
-        "duration_min": 135,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45641",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T12:35:00+03:00",
-      "hall": "Премьер",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "21b789a3-d868-442c-ac7b-2928695ca9ff",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T12:50:00+03:00",
-      "hall": "2",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/21b789a3-d868-442c-ac7b-2928695ca9ff/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "приключения",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7662
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "1fdeac6f4ca6",
-      "title": "Ледокол",
-      "start": "2026-12-09T13:00:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/ledokol-2016",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2016,
-        "age": "12+",
-        "duration_min": 124,
-        "synopsis": "Основано на реальных событиях. 1985 год. Навстречу ледоколу «Михаил Громов» движется огромный айсберг. Уходя от столкновения с ним, судно попадает в ледовый плен и оказывается в вынужденном дрейфе вблизи побережья Антарктиды.133 дня во тьме полярной ночи экипаж «Громова» пытается выбраться из ловушки. Вокруг зловещая…",
-        "director": "Николай Хомерики",
-        "genres": [
-          "фильм-катастрофа"
-        ],
-        "country": "Россия"
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "9ec51f6e-b240-fb63-1a35-864e13737bca",
-      "title": "Александр I",
-      "start": "2026-12-09T13:05:00+03:00",
-      "hall": "7",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/9ec51f6e-b240-fb63-1a35-864e13737bca/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "драма",
-          "биография",
-          "история"
-        ],
-        "age": "12+",
-        "price_raw": "40000 ₽",
-        "film_id": 7695
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b102cfc3f000055008b411d",
-      "title": "Дневник Бриджит Джонс",
-      "start": "2026-12-09T13:25:00+03:00",
-      "hall": "Малый",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-09",
-      "extra": {
-        "release_id": 26228,
-        "year": 2001,
-        "duration_min": 96,
-        "age": "18+",
-        "genres": [
-          "романтическая комедия"
-        ],
-        "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 106,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "5606bd4f-efc2-4846-9968-e66c1bb60557",
-      "title": "Очень сказочные дела",
-      "start": "2026-12-09T13:25:00+03:00",
-      "hall": "3",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/5606bd4f-efc2-4846-9968-e66c1bb60557/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7708
-      }
-    },
-    {
-      "venue": "lenfilm",
-      "source_id": "6b0d5da23e0000bd006335df",
-      "title": "Увидеть всё (версия с субтитрами)",
-      "start": "2026-12-09T13:35:00+03:00",
-      "hall": "1",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [
-        "SUB"
-      ],
-      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-09",
-      "extra": {
-        "release_id": 26250,
-        "year": 2026,
-        "duration_min": 174,
-        "age": "18+",
-        "genres": [
-          "комедия",
-          "документальный",
-          "драма"
-        ],
-        "country": "США",
-        "free_places": 179,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45642",
-      "title": "Увидеть всё",
-      "start": "2026-12-09T13:35:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Нэйтан Филдер, Лэнс Оппенгейм",
-        "original_title": "Увидеть всё",
-        "duration_min": 180,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "документальный"
-        ],
-        "is_pushkin": false
-      }
-    },
     {
       "venue": "domkino",
       "source_id": "51094601913f",
@@ -1070,79 +112,6 @@
           "детектив",
           "драма"
         ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "1ccfebd5-8ddc-44c8-b382-be16145fcadb",
-      "title": "Дневник Бриджит Джонс",
-      "start": "2026-12-09T13:50:00+03:00",
-      "hall": "6",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/1ccfebd5-8ddc-44c8-b382-be16145fcadb/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "мелодрама"
-        ],
-        "age": "18+",
-        "film_id": 7706
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b102cdb3f00004b00fbe621",
-      "title": "Вершина",
-      "start": "2026-12-09T14:00:00+03:00",
-      "hall": "Большой",
-      "price_min": 400,
-      "price_max": 550,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-09",
-      "extra": {
-        "release_id": 26296,
-        "year": 2026,
-        "duration_min": 113,
-        "age": "18+",
-        "genres": [
-          "триллер",
-          "драма"
-        ],
-        "country": "Россия",
-        "free_places": 439,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "2be372bcf7db",
-      "title": "Ведьмин лес",
-      "start": "2026-12-09T14:00:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/vedmin-les-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 130,
-        "synopsis": "Издавна мир людей и земли сказочных существ разделяли дремучие леса. Пробраться через них не удавалось никому. Но сейчас обычная девчонка Прю просто обязана это сделать — ведь её младшего брата унесла прилетевшая из волшебной страны стая ворон. Ей придётся не только пройти опасными тропами и повстречаться с…",
-        "director": "Трэвис Найт",
-        "genres": [
-          "мультфильм",
-          "фэнтези",
-          "приключения"
-        ],
-        "country": "США, Великобритания, Канада"
       }
     },
     {
@@ -1171,107 +140,6 @@
       }
     },
     {
-      "venue": "poravkino",
-      "source_id": "45643",
-      "title": "Александр I",
-      "start": "2026-12-09T14:20:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 330,
-      "price_max": 330,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Морад Абдель-Фаттах",
-        "original_title": "Александр I",
-        "duration_min": 115,
-        "age": 16,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "12f2bde7-aa26-40b2-be2a-9d4bfdc27281",
-      "title": "Скрудж",
-      "start": "2026-12-09T14:30:00+03:00",
-      "hall": "5",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/12f2bde7-aa26-40b2-be2a-9d4bfdc27281/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "16+",
-        "film_id": 7559
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45644",
-      "title": "Скрудж",
-      "start": "2026-12-09T14:30:00+03:00",
-      "hall": "4",
-      "price_min": 330,
-      "price_max": 330,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "director": "Тай Уэст",
-        "original_title": "Скрудж",
-        "duration_min": 115,
-        "age": 12,
-        "genres": [
-          "драма",
-          "комедия",
-          "триллер",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45645",
-      "title": "Знакомство с Факерами: Новая глава",
-      "start": "2026-12-09T14:35:00+03:00",
-      "hall": "1",
-      "price_min": 330,
-      "price_max": 330,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Джон Гамбург",
-        "original_title": "Знакомство с Факерами: Новая глава",
-        "duration_min": 120,
-        "age": 16,
-        "genres": [
-          "комедия"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "084492337d62",
       "title": "Патерсон",
@@ -1294,33 +162,6 @@
           "драма",
           "комедия"
         ]
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45646",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T14:40:00+03:00",
-      "hall": "3",
-      "price_min": 330,
-      "price_max": 330,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
       }
     },
     {
@@ -1351,35 +192,6 @@
       }
     },
     {
-      "venue": "poravkino",
-      "source_id": "45647",
-      "title": "Плетёный муж",
-      "start": "2026-12-09T14:55:00+03:00",
-      "hall": "VIP",
-      "price_min": 650,
-      "price_max": 650,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания, Австралия",
-        "director": "Алекс Хьюстон Фишер, Элинор Уилсон",
-        "original_title": "Плетеный муж",
-        "duration_min": 110,
-        "age": 18,
-        "genres": [
-          "драма",
-          "комедия",
-          "мелодрама",
-          "фантастика",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "544efdf4f907",
       "title": "Яйцо ангела",
@@ -1401,151 +213,6 @@
         "genres": [
           "аниме"
         ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "a2af6a38-b5dc-4d51-9255-19f04a9f3084",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T15:00:00+03:00",
-      "hall": "1",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/a2af6a38-b5dc-4d51-9255-19f04a9f3084/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "приключения",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7662
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45679",
-      "title": "Александр I",
-      "start": "2026-12-09T15:00:00+03:00",
-      "hall": "2",
-      "price_min": 330,
-      "price_max": 330,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Морад Абдель-Фаттах",
-        "original_title": "Александр I",
-        "duration_min": 115,
-        "age": 16,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "6965d536ebb0",
-      "title": "Увидеть всё",
-      "start": "2026-12-09T15:10:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/uvidet-vsyo-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 174,
-        "synopsis": "Элизабет Холмс была одной из самых молодых миллиардерш мира, пока её компания не оказалась в центре крупнейшего мошеннического скандала в истории Кремниевой долины. Потеряв всё своё состояние и получив тюремный срок, за месяц до заключения она приглашает в свой дом съёмочную группу во главе с комиком-авангардистом. Но…",
-        "director": "Нэйтан Филдер, Ланс Оппенгейм",
-        "genres": [
-          "документальный",
-          "биография"
-        ],
-        "country": "США"
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b101c3d3c00004b003c3059",
-      "title": "Александр I",
-      "start": "2026-12-09T15:20:00+03:00",
-      "hall": "Малый",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-09",
-      "extra": {
-        "release_id": 25432,
-        "year": 2026,
-        "duration_min": 102,
-        "age": "12+",
-        "genres": [
-          "документально-художественный"
-        ],
-        "country": "Россия",
-        "free_places": 109,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "b8b12f94-9378-552c-21f2-8deff8ba8eb6",
-      "title": "Вершина",
-      "start": "2026-12-09T15:20:00+03:00",
-      "hall": "7",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/b8b12f94-9378-552c-21f2-8deff8ba8eb6/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "драма"
-        ],
-        "age": "18+",
-        "price_raw": "40000 ₽",
-        "film_id": 7703
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "8e85e8c0eb7e",
-      "title": "Дива",
-      "start": "2026-12-09T15:20:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/diva-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "16+",
-        "duration_min": 125,
-        "synopsis": "Юная Майя обладает феноменальным голосом и мгновенно становится сенсацией большой сцены. Невероятный успех вызывает зависть у признанных примадонн, и вокруг певицы складывается заговор. Майя открывает обратную сторону триумфа и пытается понять, чем же на самом деле является её голос ― даром, способным изменить судьбу…",
-        "director": "Анна Меликян",
-        "genres": [
-          "драма",
-          "фэнтези"
-        ],
-        "country": "Пушкинская карта, Россия"
       }
     },
     {
@@ -1573,55 +240,6 @@
       }
     },
     {
-      "venue": "mirage",
-      "source_id": "fcf3aa2d-4122-454e-9191-5c04265cb163",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T15:40:00+03:00",
-      "hall": "4",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/fcf3aa2d-4122-454e-9191-5c04265cb163/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "приключения",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7662
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45648",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T15:40:00+03:00",
-      "hall": "Премьер",
-      "price_min": 330,
-      "price_max": 330,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "d60783c57cc2",
       "title": "Затмение (субтитры)",
@@ -1643,49 +261,6 @@
         "genres": [
           "мелодрама"
         ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "2069d904-434c-4d56-92f1-a56d34e2df3f",
-      "title": "Мазерати",
-      "start": "2026-12-09T15:50:00+03:00",
-      "hall": "6",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/2069d904-434c-4d56-92f1-a56d34e2df3f/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "драма",
-          "биография",
-          "спорт"
-        ],
-        "age": "18+",
-        "film_id": 7707
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "81ba37d4-eeed-4296-b466-80dce46f0da0",
-      "title": "Знакомство с Факерами: Новая глава",
-      "start": "2026-12-09T15:55:00+03:00",
-      "hall": "3",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/81ba37d4-eeed-4296-b466-80dce46f0da0/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма"
-        ],
-        "age": "18+",
-        "film_id": 7723
       }
     },
     {
@@ -1714,80 +289,6 @@
       }
     },
     {
-      "venue": "mirage",
-      "source_id": "d6d45c7e-966b-4025-b4ac-30769f8a7450",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T16:10:00+03:00",
-      "hall": "2",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/d6d45c7e-966b-4025-b4ac-30769f8a7450/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "приключения",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7662
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b101bc13c000046003c2e10",
-      "title": "Лиля",
-      "start": "2026-12-09T16:15:00+03:00",
-      "hall": "Большой",
-      "price_min": 450,
-      "price_max": 600,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-09",
-      "extra": {
-        "release_id": 26080,
-        "year": 2026,
-        "duration_min": 146,
-        "age": "18+",
-        "genres": [
-          "драма",
-          "биография"
-        ],
-        "country": "Россия",
-        "free_places": 431,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "923cbe441602",
-      "title": "Александр I",
-      "start": "2026-12-09T16:25:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/aleksandr-i-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "12+",
-        "duration_min": 101,
-        "synopsis": "Екатерина II всегда знала, что ее преемником станет не сын Павел, а любимый внук Александр. С самых ранних лет его воспитывали как будущего правителя — в жесткой дисциплине и с блестящим образованием. Став наконец императором, Александр был намерен продолжить реформы своих предшественников — отменить крепостное право…",
-        "director": "Морад Абдель-Фаттах",
-        "genres": [
-          "история",
-          "биография",
-          "драма"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "fdf153151c1e",
       "title": "Частная жизнь",
@@ -1812,83 +313,6 @@
       }
     },
     {
-      "venue": "poravkino",
-      "source_id": "45649",
-      "title": "Вершина",
-      "start": "2026-12-09T16:30:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "original_title": "Вершина",
-        "duration_min": 120,
-        "age": 18,
-        "genres": [
-          "драма",
-          "триллер"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45650",
-      "title": "Знакомство с Факерами: Новая глава",
-      "start": "2026-12-09T16:35:00+03:00",
-      "hall": "1",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Джон Гамбург",
-        "original_title": "Знакомство с Факерами: Новая глава",
-        "duration_min": 120,
-        "age": 16,
-        "genres": [
-          "комедия"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45651",
-      "title": "Как ограбить банк",
-      "start": "2026-12-09T16:40:00+03:00",
-      "hall": "4",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Дэвид Литч",
-        "original_title": "Как ограбить банк",
-        "duration_min": 120,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "драма",
-          "комедия",
-          "криминал",
-          "триллер"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "95c0d55793fc",
       "title": "Питер ФМ",
@@ -1910,54 +334,6 @@
           "мелодрама",
           "комедия"
         ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "7c46e265-f13b-4c02-a224-db79e609503c",
-      "title": "Скрудж",
-      "start": "2026-12-09T16:50:00+03:00",
-      "hall": "5",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/7c46e265-f13b-4c02-a224-db79e609503c/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "16+",
-        "film_id": 7559
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45652",
-      "title": "Александр I",
-      "start": "2026-12-09T16:50:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Морад Абдель-Фаттах",
-        "original_title": "Александр I",
-        "duration_min": 115,
-        "age": 16,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
       }
     },
     {
@@ -1986,231 +362,6 @@
       }
     },
     {
-      "venue": "lenfilm",
-      "source_id": "6b097eea4000004c003c9ee2",
-      "title": "Мазерати",
-      "start": "2026-12-09T17:00:00+03:00",
-      "hall": "1",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [
-        "SUB"
-      ],
-      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-09",
-      "extra": {
-        "release_id": 24738,
-        "year": 2026,
-        "duration_min": 92,
-        "age": "18+",
-        "genres": [
-          "биография"
-        ],
-        "country": "США",
-        "free_places": 188,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45653",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T17:00:00+03:00",
-      "hall": "VIP",
-      "price_min": 700,
-      "price_max": 700,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45654",
-      "title": "Очень сказочные дела",
-      "start": "2026-12-09T17:10:00+03:00",
-      "hall": "2",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Миша Семичев, Роман Ким",
-        "original_title": "Очень сказочные дела",
-        "duration_min": 130,
-        "age": 18,
-        "genres": [
-          "комедия",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b101b9d3f00005000fb97d9",
-      "title": "Дива",
-      "start": "2026-12-09T17:25:00+03:00",
-      "hall": "Малый",
-      "price_min": 500,
-      "price_max": 500,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-09",
-      "extra": {
-        "release_id": 25485,
-        "year": 2026,
-        "duration_min": 125,
-        "age": "16+",
-        "genres": [
-          "фэнтези",
-          "драма"
-        ],
-        "country": "Россия",
-        "free_places": 107,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "cff34ad3-43b0-69ea-6920-464ad17d4bcf",
-      "title": "Очень сказочные дела",
-      "start": "2026-12-09T17:40:00+03:00",
-      "hall": "7",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/cff34ad3-43b0-69ea-6920-464ad17d4bcf/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "price_raw": "50000 ₽",
-        "film_id": 7708
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45655",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T17:40:00+03:00",
-      "hall": "3",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "1eca606228f5",
-      "title": "Вершина",
-      "start": "2026-12-09T17:45:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/vershina-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 113,
-        "synopsis": "В лагерь альпинистов ночью прибывает человек-загадка Дмитрий Зорин, который сразу начинает раздражать всех вокруг. Никто не знает, кто он и зачем здесь, но в составе группы любителей из десяти человек ему предстоит подняться на вершину горы под присмотром трех гидов. Опытные проводники знают, что погода портится и…",
-        "director": "Юрий Быков",
-        "genres": [
-          "триллер",
-          "драма"
-        ],
-        "country": "Россия"
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "166d9582-e80b-4c41-b701-7cab08cb3a21",
-      "title": "Плетеный муж",
-      "start": "2026-12-09T17:50:00+03:00",
-      "hall": "6",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/166d9582-e80b-4c41-b701-7cab08cb3a21/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "фантастика",
-          "мелодрама",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7618
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "2be4db7e-deec-4274-90a7-200a7f19a81a",
-      "title": "Ведьмин лес",
-      "start": "2026-12-09T18:00:00+03:00",
-      "hall": "3",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/2be4db7e-deec-4274-90a7-200a7f19a81a/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "приключения",
-          "мультфильм",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7702
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "dc3463634001",
       "title": "Рокки - это я (субтитры)",
@@ -2235,28 +386,6 @@
       }
     },
     {
-      "venue": "mirage",
-      "source_id": "6f7dac2b-a047-4d5c-8ddc-0d1e36b0a02f",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T18:20:00+03:00",
-      "hall": "1",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/6f7dac2b-a047-4d5c-8ddc-0d1e36b0a02f/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "приключения",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7662
-      }
-    },
-    {
       "venue": "outcinema",
       "source_id": "347100226931",
       "title": "БЕЛОКУРАЯ ВЕНЕРА",
@@ -2278,32 +407,6 @@
         "duration_min": 94,
         "age": "12+",
         "genres": "драма, мелодрама"
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "3e65239b89e2",
-      "title": "Ведьмин лес",
-      "start": "2026-12-09T18:25:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": "SUB",
-      "tags": [],
-      "url": "https://rodinakino.ru/events/vedmin-les-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 130,
-        "synopsis": "Издавна мир людей и земли сказочных существ разделяли дремучие леса. Пробраться через них не удавалось никому. Но сейчас обычная девчонка Прю просто обязана это сделать — ведь её младшего брата унесла прилетевшая из волшебной страны стая ворон. Ей придётся не только пройти опасными тропами и повстречаться с…",
-        "director": "Трэвис Найт",
-        "genres": [
-          "мультфильм",
-          "фэнтези",
-          "приключения"
-        ],
-        "country": "США, Великобритания, Канада"
       }
     },
     {
@@ -2333,32 +436,6 @@
       }
     },
     {
-      "venue": "rodina",
-      "source_id": "df9952aa36ab",
-      "title": "Мазерати",
-      "start": "2026-12-09T18:30:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/mazerati-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/09",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 92,
-        "synopsis": "В 1914 году Альфьери Мазерати открывает свою автомастерскую, а вскоре вместе с младшими братьями Биндо и Эрнесто они создают свой первый спортивный автомобиль. Так начинается история одной из известнейших автомобильных марок — Maserati. Семейному бизнесу предстоит нелегкий путь и соперничество с такими гигантами…",
-        "director": "Роберт Мореско",
-        "genres": [
-          "драма",
-          "биография",
-          "спорт"
-        ],
-        "country": "США, Германия, Великобритания"
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "6a9bba3f7a2f",
       "title": "Параллельные истории",
@@ -2383,85 +460,6 @@
       }
     },
     {
-      "venue": "poravkino",
-      "source_id": "45656",
-      "title": "Увидеть всё",
-      "start": "2026-12-09T18:40:00+03:00",
-      "hall": "1",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Нэйтан Филдер, Лэнс Оппенгейм",
-        "original_title": "Увидеть всё",
-        "duration_min": 180,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "документальный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45658",
-      "title": "Александр I",
-      "start": "2026-12-09T18:45:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Морад Абдель-Фаттах",
-        "original_title": "Александр I",
-        "duration_min": 115,
-        "age": 16,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45657",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T18:45:00+03:00",
-      "hall": "Премьер",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "a5d646fe964d",
       "title": "Посторонний",
@@ -2483,60 +481,6 @@
         "genres": [
           "драма"
         ]
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45659",
-      "title": "Скрудж",
-      "start": "2026-12-09T18:55:00+03:00",
-      "hall": "4",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "director": "Тай Уэст",
-        "original_title": "Скрудж",
-        "duration_min": 115,
-        "age": 12,
-        "genres": [
-          "драма",
-          "комедия",
-          "триллер",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6aaa888e3f0000b80001a3ca",
-      "title": "Гоген: В поисках утраченного рая",
-      "start": "2026-12-09T19:00:00+03:00",
-      "hall": "Большой",
-      "price_min": 500,
-      "price_max": 650,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-09",
-      "extra": {
-        "release_id": 13207,
-        "year": 2019,
-        "duration_min": 88,
-        "age": "16+",
-        "genres": [
-          "музей",
-          "шоу"
-        ],
-        "country": "Италия",
-        "free_places": 272,
-        "online_sale": true
       }
     },
     {
@@ -2565,76 +509,6 @@
     },
     {
       "venue": "mirage",
-      "source_id": "a8c039b3-27d7-44f2-bb4f-e2af52f0cb74",
-      "title": "Ведьмин лес (с субтитрами)",
-      "start": "2026-12-09T19:00:00+03:00",
-      "hall": "4",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/a8c039b3-27d7-44f2-bb4f-e2af52f0cb74/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "мультфильм",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "price_raw": "1700 ₽ 2550 ₽",
-        "film_id": 7740
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45660",
-      "title": "Дива",
-      "start": "2026-12-09T19:00:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Анна Меликян",
-        "original_title": "Дива",
-        "duration_min": 130,
-        "age": 16,
-        "genres": [
-          "драма",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "7f83ec2d-5644-4f8f-beb5-020e26d36a51",
-      "title": "Скрудж",
-      "start": "2026-12-09T19:10:00+03:00",
-      "hall": "5",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/7f83ec2d-5644-4f8f-beb5-020e26d36a51/",
-      "source_url": "https://www.mirage.ru/spb/schedule/09.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "16+",
-        "film_id": 7559
-      }
-    },
-    {
-      "venue": "mirage",
       "source_id": "9469d971-4f22-4bd8-8895-8843bc70001b",
       "title": "Голодные игры: Рассвет Жатвы",
       "start": "2026-12-09T19:30:00+03:00",
@@ -2653,60 +527,6 @@
         ],
         "age": "18+",
         "film_id": 7662
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45661",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-09T19:35:00+03:00",
-      "hall": "2",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-09",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b1018283c000050003c1f00",
-      "title": "Мазерати",
-      "start": "2026-12-09T19:50:00+03:00",
-      "hall": "Малый",
-      "price_min": 500,
-      "price_max": 500,
-      "language": null,
-      "tags": [
-        "SUB"
-      ],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-09",
-      "extra": {
-        "release_id": 24738,
-        "year": 2026,
-        "duration_min": 92,
-        "age": "18+",
-        "genres": [
-          "биография"
-        ],
-        "country": "США",
-        "free_places": 100,
-        "online_sale": true
       }
     },
     {
@@ -2953,7 +773,7 @@
           "фэнтези"
         ],
         "country": "США",
-        "free_places": 435,
+        "free_places": 416,
         "online_sale": true
       }
     },
@@ -3208,7 +1028,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 110,
+        "free_places": 106,
         "online_sale": true
       }
     },
@@ -3559,6 +1379,192 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45681",
+      "title": "Ёлки 13",
+      "start": "2026-12-10T09:30:00+03:00",
+      "hall": "3",
+      "price_min": 150,
+      "price_max": 150,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
+        "original_title": "Ёлки 13",
+        "duration_min": 95,
+        "age": 12,
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45683",
+      "title": "Дива",
+      "start": "2026-12-10T09:30:00+03:00",
+      "hall": "Малый синий",
+      "price_min": 150,
+      "price_max": 150,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Анна Меликян",
+        "original_title": "Дива",
+        "duration_min": 130,
+        "age": 16,
+        "genres": [
+          "драма",
+          "фэнтези"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45682",
+      "title": "Мазерати",
+      "start": "2026-12-10T09:30:00+03:00",
+      "hall": "1",
+      "price_min": 150,
+      "price_max": 150,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Роберт Мореско",
+        "original_title": "Мазерати",
+        "duration_min": 100,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "драма"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45684",
+      "title": "Падший",
+      "start": "2026-12-10T09:30:00+03:00",
+      "hall": "Малый красный",
+      "price_min": 150,
+      "price_max": 150,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Олег Витвицки",
+        "original_title": "Падший",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "триллер"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45685",
+      "title": "Плетёный муж",
+      "start": "2026-12-10T09:30:00+03:00",
+      "hall": "2",
+      "price_min": 150,
+      "price_max": 150,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Великобритания, Австралия",
+        "director": "Алекс Хьюстон Фишер, Элинор Уилсон",
+        "original_title": "Плетеный муж",
+        "duration_min": 110,
+        "age": 18,
+        "genres": [
+          "драма",
+          "комедия",
+          "мелодрама",
+          "фантастика",
+          "фэнтези"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45680",
+      "title": "Чернила",
+      "start": "2026-12-10T09:30:00+03:00",
+      "hall": "4",
+      "price_min": 150,
+      "price_max": 150,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Франция, Великобритания",
+        "director": "Дэнни Бойл",
+        "original_title": "Чернила",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "драма",
+          "триллер"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45686",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2026-12-10T09:40:00+03:00",
+      "hall": "Премьер",
+      "price_min": 150,
+      "price_max": 150,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Фрэнсис Лоуренс",
+        "original_title": "Голодные игры: Рассвет жатвы",
+        "duration_min": 165,
+        "age": 18,
+        "genres": [
+          "боевик",
+          "триллер",
+          "фантастика"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "3381943c78cf",
       "title": "Ёлки 13",
@@ -3605,6 +1611,35 @@
           "триллер"
         ],
         "country": "Россия"
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45687",
+      "title": "Плетёный муж",
+      "start": "2026-12-10T10:45:00+03:00",
+      "hall": "VIP",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Великобритания, Австралия",
+        "director": "Алекс Хьюстон Фишер, Элинор Уилсон",
+        "original_title": "Плетеный муж",
+        "duration_min": 110,
+        "age": 18,
+        "genres": [
+          "драма",
+          "комедия",
+          "мелодрама",
+          "фантастика",
+          "фэнтези"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -3746,7 +1781,7 @@
           "драма"
         ],
         "country": "Россия",
-        "free_places": 110,
+        "free_places": 109,
         "online_sale": true
       }
     },
@@ -3773,6 +1808,84 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45688",
+      "title": "Ёлки 13",
+      "start": "2026-12-10T11:20:00+03:00",
+      "hall": "3",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
+        "original_title": "Ёлки 13",
+        "duration_min": 95,
+        "age": 12,
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45689",
+      "title": "Увидеть всё",
+      "start": "2026-12-10T11:25:00+03:00",
+      "hall": "1",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Нэйтан Филдер, Лэнс Оппенгейм",
+        "original_title": "Увидеть всё",
+        "duration_min": 180,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "документальный"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45690",
+      "title": "Лиля",
+      "start": "2026-12-10T11:35:00+03:00",
+      "hall": "2",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Вера Сторожева",
+        "original_title": "Лиля",
+        "duration_min": 150,
+        "age": 18,
+        "genres": [
+          "драма",
+          "мелодрама"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "beb575477aea",
       "title": "Мазерати",
@@ -3783,7 +1896,7 @@
       "language": "SUB",
       "tags": [],
       "url": "https://rodinakino.ru/events/mazerati-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/10",
+      "source_url": "https://rodinakino.ru/?date=2026/12/09",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -3821,6 +1934,85 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45692",
+      "title": "Александр I",
+      "start": "2026-12-10T11:50:00+03:00",
+      "hall": "Малый красный",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Морад Абдель-Фаттах",
+        "original_title": "Александр I",
+        "duration_min": 115,
+        "age": 16,
+        "genres": [
+          "биографический",
+          "драма"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45691",
+      "title": "Чернила",
+      "start": "2026-12-10T11:50:00+03:00",
+      "hall": "4",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Франция, Великобритания",
+        "director": "Дэнни Бойл",
+        "original_title": "Чернила",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "драма",
+          "триллер"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45693",
+      "title": "Очень сказочные дела",
+      "start": "2026-12-10T11:55:00+03:00",
+      "hall": "Малый синий",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Миша Семичев, Роман Ким",
+        "original_title": "Очень сказочные дела",
+        "duration_min": 130,
+        "age": 18,
+        "genres": [
+          "комедия",
+          "фэнтези"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "77e497539db8",
       "title": "Созданный в Бездне: Тайна пробуждения",
@@ -3836,7 +2028,7 @@
         "year": 2026,
         "age": "18+",
         "duration_min": 70,
-        "synopsis": "Найдя белый свисток своей матери Лайзы, Рико решает спуститься на самое дно загадочной Бездны. Вместе с ней отправляется робот Рэг, надеющийся вернуть потерянные воспоминания. Пройдя через опасности и тяжелые испытания, герои находят новых друзей. Теперь Рико, Рэг, Нанати и принцесса Фапута продолжают путешествие к…",
+        "synopsis": "Маленькая Рико отправляется в Бездну на поиски пропавшей без вести мамы. В этом зловещем месте опасность подстерегает девочку на каждом шагу, но рядом с ней всегда её верный друг Рэг — робот с человеческой душой. К ним присоединяются Нанати, ставшая жертвой проклятия, и загадочная принцесса Фапута. Друзей ждут суровые…",
         "director": "Масаюки Кодзима",
         "genres": [
           "аниме",
@@ -3944,6 +2136,33 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45694",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2026-12-10T12:45:00+03:00",
+      "hall": "Премьер",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Фрэнсис Лоуренс",
+        "original_title": "Голодные игры: Рассвет жатвы",
+        "duration_min": 165,
+        "age": 18,
+        "genres": [
+          "боевик",
+          "триллер",
+          "фантастика"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "mirage",
       "source_id": "f936c3af-fccf-41f6-9074-3d21607568fb",
       "title": "Плетеный муж",
@@ -3967,6 +2186,33 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45695",
+      "title": "Ноябрь 63",
+      "start": "2026-12-10T12:55:00+03:00",
+      "hall": "VIP",
+      "price_min": 550,
+      "price_max": 550,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Германия, Канада",
+        "director": "Роланд Жоффе, Джордж Галло, Дэвид Мэмет",
+        "original_title": "Ноябрь 63",
+        "duration_min": 110,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "криминал",
+          "триллер"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b16b6f73f00004e00f7d744",
       "title": "Песни джиннов",
@@ -3987,8 +2233,34 @@
           "магическая сказка"
         ],
         "country": "Россия",
-        "free_places": 435,
+        "free_places": 431,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45696",
+      "title": "Ёлки 13",
+      "start": "2026-12-10T13:15:00+03:00",
+      "hall": "3",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
+        "original_title": "Ёлки 13",
+        "duration_min": 95,
+        "age": 12,
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4027,7 +2299,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/vershina-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/10",
+      "source_url": "https://rodinakino.ru/?date=2026/12/09",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -4062,7 +2334,7 @@
           "драма"
         ],
         "country": "Швеция",
-        "free_places": 110,
+        "free_places": 109,
         "online_sale": true
       }
     },
@@ -4090,6 +2362,31 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45697",
+      "title": "Песни джиннов",
+      "start": "2026-12-10T14:00:00+03:00",
+      "hall": "Малый красный",
+      "price_min": 330,
+      "price_max": 330,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Индия, Россия",
+        "director": "Роман Михайлов",
+        "original_title": "Песни джиннов",
+        "duration_min": 95,
+        "age": 18,
+        "genres": [
+          "драма"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "mirage",
       "source_id": "ad97b49c-f7da-49d7-afeb-122f364e6311",
       "title": "Сумерки. Сага. Рассвет: Часть 1",
@@ -4109,6 +2406,34 @@
         ],
         "age": "18+",
         "film_id": 7719
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45698",
+      "title": "Скрудж",
+      "start": "2026-12-10T14:10:00+03:00",
+      "hall": "4",
+      "price_min": 330,
+      "price_max": 330,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Великобритания",
+        "director": "Тай Уэст",
+        "original_title": "Скрудж",
+        "duration_min": 115,
+        "age": 12,
+        "genres": [
+          "драма",
+          "комедия",
+          "триллер",
+          "фэнтези"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4133,6 +2458,32 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45699",
+      "title": "Дива",
+      "start": "2026-12-10T14:20:00+03:00",
+      "hall": "Малый синий",
+      "price_min": 330,
+      "price_max": 330,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Анна Меликян",
+        "original_title": "Дива",
+        "duration_min": 130,
+        "age": 16,
+        "genres": [
+          "драма",
+          "фэнтези"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "d5577d2b0af1",
       "title": "Дива",
@@ -4143,7 +2494,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/diva-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/10",
+      "source_url": "https://rodinakino.ru/?date=2026/12/09",
       "extra": {
         "year": 2026,
         "age": "16+",
@@ -4178,6 +2529,31 @@
         "genres": [
           "документальный"
         ]
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45700",
+      "title": "Падший",
+      "start": "2026-12-10T14:25:00+03:00",
+      "hall": "2",
+      "price_min": 330,
+      "price_max": 330,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Олег Витвицки",
+        "original_title": "Падший",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "триллер"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4225,6 +2601,32 @@
           "детектив",
           "драма"
         ]
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45701",
+      "title": "Ёлки 13",
+      "start": "2026-12-10T14:40:00+03:00",
+      "hall": "1",
+      "price_min": 330,
+      "price_max": 330,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
+        "original_title": "Ёлки 13",
+        "duration_min": 95,
+        "age": 12,
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4290,35 +2692,32 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 438,
+        "free_places": 437,
         "online_sale": true
       }
     },
     {
       "venue": "lenfilm",
-      "source_id": "6b12be183d00009000f559b8",
-      "title": "Сумерки. Сага. Рассвет: Часть 1",
+      "source_id": "6b1957083c000046001f7d4c",
+      "title": "Падший",
       "start": "2026-12-10T15:00:00+03:00",
       "hall": "1",
       "price_min": 400,
       "price_max": 400,
       "language": null,
-      "tags": [
-        "SUB"
-      ],
+      "tags": [],
       "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
       "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-10",
       "extra": {
-        "release_id": 467,
-        "year": 2011,
+        "release_id": 25873,
+        "year": 2026,
         "duration_min": 117,
         "age": "18+",
         "genres": [
-          "фэнтези",
-          "мелодрама"
+          "триллер"
         ],
-        "country": "США",
-        "free_places": 189,
+        "country": "Россия",
+        "free_places": 194,
         "online_sale": true
       }
     },
@@ -4345,6 +2744,35 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45702",
+      "title": "Плетёный муж",
+      "start": "2026-12-10T15:00:00+03:00",
+      "hall": "VIP",
+      "price_min": 650,
+      "price_max": 650,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Великобритания, Австралия",
+        "director": "Алекс Хьюстон Фишер, Элинор Уилсон",
+        "original_title": "Плетеный муж",
+        "duration_min": 110,
+        "age": 18,
+        "genres": [
+          "драма",
+          "комедия",
+          "мелодрама",
+          "фантастика",
+          "фэнтези"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "domkino",
       "source_id": "721847584133",
       "title": "Выход 8",
@@ -4366,6 +2794,33 @@
         "genres": [
           "триллер"
         ]
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45703",
+      "title": "Чернила",
+      "start": "2026-12-10T15:10:00+03:00",
+      "hall": "3",
+      "price_min": 330,
+      "price_max": 330,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Франция, Великобритания",
+        "director": "Дэнни Бойл",
+        "original_title": "Чернила",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "драма",
+          "триллер"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4530,8 +2985,60 @@
           "биография"
         ],
         "country": "США",
-        "free_places": 105,
+        "free_places": 103,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45704",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2026-12-10T15:50:00+03:00",
+      "hall": "Премьер",
+      "price_min": 330,
+      "price_max": 330,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Фрэнсис Лоуренс",
+        "original_title": "Голодные игры: Рассвет жатвы",
+        "duration_min": 165,
+        "age": 18,
+        "genres": [
+          "боевик",
+          "триллер",
+          "фантастика"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45705",
+      "title": "Падший",
+      "start": "2026-12-10T15:55:00+03:00",
+      "hall": "Малый красный",
+      "price_min": 330,
+      "price_max": 330,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Олег Витвицки",
+        "original_title": "Падший",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "триллер"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4557,19 +3064,55 @@
       }
     },
     {
-      "venue": "domkino",
-      "source_id": "6a819c7507ec",
-      "title": "Госфорд Парк (субтитры)",
+      "venue": "poravkino",
+      "source_id": "45706",
+      "title": "Сумерки. Сага. Рассвет: Часть 1",
       "start": "2026-12-10T16:25:00+03:00",
-      "hall": "Малый зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": "английский, русские субтитры",
+      "hall": "4",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
       "tags": [],
-      "url": "https://www.domkino.spb.ru/films/gosford_park_subtitry/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/10/",
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
       "extra": {
-        "original_title": "Gosford Park"
+        "year": 2011,
+        "country": "США",
+        "director": "Билл Кондон",
+        "original_title": "Сумерки. Сага. Рассвет: Часть 1",
+        "duration_min": 120,
+        "age": 18,
+        "genres": [
+          "драма",
+          "мелодрама",
+          "фэнтези"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45707",
+      "title": "Знакомство с Факерами: Новая глава",
+      "start": "2026-12-10T16:30:00+03:00",
+      "hall": "1",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Джон Гамбург",
+        "original_title": "Знакомство с Факерами: Новая глава",
+        "duration_min": 120,
+        "age": 16,
+        "genres": [
+          "комедия"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4605,7 +3148,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/vedmin-les-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/10",
+      "source_url": "https://rodinakino.ru/?date=2026/12/09",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -4618,6 +3161,85 @@
           "приключения"
         ],
         "country": "США, Великобритания, Канада"
+      }
+    },
+    {
+      "venue": "domkino",
+      "source_id": "cd5db5d816b0",
+      "title": "Отпуск по обмену",
+      "start": "2026-12-10T16:45:00+03:00",
+      "hall": "Синий зал",
+      "price_min": 450,
+      "price_max": 450,
+      "language": "дублирование",
+      "tags": [],
+      "url": "https://www.domkino.spb.ru/films/otpusk_po_obmenu/",
+      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/10/",
+      "extra": {
+        "year": 2006,
+        "country": "США",
+        "duration_min": 136,
+        "age": "18+",
+        "original_title": "The Holiday",
+        "director": "Нэнси Майерс",
+        "genres": [
+          "мелодрама",
+          "комедия"
+        ]
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45708",
+      "title": "Ёлки 13",
+      "start": "2026-12-10T16:45:00+03:00",
+      "hall": "Малый синий",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
+        "original_title": "Ёлки 13",
+        "duration_min": 95,
+        "age": 12,
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45709",
+      "title": "Человек с мешком",
+      "start": "2026-12-10T16:50:00+03:00",
+      "hall": "2",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Адам Шенкман",
+        "original_title": "Человек с мешком",
+        "duration_min": 115,
+        "age": 16,
+        "genres": [
+          "боевик",
+          "комедия",
+          "семейный",
+          "фэнтези"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4640,6 +3262,33 @@
         ],
         "age": "16+",
         "film_id": 7559
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45710",
+      "title": "Ноябрь 63",
+      "start": "2026-12-10T17:05:00+03:00",
+      "hall": "VIP",
+      "price_min": 700,
+      "price_max": 700,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Германия, Канада",
+        "director": "Роланд Жоффе, Джордж Галло, Дэвид Мэмет",
+        "original_title": "Ноябрь 63",
+        "duration_min": 110,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "криминал",
+          "триллер"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4675,7 +3324,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/mazerati-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/10",
+      "source_url": "https://rodinakino.ru/?date=2026/12/09",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -4712,8 +3361,35 @@
           "мелодрама"
         ],
         "country": "Россия",
-        "free_places": 194,
+        "free_places": 193,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45711",
+      "title": "Чернила",
+      "start": "2026-12-10T17:35:00+03:00",
+      "hall": "3",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Франция, Великобритания",
+        "director": "Дэнни Бойл",
+        "original_title": "Чернила",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "драма",
+          "триллер"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4737,7 +3413,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 110,
+        "free_places": 107,
         "online_sale": true
       }
     },
@@ -4757,7 +3433,7 @@
         "year": 2026,
         "age": "18+",
         "duration_min": 70,
-        "synopsis": "Найдя белый свисток своей матери Лайзы, Рико решает спуститься на самое дно загадочной Бездны. Вместе с ней отправляется робот Рэг, надеющийся вернуть потерянные воспоминания. Пройдя через опасности и тяжелые испытания, герои находят новых друзей. Теперь Рико, Рэг, Нанати и принцесса Фапута продолжают путешествие к…",
+        "synopsis": "Маленькая Рико отправляется в Бездну на поиски пропавшей без вести мамы. В этом зловещем месте опасность подстерегает девочку на каждом шагу, но рядом с ней всегда её верный друг Рэг — робот с человеческой душой. К ним присоединяются Нанати, ставшая жертвой проклятия, и загадочная принцесса Фапута. Друзей ждут суровые…",
         "director": "Масаюки Кодзима",
         "genres": [
           "аниме",
@@ -4855,8 +3531,111 @@
           "биография"
         ],
         "country": "Россия",
-        "free_places": 428,
+        "free_places": 424,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45712",
+      "title": "Вершина",
+      "start": "2026-12-10T18:20:00+03:00",
+      "hall": "Малый красный",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "original_title": "Вершина",
+        "duration_min": 120,
+        "age": 18,
+        "genres": [
+          "драма",
+          "триллер"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45713",
+      "title": "Увидеть всё",
+      "start": "2026-12-10T18:30:00+03:00",
+      "hall": "1",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Нэйтан Филдер, Лэнс Оппенгейм",
+        "original_title": "Увидеть всё",
+        "duration_min": 180,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "документальный"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45714",
+      "title": "Ёлки 13",
+      "start": "2026-12-10T18:35:00+03:00",
+      "hall": "Малый синий",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
+        "original_title": "Ёлки 13",
+        "duration_min": 95,
+        "age": 12,
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45715",
+      "title": "Скрудж",
+      "start": "2026-12-10T18:45:00+03:00",
+      "hall": "4",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Великобритания",
+        "director": "Тай Уэст",
+        "original_title": "Скрудж",
+        "duration_min": 115,
+        "age": 12,
+        "genres": [
+          "драма",
+          "комедия",
+          "триллер",
+          "фэнтези"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4885,29 +3664,30 @@
       }
     },
     {
-      "venue": "domkino",
-      "source_id": "d0b2e56cb190",
-      "title": "Всё закончится",
-      "start": "2026-12-10T19:00:00+03:00",
-      "hall": "Малый зал",
-      "price_min": 300,
-      "price_max": 300,
+      "venue": "poravkino",
+      "source_id": "45716",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2026-12-10T18:55:00+03:00",
+      "hall": "Премьер",
+      "price_min": 450,
+      "price_max": 450,
       "language": null,
       "tags": [],
-      "url": "https://www.domkino.spb.ru/films/vs_zakonchitsya/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/10/",
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
       "extra": {
-        "year": 2025,
+        "year": 2026,
         "country": "США",
-        "duration_min": 89,
-        "age": "18+",
-        "original_title": "It Ends",
-        "director": "Александр Уллом",
+        "director": "Фрэнсис Лоуренс",
+        "original_title": "Голодные игры: Рассвет жатвы",
+        "duration_min": 165,
+        "age": 18,
         "genres": [
-          "ужасы",
-          "драма",
-          "триллер"
-        ]
+          "боевик",
+          "триллер",
+          "фантастика"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -4982,6 +3762,33 @@
           "триллер"
         ],
         "country": "Россия"
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45717",
+      "title": "Чернила",
+      "start": "2026-12-10T19:10:00+03:00",
+      "hall": "VIP",
+      "price_min": 900,
+      "price_max": 900,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Франция, Великобритания",
+        "director": "Дэнни Бойл",
+        "original_title": "Чернила",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "драма",
+          "триллер"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -5178,6 +3985,33 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45718",
+      "title": "Чернила",
+      "start": "2026-12-10T20:00:00+03:00",
+      "hall": "3",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Франция, Великобритания",
+        "director": "Дэнни Бойл",
+        "original_title": "Чернила",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "драма",
+          "триллер"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "mirage",
       "source_id": "7a90b341-fb63-48ee-8077-87ad39f11d27",
       "title": "Мазерати",
@@ -5219,6 +4053,34 @@
         ],
         "age": "18+",
         "film_id": 7702
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45719",
+      "title": "Гнев улья",
+      "start": "2026-12-10T20:25:00+03:00",
+      "hall": "Малый синий",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2025,
+        "country": "США, Великобритания",
+        "director": "Эндрю Паттерсон",
+        "original_title": "Гнев улья",
+        "duration_min": 140,
+        "age": 18,
+        "genres": [
+          "детектив",
+          "драма",
+          "комедия",
+          "криминал"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -5269,6 +4131,32 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45720",
+      "title": "Рокки — это я",
+      "start": "2026-12-10T20:40:00+03:00",
+      "hall": "Малый красный",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Питер Фаррелли",
+        "original_title": "Рокки – это я",
+        "duration_min": 135,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "драма"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "8d326617bdbb",
       "title": "Гнев улья",
@@ -5297,31 +4185,6 @@
       }
     },
     {
-      "venue": "domkino",
-      "source_id": "06b28d289f4c",
-      "title": "Барашек в ящике",
-      "start": "2026-12-10T20:55:00+03:00",
-      "hall": "Малый зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/barashek_v_yaschike/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/10/",
-      "extra": {
-        "year": 2026,
-        "country": "Япония",
-        "duration_min": 126,
-        "age": "18+",
-        "original_title": "箱の中の羊",
-        "director": "Хирокадзу Корээда",
-        "genres": [
-          "фэнтези",
-          "драма"
-        ]
-      }
-    },
-    {
       "venue": "avrora",
       "source_id": "6b16b6173f00008a00181232",
       "title": "Голодные игры: Рассвет жатвы",
@@ -5344,7 +4207,7 @@
           "фэнтези"
         ],
         "country": "США",
-        "free_places": 433,
+        "free_places": 426,
         "online_sale": true
       }
     },
@@ -5370,6 +4233,33 @@
         "duration_min": 88,
         "age": "16+",
         "genres": "комедия, криминал"
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45721",
+      "title": "Чернила",
+      "start": "2026-12-10T21:00:00+03:00",
+      "hall": "4",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Франция, Великобритания",
+        "director": "Дэнни Бойл",
+        "original_title": "Чернила",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "драма",
+          "триллер"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -5452,6 +4342,33 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45722",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2026-12-10T21:30:00+03:00",
+      "hall": "VIP",
+      "price_min": 900,
+      "price_max": 900,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Фрэнсис Лоуренс",
+        "original_title": "Голодные игры: Рассвет жатвы",
+        "duration_min": 165,
+        "age": 18,
+        "genres": [
+          "боевик",
+          "триллер",
+          "фантастика"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "mirage",
       "source_id": "eca2ec57-46a0-41ff-9d11-1e1a6c842b7b",
       "title": "Скрудж",
@@ -5498,8 +4415,33 @@
           "триллер"
         ],
         "country": "Великобритания, США, Франция",
-        "free_places": 108,
+        "free_places": 106,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45723",
+      "title": "Знакомство с Факерами: Новая глава",
+      "start": "2026-12-10T21:45:00+03:00",
+      "hall": "1",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Джон Гамбург",
+        "original_title": "Знакомство с Факерами: Новая глава",
+        "duration_min": 120,
+        "age": 16,
+        "genres": [
+          "комедия"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -5525,6 +4467,33 @@
       }
     },
     {
+      "venue": "poravkino",
+      "source_id": "45724",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2026-12-10T22:00:00+03:00",
+      "hall": "Премьер",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Фрэнсис Лоуренс",
+        "original_title": "Голодные игры: Рассвет жатвы",
+        "duration_min": 165,
+        "age": 18,
+        "genres": [
+          "боевик",
+          "триллер",
+          "фантастика"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
       "venue": "mirage",
       "source_id": "bb7bc238-708c-4ac8-bceb-5ff1384043ad",
       "title": "Ноябрь 63",
@@ -5542,7 +4511,7 @@
           "криминал",
           "биография"
         ],
-        "age": "16+",
+        "age": "18+",
         "film_id": 7715
       }
     },
@@ -5566,6 +4535,32 @@
         ],
         "age": "18+",
         "film_id": 7662
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45725",
+      "title": "Ёлки 13",
+      "start": "2026-12-10T22:20:00+03:00",
+      "hall": "3",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
+        "original_title": "Ёлки 13",
+        "duration_min": 95,
+        "age": 12,
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -5631,6 +4626,138 @@
         ],
         "age": "18+",
         "film_id": 7723
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45726",
+      "title": "Очень сказочные дела",
+      "start": "2026-12-10T23:00:00+03:00",
+      "hall": "Малый синий",
+      "price_min": 350,
+      "price_max": 350,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Миша Семичев, Роман Ким",
+        "original_title": "Очень сказочные дела",
+        "duration_min": 130,
+        "age": 18,
+        "genres": [
+          "комедия",
+          "фэнтези"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45727",
+      "title": "Человек с мешком",
+      "start": "2026-12-10T23:10:00+03:00",
+      "hall": "2",
+      "price_min": 350,
+      "price_max": 350,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Адам Шенкман",
+        "original_title": "Человек с мешком",
+        "duration_min": 115,
+        "age": 16,
+        "genres": [
+          "боевик",
+          "комедия",
+          "семейный",
+          "фэнтези"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45728",
+      "title": "Ёлки 13",
+      "start": "2026-12-10T23:15:00+03:00",
+      "hall": "Малый красный",
+      "price_min": 350,
+      "price_max": 350,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "Россия",
+        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
+        "original_title": "Ёлки 13",
+        "duration_min": 95,
+        "age": 12,
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45729",
+      "title": "Чернила",
+      "start": "2026-12-10T23:20:00+03:00",
+      "hall": "4",
+      "price_min": 350,
+      "price_max": 350,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США, Франция, Великобритания",
+        "director": "Дэнни Бойл",
+        "original_title": "Чернила",
+        "duration_min": 125,
+        "age": 18,
+        "genres": [
+          "биографический",
+          "драма",
+          "триллер"
+        ],
+        "is_pushkin": false
+      }
+    },
+    {
+      "venue": "poravkino",
+      "source_id": "45730",
+      "title": "Знакомство с Факерами: Новая глава",
+      "start": "2026-12-10T23:45:00+03:00",
+      "hall": "1",
+      "price_min": 350,
+      "price_max": 350,
+      "language": null,
+      "tags": [],
+      "url": "https://poravkino.ru/",
+      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
+      "extra": {
+        "year": 2026,
+        "country": "США",
+        "director": "Джон Гамбург",
+        "original_title": "Знакомство с Факерами: Новая глава",
+        "duration_min": 120,
+        "age": 16,
+        "genres": [
+          "комедия"
+        ],
+        "is_pushkin": false
       }
     },
     {
@@ -5801,7 +4928,7 @@
         "year": 2026,
         "age": "18+",
         "duration_min": 70,
-        "synopsis": "Найдя белый свисток своей матери Лайзы, Рико решает спуститься на самое дно загадочной Бездны. Вместе с ней отправляется робот Рэг, надеющийся вернуть потерянные воспоминания. Пройдя через опасности и тяжелые испытания, герои находят новых друзей. Теперь Рико, Рэг, Нанати и принцесса Фапута продолжают путешествие к…",
+        "synopsis": "Маленькая Рико отправляется в Бездну на поиски пропавшей без вести мамы. В этом зловещем месте опасность подстерегает девочку на каждом шагу, но рядом с ней всегда её верный друг Рэг — робот с человеческой душой. К ним присоединяются Нанати, ставшая жертвой проклятия, и загадочная принцесса Фапута. Друзей ждут суровые…",
         "director": "Масаюки Кодзима",
         "genres": [
           "аниме",
@@ -5905,7 +5032,7 @@
           "биография"
         ],
         "country": "Россия",
-        "free_places": 439,
+        "free_places": 438,
         "online_sale": true
       }
     },
@@ -6221,7 +5348,7 @@
           "триллер"
         ],
         "country": "Великобритания, США, Франция",
-        "free_places": 110,
+        "free_places": 108,
         "online_sale": true
       }
     },
@@ -6275,7 +5402,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 191,
+        "free_places": 190,
         "online_sale": true
       }
     },
@@ -6624,7 +5751,7 @@
         "year": 2026,
         "age": "18+",
         "duration_min": 70,
-        "synopsis": "Найдя белый свисток своей матери Лайзы, Рико решает спуститься на самое дно загадочной Бездны. Вместе с ней отправляется робот Рэг, надеющийся вернуть потерянные воспоминания. Пройдя через опасности и тяжелые испытания, герои находят новых друзей. Теперь Рико, Рэг, Нанати и принцесса Фапута продолжают путешествие к…",
+        "synopsis": "Маленькая Рико отправляется в Бездну на поиски пропавшей без вести мамы. В этом зловещем месте опасность подстерегает девочку на каждом шагу, но рядом с ней всегда её верный друг Рэг — робот с человеческой душой. К ним присоединяются Нанати, ставшая жертвой проклятия, и загадочная принцесса Фапута. Друзей ждут суровые…",
         "director": "Масаюки Кодзима",
         "genres": [
           "аниме",
@@ -6827,6 +5954,31 @@
       }
     },
     {
+      "venue": "domkino",
+      "source_id": "87ae7ec734d2",
+      "title": "Отпуск по обмену",
+      "start": "2026-12-11T16:30:00+03:00",
+      "hall": "Синий зал",
+      "price_min": 450,
+      "price_max": 450,
+      "language": "дублирование",
+      "tags": [],
+      "url": "https://www.domkino.spb.ru/films/otpusk_po_obmenu/",
+      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
+      "extra": {
+        "year": 2006,
+        "country": "США",
+        "duration_min": 136,
+        "age": "18+",
+        "original_title": "The Holiday",
+        "director": "Нэнси Майерс",
+        "genres": [
+          "мелодрама",
+          "комедия"
+        ]
+      }
+    },
+    {
       "venue": "mirage",
       "source_id": "6a3a1937-29ca-4120-b7b0-ee1625537db1",
       "title": "Ноябрь 63",
@@ -6844,7 +5996,7 @@
           "криминал",
           "биография"
         ],
-        "age": "16+",
+        "age": "18+",
         "film_id": 7715
       }
     },
@@ -6974,7 +6126,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 438,
+        "free_places": 436,
         "online_sale": true
       }
     },
@@ -7255,7 +6407,7 @@
           "комедия"
         ],
         "country": "Россия",
-        "free_places": 183,
+        "free_places": 161,
         "online_sale": true
       }
     },
@@ -7433,7 +6585,7 @@
           "триллер"
         ],
         "country": "Великобритания, США, Франция",
-        "free_places": 105,
+        "free_places": 102,
         "online_sale": true
       }
     },
@@ -8057,7 +7209,7 @@
           "драма"
         ],
         "country": "Россия",
-        "free_places": 110,
+        "free_places": 107,
         "online_sale": true
       }
     },
@@ -8447,7 +7599,7 @@
         "year": 2026,
         "age": "18+",
         "duration_min": 70,
-        "synopsis": "Найдя белый свисток своей матери Лайзы, Рико решает спуститься на самое дно загадочной Бездны. Вместе с ней отправляется робот Рэг, надеющийся вернуть потерянные воспоминания. Пройдя через опасности и тяжелые испытания, герои находят новых друзей. Теперь Рико, Рэг, Нанати и принцесса Фапута продолжают путешествие к…",
+        "synopsis": "Маленькая Рико отправляется в Бездну на поиски пропавшей без вести мамы. В этом зловещем месте опасность подстерегает девочку на каждом шагу, но рядом с ней всегда её верный друг Рэг — робот с человеческой душой. К ним присоединяются Нанати, ставшая жертвой проклятия, и загадочная принцесса Фапута. Друзей ждут суровые…",
         "director": "Масаюки Кодзима",
         "genres": [
           "аниме",
@@ -8551,7 +7703,7 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 427,
+        "free_places": 421,
         "online_sale": true
       }
     },
@@ -8697,7 +7849,7 @@
           "криминал"
         ],
         "country": "СССР",
-        "free_places": 136,
+        "free_places": 132,
         "online_sale": true
       }
     },
@@ -8885,7 +8037,7 @@
           "триллер"
         ],
         "country": "Великобритания, США, Франция",
-        "free_places": 105,
+        "free_places": 102,
         "online_sale": true
       }
     },
@@ -8911,7 +8063,7 @@
           "биография"
         ],
         "country": "Россия",
-        "free_places": 431,
+        "free_places": 419,
         "online_sale": true
       }
     },
@@ -9174,7 +8326,7 @@
           "байопик"
         ],
         "country": "Германия, Канада, Франция",
-        "free_places": 110,
+        "free_places": 109,
         "online_sale": true
       }
     },
@@ -9218,7 +8370,7 @@
           "криминал",
           "биография"
         ],
-        "age": "16+",
+        "age": "18+",
         "film_id": 7715
       }
     },
@@ -9489,7 +8641,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 106,
+        "free_places": 104,
         "online_sale": true
       }
     },
@@ -9640,7 +8792,7 @@
         "year": 2026,
         "age": "18+",
         "duration_min": 70,
-        "synopsis": "Найдя белый свисток своей матери Лайзы, Рико решает спуститься на самое дно загадочной Бездны. Вместе с ней отправляется робот Рэг, надеющийся вернуть потерянные воспоминания. Пройдя через опасности и тяжелые испытания, герои находят новых друзей. Теперь Рико, Рэг, Нанати и принцесса Фапута продолжают путешествие к…",
+        "synopsis": "Маленькая Рико отправляется в Бездну на поиски пропавшей без вести мамы. В этом зловещем месте опасность подстерегает девочку на каждом шагу, но рядом с ней всегда её верный друг Рэг — робот с человеческой душой. К ним присоединяются Нанати, ставшая жертвой проклятия, и загадочная принцесса Фапута. Друзей ждут суровые…",
         "director": "Масаюки Кодзима",
         "genres": [
           "аниме",
@@ -9935,7 +9087,7 @@
           "триллер"
         ],
         "country": "Великобритания, США, Франция",
-        "free_places": 439,
+        "free_places": 434,
         "online_sale": true
       }
     },
@@ -10282,7 +9434,7 @@
           "биография"
         ],
         "country": "Россия",
-        "free_places": 429,
+        "free_places": 419,
         "online_sale": true
       }
     },
@@ -10617,7 +9769,7 @@
           "анимационное приключение"
         ],
         "country": "Япония",
-        "free_places": 280,
+        "free_places": 271,
         "online_sale": true
       }
     },
@@ -10691,7 +9843,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 161,
+        "free_places": 160,
         "online_sale": true
       }
     },
@@ -10758,7 +9910,7 @@
         "year": 2026,
         "age": "18+",
         "duration_min": 70,
-        "synopsis": "Найдя белый свисток своей матери Лайзы, Рико решает спуститься на самое дно загадочной Бездны. Вместе с ней отправляется робот Рэг, надеющийся вернуть потерянные воспоминания. Пройдя через опасности и тяжелые испытания, герои находят новых друзей. Теперь Рико, Рэг, Нанати и принцесса Фапута продолжают путешествие к…",
+        "synopsis": "Маленькая Рико отправляется в Бездну на поиски пропавшей без вести мамы. В этом зловещем месте опасность подстерегает девочку на каждом шагу, но рядом с ней всегда её верный друг Рэг — робот с человеческой душой. К ним присоединяются Нанати, ставшая жертвой проклятия, и загадочная принцесса Фапута. Друзей ждут суровые…",
         "director": "Масаюки Кодзима",
         "genres": [
           "аниме",
@@ -10959,7 +10111,7 @@
           "комедия"
         ],
         "country": "Россия",
-        "free_places": 132,
+        "free_places": 129,
         "online_sale": true
       }
     },
@@ -11033,7 +10185,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 437,
+        "free_places": 435,
         "online_sale": true
       }
     },
@@ -11197,7 +10349,7 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 97,
+        "free_places": 92,
         "online_sale": true
       }
     },
@@ -11366,7 +10518,7 @@
           "криминал",
           "биография"
         ],
-        "age": "16+",
+        "age": "18+",
         "film_id": 7715
       }
     },
@@ -11462,7 +10614,7 @@
       "venue": "lenfilm",
       "source_id": "6b1840c94000005000a79278",
       "title": "Падший",
-      "start": "2026-12-14T12:00:00+03:00",
+      "start": "2026-12-14T12:50:00+03:00",
       "hall": "1",
       "price_min": 300,
       "price_max": 300,
@@ -11508,9 +10660,9 @@
     },
     {
       "venue": "lenfilm",
-      "source_id": "6b16b02c3e0000500045181c",
-      "title": "Сумерки. Сага. Рассвет: Часть 1",
-      "start": "2026-12-14T14:30:00+03:00",
+      "source_id": "6b1957913c0000a9001f7fbc",
+      "title": "Созданный в бездне: Тайна пробуждения",
+      "start": "2026-12-14T15:20:00+03:00",
       "hall": "1",
       "price_min": 400,
       "price_max": 400,
@@ -11521,16 +10673,18 @@
       "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
       "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-14",
       "extra": {
-        "release_id": 467,
-        "year": 2011,
-        "duration_min": 117,
+        "release_id": 26141,
+        "year": 2026,
+        "duration_min": 70,
         "age": "18+",
         "genres": [
+          "приключения",
+          "драма",
           "фэнтези",
-          "мелодрама"
+          "фантастика"
         ],
-        "country": "США",
-        "free_places": 193,
+        "country": "Япония",
+        "free_places": 194,
         "online_sale": true
       }
     },
@@ -11580,7 +10734,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 194,
+        "free_places": 193,
         "online_sale": true
       }
     },
@@ -11698,6 +10852,32 @@
         "age": "18+",
         "price_raw": "35000 ₽",
         "film_id": 7702
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b1957f03c00004d001f81ba",
+      "title": "Было не было",
+      "start": "2026-12-15T11:50:00+03:00",
+      "hall": "1",
+      "price_min": 250,
+      "price_max": 250,
+      "language": null,
+      "tags": [],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-15",
+      "extra": {
+        "release_id": 26132,
+        "year": 2025,
+        "age": "18+",
+        "genres": [
+          "драма",
+          "роуд-муви",
+          "мелодрама"
+        ],
+        "country": "Россия",
+        "free_places": 194,
+        "online_sale": true
       }
     },
     {
@@ -11822,7 +11002,7 @@
           "магическая сказка"
         ],
         "country": "Россия",
-        "free_places": 187,
+        "free_places": 188,
         "online_sale": true
       }
     },
@@ -11906,7 +11086,7 @@
         "year": 2026,
         "duration_min": 105,
         "age": "18+",
-        "free_places": 283,
+        "free_places": 273,
         "online_sale": true
       }
     },
@@ -11933,7 +11113,7 @@
           "анимационное приключение"
         ],
         "country": "Япония",
-        "free_places": 155,
+        "free_places": 153,
         "online_sale": true
       }
     },
