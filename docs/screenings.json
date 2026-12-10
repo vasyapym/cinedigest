@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:21:19.919417+03:00",
+  "generated_at": "2026-12-10T22:39:59.055906+03:00",
   "window_start": "2026-12-10",
   "window_end": "2026-12-16",
   "statuses": [
@@ -7,85 +7,85 @@
       "venue": "domkino",
       "ok": true,
       "count": 38,
-      "fetched_at": "2026-12-10T21:21:38.036716+03:00",
+      "fetched_at": "2026-12-10T22:40:11.243669+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 18.117
+      "seconds": 12.188
     },
     {
       "venue": "rodina",
       "ok": true,
       "count": 106,
-      "fetched_at": "2026-12-10T21:22:23.181033+03:00",
+      "fetched_at": "2026-12-10T22:40:54.437824+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 28,
-      "seconds": 45.144
+      "seconds": 43.194
     },
     {
       "venue": "avrora",
       "ok": true,
-      "count": 57,
-      "fetched_at": "2026-12-10T21:22:30.230575+03:00",
+      "count": 56,
+      "fetched_at": "2026-12-10T22:41:01.541034+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 7.049
+      "seconds": 7.103
     },
     {
       "venue": "poravkino",
       "ok": true,
-      "count": 63,
-      "fetched_at": "2026-12-10T21:22:36.499610+03:00",
+      "count": 59,
+      "fetched_at": "2026-12-10T22:41:07.160733+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 6.269
+      "seconds": 5.62
     },
     {
       "venue": "lenfilm",
       "ok": true,
       "count": 22,
-      "fetched_at": "2026-12-10T21:22:42.859645+03:00",
+      "fetched_at": "2026-12-10T22:41:13.390061+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 6.36
+      "seconds": 6.229
     },
     {
       "venue": "outcinema",
       "ok": true,
       "count": 12,
-      "fetched_at": "2026-12-10T21:22:43.280429+03:00",
+      "fetched_at": "2026-12-10T22:41:13.656502+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 1,
-      "seconds": 0.421
+      "seconds": 0.266
     },
     {
       "venue": "mirage",
       "ok": true,
-      "count": 131,
-      "fetched_at": "2026-12-10T21:22:51.856255+03:00",
+      "count": 130,
+      "fetched_at": "2026-12-10T22:41:21.656139+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 8.576
+      "seconds": 8.0
     }
   ],
   "screenings": [
@@ -447,109 +447,6 @@
       }
     },
     {
-      "venue": "poravkino",
-      "source_id": "45722",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-10T21:30:00+03:00",
-      "hall": "VIP",
-      "price_min": 900,
-      "price_max": 900,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "eca2ec57-46a0-41ff-9d11-1e1a6c842b7b",
-      "title": "Скрудж",
-      "start": "2026-12-10T21:40:00+03:00",
-      "hall": "5",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/eca2ec57-46a0-41ff-9d11-1e1a6c842b7b/",
-      "source_url": "https://www.mirage.ru/spb/schedule/10.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "16+",
-        "film_id": 7559
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b16b5613e00004a004533e1",
-      "title": "Чернила",
-      "start": "2026-12-10T21:45:00+03:00",
-      "hall": "Малый",
-      "price_min": 550,
-      "price_max": 550,
-      "language": null,
-      "tags": [
-        "SUB"
-      ],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-10",
-      "extra": {
-        "release_id": 26297,
-        "year": 2026,
-        "duration_min": 117,
-        "age": "18+",
-        "genres": [
-          "драма",
-          "биография",
-          "триллер"
-        ],
-        "country": "Великобритания, США, Франция",
-        "free_places": 98,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45723",
-      "title": "Знакомство с Факерами: Новая глава",
-      "start": "2026-12-10T21:45:00+03:00",
-      "hall": "1",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Джон Гамбург",
-        "original_title": "Знакомство с Факерами: Новая глава",
-        "duration_min": 120,
-        "age": 16,
-        "genres": [
-          "комедия"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "mirage",
       "source_id": "83401372-f5b8-4633-9b4e-6473d9cd995a",
       "title": "Увидеть всё",
@@ -569,33 +466,6 @@
         ],
         "age": "18+",
         "film_id": 7660
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45724",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-10T22:00:00+03:00",
-      "hall": "Премьер",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
       }
     },
     {
@@ -640,32 +510,6 @@
         ],
         "age": "18+",
         "film_id": 7662
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45725",
-      "title": "Ёлки 13",
-      "start": "2026-12-10T22:20:00+03:00",
-      "hall": "3",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-10",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
-        "original_title": "Ёлки 13",
-        "duration_min": 95,
-        "age": 12,
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "is_pushkin": false
       }
     },
     {
@@ -1933,7 +1777,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 189,
+        "free_places": 187,
         "online_sale": true
       }
     },
@@ -3349,7 +3193,7 @@
     },
     {
       "venue": "mirage",
-      "source_id": "c3d9cacb-6ee3-43dc-9c21-2230ceeb87e7",
+      "source_id": "54b7f7027cc5",
       "title": "Отпуск по обмену",
       "start": "2026-12-11T18:45:00+03:00",
       "hall": "6",
@@ -3357,7 +3201,7 @@
       "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/c3d9cacb-6ee3-43dc-9c21-2230ceeb87e7/",
+      "url": null,
       "source_url": "https://www.mirage.ru/spb/schedule/11.12.2026/cinema/1/",
       "extra": {
         "genres": [
@@ -3493,7 +3337,7 @@
           "комедия"
         ],
         "country": "Россия",
-        "free_places": 143,
+        "free_places": 141,
         "online_sale": true
       }
     },
@@ -4048,7 +3892,7 @@
           "биография"
         ],
         "country": "Россия",
-        "free_places": 426,
+        "free_places": 425,
         "online_sale": true
       }
     },
@@ -4894,7 +4738,7 @@
           "магическая сказка"
         ],
         "country": "Россия",
-        "free_places": 439,
+        "free_places": 436,
         "online_sale": true
       }
     },
@@ -5134,7 +4978,7 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 397,
+        "free_places": 395,
         "online_sale": true
       }
     },
@@ -5468,7 +5312,7 @@
           "триллер"
         ],
         "country": "Великобритания, США, Франция",
-        "free_places": 92,
+        "free_places": 90,
         "online_sale": true
       }
     },
@@ -5494,7 +5338,7 @@
           "биография"
         ],
         "country": "Россия",
-        "free_places": 396,
+        "free_places": 393,
         "online_sale": true
       }
     },
@@ -5896,7 +5740,7 @@
           "фэнтези"
         ],
         "country": "США",
-        "free_places": 432,
+        "free_places": 429,
         "online_sale": true
       }
     },
@@ -6072,7 +5916,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 104,
+        "free_places": 102,
         "online_sale": true
       }
     },
@@ -7200,7 +7044,7 @@
           "анимационное приключение"
         ],
         "country": "Япония",
-        "free_places": 244,
+        "free_places": 238,
         "online_sale": true
       }
     },
@@ -10467,7 +10311,7 @@
           "шоу"
         ],
         "country": "Италия",
-        "free_places": 312,
+        "free_places": 311,
         "online_sale": true
       }
     },
