@@ -1,761 +1,94 @@
 {
-  "generated_at": "2026-12-11T23:49:59.204129+03:00",
-  "window_start": "2026-12-11",
-  "window_end": "2026-12-17",
+  "generated_at": "2026-12-12T01:04:04.703617+03:00",
+  "window_start": "2026-12-12",
+  "window_end": "2026-12-18",
   "statuses": [
     {
       "venue": "domkino",
       "ok": true,
-      "count": 109,
-      "fetched_at": "2026-12-11T23:50:19.511693+03:00",
+      "count": 85,
+      "fetched_at": "2026-12-12T01:04:18.220435+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 20.308
+      "seconds": 13.517
     },
     {
       "venue": "rodina",
       "ok": true,
-      "count": 105,
-      "fetched_at": "2026-12-11T23:51:12.348949+03:00",
+      "count": 122,
+      "fetched_at": "2026-12-12T01:05:07.820934+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
-      "requests": 32,
-      "seconds": 52.837
+      "requests": 31,
+      "seconds": 49.6
     },
     {
       "venue": "avrora",
       "ok": true,
       "count": 46,
-      "fetched_at": "2026-12-11T23:51:20.579650+03:00",
+      "fetched_at": "2026-12-12T01:05:14.842092+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 8.23
+      "seconds": 7.02
     },
     {
       "venue": "poravkino",
       "ok": true,
       "count": 159,
-      "fetched_at": "2026-12-11T23:51:26.817575+03:00",
+      "fetched_at": "2026-12-12T01:05:20.570428+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 6.238
+      "seconds": 5.728
     },
     {
       "venue": "lenfilm",
       "ok": true,
-      "count": 24,
-      "fetched_at": "2026-12-11T23:51:33.585159+03:00",
+      "count": 29,
+      "fetched_at": "2026-12-12T01:05:27.769468+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
-      "requests": 8,
-      "seconds": 6.768
+      "requests": 9,
+      "seconds": 7.199
     },
     {
       "venue": "outcinema",
       "ok": true,
-      "count": 10,
-      "fetched_at": "2026-12-11T23:51:37.358303+03:00",
+      "count": 7,
+      "fetched_at": "2026-12-12T01:05:28.577774+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 1,
-      "seconds": 3.773
+      "seconds": 0.808
     },
     {
       "venue": "mirage",
       "ok": true,
       "count": 179,
-      "fetched_at": "2026-12-11T23:51:47.602095+03:00",
+      "fetched_at": "2026-12-12T01:05:36.774009+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 10.244
+      "seconds": 8.196
     }
   ],
   "screenings": [
-    {
-      "venue": "domkino",
-      "source_id": "9632632cf6e0",
-      "title": "Вкускилл",
-      "start": "2026-12-11T10:05:00+03:00",
-      "hall": "Синий зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/vkuskill/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2026,
-        "country": "Япония",
-        "duration_min": 88,
-        "age": "18+",
-        "original_title": "チルド",
-        "director": "Юсукэ Ивасаки",
-        "genres": [
-          "ужасы"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "19fc778cd900",
-      "title": "Иллюзия убийства",
-      "start": "2026-12-11T10:20:00+03:00",
-      "hall": "Малый зал",
-      "price_min": 200,
-      "price_max": 200,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/illyuziya_ubiystva/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2025,
-        "country": "Испания",
-        "duration_min": 98,
-        "age": "18+",
-        "original_title": "Reversion",
-        "director": "Джейкоб Сантана",
-        "genres": [
-          "триллер",
-          "детектив"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "79588e1f6ab3",
-      "title": "Пятый элемент",
-      "start": "2026-12-11T10:20:00+03:00",
-      "hall": "Сиреневый зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/pyaty_element/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 1997,
-        "country": "Франция, Великобритания",
-        "duration_min": 126,
-        "age": "18+",
-        "original_title": "The Fifth Element",
-        "director": "Люк Бессон",
-        "genres": [
-          "комедия",
-          "фантастика",
-          "триллер",
-          "боевик"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "65b13645fd83",
-      "title": "Госфорд Парк",
-      "start": "2026-12-11T10:25:00+03:00",
-      "hall": "Белый зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/gosford-park/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2001,
-        "country": "Великобритания, США, Италия",
-        "duration_min": 137,
-        "age": "18+",
-        "original_title": "Gosford Park",
-        "director": "Роберт Олтмен",
-        "genres": [
-          "драма",
-          "комедия"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "fced78576811",
-      "title": "Бумажный тигр",
-      "start": "2026-12-11T10:40:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/bumazhny_tigr/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2026,
-        "country": "Франция, США, Польша, Испания",
-        "duration_min": 115,
-        "age": "18+",
-        "original_title": "Paper Tiger",
-        "director": "Джеймс Грэй",
-        "genres": [
-          "триллер",
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "889cb86b75c4",
-      "title": "Патерсон",
-      "start": "2026-12-11T11:50:00+03:00",
-      "hall": "Синий зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/paterson/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2016,
-        "country": "США",
-        "duration_min": 113,
-        "age": "18+",
-        "original_title": "Paterson",
-        "director": "Джим Джармуш",
-        "genres": [
-          "драма",
-          "комедия"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "2510445e1e1a",
-      "title": "Изгои",
-      "start": "2026-12-11T12:35:00+03:00",
-      "hall": "Малый зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/izgoi759684/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 1983,
-        "country": "США, Франция",
-        "duration_min": 91,
-        "age": "18+",
-        "original_title": "The Outsiders",
-        "director": "Фрэнсис Форд Коппола",
-        "genres": [
-          "драма",
-          "криминал"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "d2a03f815686",
-      "title": "Посторонний",
-      "start": "2026-12-11T12:45:00+03:00",
-      "hall": "Сиреневый зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/postoronniy677668/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2025,
-        "country": "Франция",
-        "duration_min": 122,
-        "age": "18+",
-        "original_title": "L'Étranger",
-        "director": "Франсуа Озон",
-        "genres": [
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "f09be0838af5",
-      "title": "Ноябрь 63",
-      "start": "2026-12-11T12:50:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/noyabr_63/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2026,
-        "country": "Германия, Канада, Франция",
-        "duration_min": 120,
-        "age": "16+",
-        "original_title": "November 1963",
-        "director": "Роланд Жоффе",
-        "genres": [
-          "триллер"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "7fb159b6ee67",
-      "title": "Плетёный муж",
-      "start": "2026-12-11T13:00:00+03:00",
-      "hall": "Белый зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/plet_ny_muzh/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "duration_min": 106,
-        "age": "18+",
-        "original_title": "Wicker",
-        "director": "Алекс Хьюстон Фишер, Элинор Уилсон",
-        "genres": [
-          "фантастика",
-          "фэнтези",
-          "мелодрама",
-          "комедия"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "46d677b8ae22",
-      "title": "Рокки - это я (субтитры)",
-      "start": "2026-12-11T14:05:00+03:00",
-      "hall": "Синий зал",
-      "price_min": 400,
-      "price_max": 400,
-      "language": "английский, русские субтитры",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/roki_-_eto_ya_subtitry/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "duration_min": 129,
-        "age": "18+",
-        "original_title": "I Play Rocky",
-        "director": "Питер Фаррелли",
-        "genres": [
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "94a1be3c596f",
-      "title": "Идеальные дни",
-      "start": "2026-12-11T14:25:00+03:00",
-      "hall": "Малый зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/idealnye_dni/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2023,
-        "country": "Япония, Германия",
-        "duration_min": 123,
-        "age": "18+",
-        "original_title": "Perfect Days",
-        "director": "Вим Вендерс",
-        "genres": [
-          "комедия",
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "a66669391c2d",
-      "title": "Взрослые под присмотром",
-      "start": "2026-12-11T14:55:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/vzroslye_pod_prismotrom/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2026,
-        "country": "Швеция",
-        "duration_min": 108,
-        "age": "18+",
-        "original_title": "Arkipelag",
-        "director": "Алекс Шульман",
-        "genres": [
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "0a07699fd8cc",
-      "title": "Непокой",
-      "start": "2026-12-11T15:10:00+03:00",
-      "hall": "Сиреневый зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": "оригинальный",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/nepokoy/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "duration_min": 86,
-        "age": "18+",
-        "director": "Леонид Шмельков",
-        "genres": [
-          "триллер",
-          "анимация"
-        ]
-      }
-    },
-    {
-      "venue": "outcinema",
-      "source_id": "374778148791",
-      "title": "РЕБЕККА",
-      "start": "2026-12-11T15:45:00+03:00",
-      "hall": null,
-      "price_min": 590,
-      "price_max": 590,
-      "language": "Английский язык, русские субтитры",
-      "tags": [
-        "ХИЧКОК"
-      ],
-      "url": "https://kinowidget.kinoplan.ru/seats/8588/10044043/6b141dfc3f0000be004585da",
-      "source_url": "https://store.tildaapi.com/api/getproductslist/?storepartuid=292580911081&recid=496330277",
-      "extra": {
-        "synopsis": "Молодая девушка переезжает к овдовевшему богачу и начинает постигать тайны, что хранит поместье ее новоиспеченного супруга",
-        "director": "Альфред Хичкок",
-        "country": "США",
-        "year": 1940,
-        "duration_min": 130,
-        "age": "12+",
-        "genres": "триллер, драма, мелодрама, детектив"
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "87ae7ec734d2",
-      "title": "Отпуск по обмену",
-      "start": "2026-12-11T16:30:00+03:00",
-      "hall": "Синий зал",
-      "price_min": 450,
-      "price_max": 450,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/otpusk_po_obmenu/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2006,
-        "country": "США",
-        "duration_min": 136,
-        "age": "18+",
-        "original_title": "The Holiday",
-        "director": "Нэнси Майерс",
-        "genres": [
-          "мелодрама",
-          "комедия"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "7bee858e2fd4",
-      "title": "Добро пожаловать в Декорадо (субтитры)",
-      "start": "2026-12-11T16:45:00+03:00",
-      "hall": "Малый зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": "оригинальный, русские субтитры",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/dobro_pozhalovat_v_dekorado_subtitry/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2025,
-        "country": "Испания",
-        "duration_min": 95,
-        "age": "18+",
-        "original_title": "Decorado",
-        "director": "Альберто Васкес",
-        "genres": [
-          "фэнтези",
-          "ужасы",
-          "комедия"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "4aa7650cd905",
-      "title": "На последнем дыхании",
-      "start": "2026-12-11T16:55:00+03:00",
-      "hall": "Сиреневый зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/na_poslednem_dykhanii816138/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 1960,
-        "country": "Франция",
-        "duration_min": 90,
-        "age": "16+",
-        "original_title": "À bout de souffle",
-        "director": "Жан-Люк Годар",
-        "genres": [
-          "драма",
-          "криминал"
-        ]
-      }
-    },
-    {
-      "venue": "outcinema",
-      "source_id": "554846955192",
-      "title": "ДЬЯВОЛИЦЫ",
-      "start": "2026-12-11T18:20:00+03:00",
-      "hall": null,
-      "price_min": 630,
-      "price_max": 630,
-      "language": "Французский, английский язык, русские субтитры",
-      "tags": [
-        "ЖОРЖ-КЛУЗО"
-      ],
-      "url": "https://kinowidget.kinoplan.ru/seats/8588/10048077/6b141df13e0000ae000340f5",
-      "source_url": "https://store.tildaapi.com/api/getproductslist/?storepartuid=292580911081&recid=496330277",
-      "extra": {
-        "synopsis": "Эталон психологического триллера и один из первых европейских фильмов, созданных под влиянием американского жанра нуар",
-        "director": "Анри Жорж-Клузо",
-        "country": "Франция",
-        "year": 1955,
-        "duration_min": 117,
-        "age": "16+",
-        "genres": "детектив, триллер, криминал"
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "db8bcccd31db",
-      "title": "Мечтать не вредно",
-      "start": "2026-12-11T18:40:00+03:00",
-      "hall": "Сиреневый зал",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/mechtat_ne_vredno/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2026,
-        "country": "Франция",
-        "duration_min": 125,
-        "age": "16+",
-        "original_title": "Le rêve américain",
-        "director": "Антони Марсьяно",
-        "genres": [
-          "комедия"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "c4607f4f26d7",
-      "title": "Дневная красавица (субтитры)",
-      "start": "2026-12-11T18:55:00+03:00",
-      "hall": "Малый зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": "французский, русские субтитры",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/dnevnaya_krasavica_subtitry/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 1967,
-        "country": "Италия, Франция",
-        "original_title": "Belle de jour",
-        "director": "Луис Бунюэль",
-        "genres": [
-          "драма",
-          "мелодрама"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "ffbfd3622121",
-      "title": "Исчезновение",
-      "start": "2026-12-11T19:15:00+03:00",
-      "hall": "Синий зал",
-      "price_min": 500,
-      "price_max": 500,
-      "language": "закадровый",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/ischeznovenie/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2026,
-        "country": "Чили, Испания, Мексика",
-        "duration_min": 110,
-        "age": "18+",
-        "original_title": "El deshielo",
-        "director": "Мануэла Мартелли",
-        "genres": [
-          "детектив",
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "440ec28040dc",
-      "title": "Фьорд",
-      "start": "2026-12-11T20:35:00+03:00",
-      "hall": "Белый зал",
-      "price_min": 400,
-      "price_max": 400,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/ford/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2026,
-        "country": "Румыния, Франция, Норвегия, Дания, Финляндия, Швеция",
-        "duration_min": 146,
-        "age": "18+",
-        "original_title": "Fjord",
-        "director": "Кристиан Мунджиу",
-        "genres": [
-          "драма",
-          "триллер"
-        ]
-      }
-    },
-    {
-      "venue": "outcinema",
-      "source_id": "457401835813",
-      "title": "КРАСАВЧИК АНТОНИО (ПРЕМЬЕРА)",
-      "start": "2026-12-11T20:45:00+03:00",
-      "hall": null,
-      "price_min": 690,
-      "price_max": 690,
-      "language": "Итальянский язык, русские субтитры",
-      "tags": [
-        "МАСТРОЯННИ"
-      ],
-      "url": "https://kinowidget.kinoplan.ru/seats/8588/10086326/6b141dea3d0000ba00f7807f",
-      "source_url": "https://store.tildaapi.com/api/getproductslist/?storepartuid=292580911081&recid=496330277",
-      "extra": {
-        "synopsis": "Вернувшись в родную Катанию с репутацией столичного ловеласа, неотразимый красавец Марчелло Мастроянни женится на прекрасной Клаудии Кардинале, но вскоре становится жертвой лицемерного сицилийского общества",
-        "director": "Мауро Болоньини",
-        "country": "Италия, Франция",
-        "year": 1960,
-        "duration_min": 105,
-        "age": "16+",
-        "genres": "драма, комедия"
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "69aa701ce23f",
-      "title": "Грация",
-      "start": "2026-12-11T20:50:00+03:00",
-      "hall": "Малый зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/graciya609209/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2025,
-        "country": "Италия",
-        "duration_min": 133,
-        "age": "18+",
-        "original_title": "La grazia",
-        "director": "Паоло Соррентино",
-        "genres": [
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "da6ee11abe06",
-      "title": "Мальчик и птица",
-      "start": "2026-12-11T21:00:00+03:00",
-      "hall": "Сиреневый зал",
-      "price_min": 400,
-      "price_max": 400,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/malchik_i_ptica/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2023,
-        "country": "Япония",
-        "duration_min": 124,
-        "age": "16+",
-        "original_title": "君たちはどう生きるか",
-        "director": "Хаяо Миядзаки",
-        "genres": [
-          "мультфильм",
-          "драма",
-          "фэнтези"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "6e2bcce3ad19",
-      "title": "Дневник Бриджит Джонс (субтитры)",
-      "start": "2026-12-11T21:20:00+03:00",
-      "hall": "Синий зал",
-      "price_min": 500,
-      "price_max": 500,
-      "language": "английский, русские субтитры",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/dnevnik_bridzhit_dzhons_subtitry/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/11/",
-      "extra": {
-        "year": 2001,
-        "country": "Великобритания, Франция, Ирландия, США",
-        "duration_min": 96,
-        "age": "18+",
-        "original_title": "Bridget Jones's Diary",
-        "director": "Шэрон Магуайр",
-        "genres": [
-          "комедия"
-        ]
-      }
-    },
     {
       "venue": "poravkino",
       "source_id": "45783",
@@ -968,80 +301,45 @@
     },
     {
       "venue": "rodina",
-      "source_id": "ff90713230c3",
+      "source_id": "14857eb9920a",
       "title": "Ёлки 13",
       "start": "2026-12-12T10:00:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 250,
-      "price_max": 250,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/yolki-13-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "12+",
-        "duration_min": 86,
-        "synopsis": "В канун Нового года в студенческом общежитии Томска четыре сердца оказываются втянуты в череду забавных недоразумений. Тайный подарок, перепутанные признания, ревность, случайные совпадения и одна травма на катке превращают обычный праздник в настоящий эмоциональный квест. Пока каждый уверен, что его чувства…",
-        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников, Антон Федотов",
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "rodina",
-      "source_id": "9a277247bac1",
+      "source_id": "0dcbd0b80f06",
       "title": "Чернила",
       "start": "2026-12-12T10:00:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 250,
-      "price_max": 250,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/chernila-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 117,
-        "synopsis": "Амбициозный медиамагнат Руперт Мердок покупает убыточную газету и поручает дерзкому журналисту Ларри Лэмбу превратить ее в машину сенсаций, используя громкие заголовки, скандалы и сплетни. Но чем выше взлетают продажи, тем быстрее каждый из них становится заложником собственной игры без правил.",
-        "director": "Дэнни Бойл",
-        "genres": [
-          "триллер",
-          "драма",
-          "биография"
-        ],
-        "country": "Великобритания, Франция, США"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "rodina",
-      "source_id": "ce22fe08a5c9",
+      "source_id": "4ce8214ea109",
       "title": "Ведьмин лес",
       "start": "2026-12-12T10:20:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 250,
-      "price_max": 250,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/vedmin-les-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 130,
-        "synopsis": "Издавна мир людей и земли сказочных существ разделяли дремучие леса. Пробраться через них не удавалось никому. Но сейчас обычная девчонка Прю просто обязана это сделать — ведь её младшего брата унесла прилетевшая из волшебной страны стая ворон. Ей придётся не только пройти опасными тропами и повстречаться с…",
-        "director": "Трэвис Найт",
-        "genres": [
-          "мультфильм",
-          "фэнтези",
-          "приключения"
-        ],
-        "country": "США, Великобритания, Канада"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "domkino",
@@ -1413,29 +711,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "782a193e6339",
+      "source_id": "7db3f47d4c5d",
       "title": "Мазерати",
       "start": "2026-12-12T11:35:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 250,
-      "price_max": 250,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/mazerati-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 92,
-        "synopsis": "В 1914 году Альфьери Мазерати открывает свою автомастерскую, а вскоре вместе с младшими братьями Биндо и Эрнесто они создают свой первый спортивный автомобиль. Так начинается история одной из известнейших автомобильных марок — Maserati. Семейному бизнесу предстоит нелегкий путь и соперничество с такими гигантами…",
-        "director": "Роберт Мореско",
-        "genres": [
-          "драма",
-          "биография",
-          "спорт"
-        ],
-        "country": "США, Германия, Великобритания"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "mirage",
@@ -1540,27 +826,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "bc14deb65c42",
+      "source_id": "1b384d191f9a",
       "title": "Падший",
       "start": "2026-12-12T12:05:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 250,
-      "price_max": 250,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/padshij-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 117,
-        "synopsis": "Генетик Иван Розин, не сумев смириться с утратой любимой матери, одержимо работает над научным проектом с целью найти лекарство от смерти и улучшить человеческий геном. Нарушая всё больше этических норм, поглощённый этой идеей учёный похищает двоих детей. Их матери предстоит остановить Ивана и доказать, что его…",
-        "director": "Олег Витвицки",
-        "genres": [
-          "триллер"
-        ],
-        "country": "Россия"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "mirage",
@@ -1689,28 +965,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "0e67e54445cf",
+      "source_id": "f5435f22c1db",
       "title": "Ёлки 13",
       "start": "2026-12-12T12:45:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 250,
-      "price_max": 250,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/yolki-13-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "12+",
-        "duration_min": 86,
-        "synopsis": "В канун Нового года в студенческом общежитии Томска четыре сердца оказываются втянуты в череду забавных недоразумений. Тайный подарок, перепутанные признания, ревность, случайные совпадения и одна травма на катке превращают обычный праздник в настоящий эмоциональный квест. Пока каждый уверен, что его чувства…",
-        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников, Антон Федотов",
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "avrora",
@@ -1861,28 +1126,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "e393b424c22f",
+      "source_id": "9c179e74d470",
       "title": "Вершина",
       "start": "2026-12-12T13:20:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 300,
-      "price_max": 300,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/vershina-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 113,
-        "synopsis": "В лагерь альпинистов ночью прибывает человек-загадка Дмитрий Зорин, который сразу начинает раздражать всех вокруг. Никто не знает, кто он и зачем здесь, но в составе группы любителей из десяти человек ему предстоит подняться на вершину горы под присмотром трех гидов. Опытные проводники знают, что погода портится и…",
-        "director": "Юрий Быков",
-        "genres": [
-          "триллер",
-          "драма"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "avrora",
@@ -1955,31 +1209,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "8aebea08568a",
+      "source_id": "c058a008693c",
       "title": "Созданный в Бездне: Тайна пробуждения",
       "start": "2026-12-12T13:55:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 250,
-      "price_max": 250,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/sozdannyj-v-bezdne-tajna-probuzhdeniya-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 70,
-        "synopsis": "Маленькая Рико отправляется в Бездну на поиски пропавшей без вести мамы. В этом зловещем месте опасность подстерегает девочку на каждом шагу, но рядом с ней всегда её верный друг Рэг — робот с человеческой душой. К ним присоединяются Нанати, ставшая жертвой проклятия, и загадочная принцесса Фапута. Друзей ждут суровые…",
-        "director": "Масаюки Кодзима",
-        "genres": [
-          "аниме",
-          "мультфильм",
-          "фэнтези",
-          "фантастика",
-          "приключения"
-        ],
-        "country": "Япония"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "mirage",
@@ -2156,28 +1396,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "0735de21b715",
+      "source_id": "1ed88d867dbd",
       "title": "Дива",
       "start": "2026-12-12T14:30:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 250,
-      "price_max": 250,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/diva-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "16+",
-        "duration_min": 125,
-        "synopsis": "Юная Майя обладает феноменальным голосом и мгновенно становится сенсацией большой сцены. Невероятный успех вызывает зависть у признанных примадонн, и вокруг певицы складывается заговор. Майя открывает обратную сторону триумфа и пытается понять, чем же на самом деле является её голос ― даром, способным изменить судьбу…",
-        "director": "Анна Меликян",
-        "genres": [
-          "драма",
-          "фэнтези"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "poravkino",
@@ -2228,7 +1457,7 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 344,
+        "free_places": 343,
         "online_sale": true
       }
     },
@@ -2358,54 +1587,31 @@
     },
     {
       "venue": "rodina",
-      "source_id": "a8f040c611ef",
+      "source_id": "83b09d71cc88",
       "title": "Мазерати",
       "start": "2026-12-12T15:20:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 250,
-      "price_max": 250,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": "SUB",
       "tags": [],
-      "url": "https://rodinakino.ru/events/mazerati-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 92,
-        "synopsis": "В 1914 году Альфьери Мазерати открывает свою автомастерскую, а вскоре вместе с младшими братьями Биндо и Эрнесто они создают свой первый спортивный автомобиль. Так начинается история одной из известнейших автомобильных марок — Maserati. Семейному бизнесу предстоит нелегкий путь и соперничество с такими гигантами…",
-        "director": "Роберт Мореско",
-        "genres": [
-          "драма",
-          "биография",
-          "спорт"
-        ],
-        "country": "США, Германия, Великобритания"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "rodina",
-      "source_id": "8a3d9bf6ad95",
+      "source_id": "f1f17280bdd2",
       "title": "Песни джиннов",
       "start": "2026-12-12T15:25:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 300,
-      "price_max": 300,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/pesni-dzhinnov-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 93,
-        "synopsis": "Две актрисы блуждают по улицам Варанаси в новогоднюю ночь. Тем временем герои из Гоа готовят музыкальное мероприятие с участием звезд эстрады. Однажды они окажутся на корабле, где будут по очереди рассказывать свои истории. Корабль поплывет по тихой реке, а на берегу все-все-все будут прислушиваться: и летучие мыши в…",
-        "director": "Роман Михайлов",
-        "genres": [
-          "музыка",
-          "драма"
-        ],
-        "country": "Россия, Индия"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "avrora",
@@ -2454,7 +1660,7 @@
           "криминал"
         ],
         "country": "СССР",
-        "free_places": 116,
+        "free_places": 114,
         "online_sale": true
       }
     },
@@ -2804,27 +2010,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "fe1696e57dd9",
+      "source_id": "2c27df895771",
       "title": "Курентзис: Утопия",
       "start": "2026-12-12T17:00:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 700,
-      "price_max": 700,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": "SUB",
       "tags": [],
-      "url": "https://rodinakino.ru/events/kurentzis-utopia-2023",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2023,
-        "age": "12+",
-        "duration_min": 91,
-        "synopsis": "Программа первого концерта «Утопия» включает произведения, эталонно воплощающие творческие установки своей эпохи – первых десятилетий XX века. Оркестр исполняет Третью оркестровую сюиту Игоря Стравинского из балета «Жар-Птица» и два сочинения Мориса Равеля: Вторую сюиту из балета «Дафнис и Хлоя» и хореографическую…",
-        "director": "Теодор Курентзис",
-        "genres": [
-          "концерт"
-        ],
-        "country": "Австрия"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "poravkino",
@@ -2856,28 +2052,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "aa242c6abcfc",
+      "source_id": "7feae0cbf0f9",
       "title": "Ёлки 13",
       "start": "2026-12-12T17:15:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 350,
-      "price_max": 350,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/yolki-13-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "12+",
-        "duration_min": 86,
-        "synopsis": "В канун Нового года в студенческом общежитии Томска четыре сердца оказываются втянуты в череду забавных недоразумений. Тайный подарок, перепутанные признания, ревность, случайные совпадения и одна травма на катке превращают обычный праздник в настоящий эмоциональный квест. Пока каждый уверен, что его чувства…",
-        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников, Антон Федотов",
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "avrora",
@@ -2902,7 +2087,7 @@
           "триллер"
         ],
         "country": "Великобритания, США, Франция",
-        "free_places": 78,
+        "free_places": 76,
         "online_sale": true
       }
     },
@@ -3176,29 +2361,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "1f4b683f5dd9",
+      "source_id": "665cafa9fa06",
       "title": "Сумерки. Сага. Рассвет: Часть 1",
       "start": "2026-12-12T18:45:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 350,
-      "price_max": 350,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/sumerki-saga-rassvet-chast-1-2011",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2011,
-        "age": "18+",
-        "duration_min": 117,
-        "synopsis": "Белла и Эдвард наконец решают пожениться и начать новую жизнь вместе. Но вскоре после свадьбы Белла узнает, что ждет ребенка. Джейкоб, который все еще любит Беллу, тяжело переживает ее выбор и беспокоится, что беременность угрожает ее жизни. Эдвард и его семья делают все возможное, чтобы спасти Беллу и защитить…",
-        "director": "Билл Кондон",
-        "genres": [
-          "фэнтези",
-          "драма",
-          "мелодрама"
-        ],
-        "country": "США"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "lenfilm",
@@ -3221,7 +2394,7 @@
           "магическая сказка"
         ],
         "country": "Россия",
-        "free_places": 152,
+        "free_places": 150,
         "online_sale": true
       }
     },
@@ -3254,28 +2427,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "0358410decbc",
+      "source_id": "47be21d57e66",
       "title": "Лето с Моникой. АртПоказ",
       "start": "2026-12-12T19:00:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 600,
-      "price_max": 600,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": "SUB",
       "tags": [],
-      "url": "https://rodinakino.ru/events/leto-s-monikoj-artpokaz-1953",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 1953,
-        "age": "18+",
-        "duration_min": 98,
-        "synopsis": "Ранняя драма Ингмара Бергмана в духе неореализма. Юные Моника и Харри бегут из унылого Стокгольма на остров Орнё. В этом райском уголке они проводят самое счастливое лето, занимаются любовью и мечтают о семейном счастье. Но приходит осень, и героям приходится вернуться в город — к той самой реальности, от которой они…",
-        "director": "Ингмар Бергман",
-        "genres": [
-          "драма",
-          "мелодрама"
-        ],
-        "country": "Швеция"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "mirage",
@@ -3639,7 +2801,7 @@
           "фэнтези"
         ],
         "country": "США",
-        "free_places": 415,
+        "free_places": 414,
         "online_sale": true
       }
     },
@@ -3669,31 +2831,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "4604cea5d7b7",
+      "source_id": "8c842de1dff7",
       "title": "Гнев улья",
       "start": "2026-12-12T20:50:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 350,
-      "price_max": 350,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/gnev-ulya-2025",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2025,
-        "age": "18+",
-        "duration_min": 131,
-        "synopsis": "Небольшой город в штате Оклахома. Харизматичный Амзиа Кинг руководит группой блюграсс-музыкантов и одновременно управляет ведущим в городе предприятием по производству мёда. Однажды в город возвращается Катери, его приёмная дочь, и Амзиа решает восстановить связь и привлечь девушку к семейному бизнесу, предложив…",
-        "director": "Эндрю Паттерсон",
-        "genres": [
-          "драма",
-          "комедия",
-          "детектив",
-          "криминал",
-          "музыка"
-        ],
-        "country": "США, Великобритания"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "poravkino",
@@ -3803,29 +2951,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "2b3fb673dcf7",
+      "source_id": "4c04fb9c653a",
       "title": "Чернила",
       "start": "2026-12-12T21:05:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 400,
-      "price_max": 400,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": "SUB",
       "tags": [],
-      "url": "https://rodinakino.ru/events/chernila-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 117,
-        "synopsis": "Амбициозный медиамагнат Руперт Мердок покупает убыточную газету и поручает дерзкому журналисту Ларри Лэмбу превратить ее в машину сенсаций, используя громкие заголовки, скандалы и сплетни. Но чем выше взлетают продажи, тем быстрее каждый из них становится заложником собственной игры без правил.",
-        "director": "Дэнни Бойл",
-        "genres": [
-          "триллер",
-          "драма",
-          "биография"
-        ],
-        "country": "Великобритания, Франция, США"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "domkino",
@@ -3880,27 +3016,17 @@
     },
     {
       "venue": "rodina",
-      "source_id": "7668076f5122",
+      "source_id": "0d4a4478c554",
       "title": "Падший",
       "start": "2026-12-12T21:20:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 350,
-      "price_max": 350,
+      "hall": null,
+      "price_min": null,
+      "price_max": null,
       "language": null,
       "tags": [],
-      "url": "https://rodinakino.ru/events/padshij-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 117,
-        "synopsis": "Генетик Иван Розин, не сумев смириться с утратой любимой матери, одержимо работает над научным проектом с целью найти лекарство от смерти и улучшить человеческий геном. Нарушая всё больше этических норм, поглощённый этой идеей учёный похищает двоих детей. Их матери предстоит остановить Ивана и доказать, что его…",
-        "director": "Олег Витвицки",
-        "genres": [
-          "триллер"
-        ],
-        "country": "Россия"
-      }
+      "url": null,
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {}
     },
     {
       "venue": "domkino",
@@ -5366,7 +4492,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/vsadnik-bez-golovy-1973g-lenfilm-1973",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 1973,
         "age": "16+",
@@ -6473,7 +5599,7 @@
           "анимационное приключение"
         ],
         "country": "Япония",
-        "free_places": 212,
+        "free_places": 210,
         "online_sale": true
       }
     },
@@ -6964,7 +6090,7 @@
       "language": "SUB",
       "tags": [],
       "url": "https://rodinakino.ru/events/zemlyanichnaya-polyana-artpokaz-1957",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 1957,
         "age": "18+",
@@ -7197,7 +6323,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 413,
+        "free_places": 410,
         "online_sale": true
       }
     },
@@ -8733,7 +7859,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/les-hranitel-zhizni-2025",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2025,
         "age": "12+",
@@ -8938,7 +8064,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/golodnye-igry-rassvet-zhatvy-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -11459,7 +10585,7 @@
           "мелодрама"
         ],
         "country": "Россия",
-        "free_places": 194,
+        "free_places": 193,
         "online_sale": true
       }
     },
@@ -11496,7 +10622,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/aleksandr-i-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2026,
         "age": "12+",
@@ -12562,7 +11688,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/art-lektorij-murilo-put-hudozhnika-2017",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2017,
         "age": "12+",
@@ -14695,7 +13821,7 @@
       "language": "SUB",
       "tags": [],
       "url": "https://rodinakino.ru/events/theatrehd-kurentzis-karmen-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -15121,7 +14247,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/tri-bogatyrya-i-gusi-lebedi-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2026,
         "age": "6+",
@@ -15172,7 +14298,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/zima-v-prostokvashino-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2026,
         "age": "6+",
@@ -15197,7 +14323,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/5-santimetrov-v-sekundu-2025",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2025,
         "age": "16+",
@@ -15248,7 +14374,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/tri-bogatyrya-i-gusi-lebedi-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2026,
         "age": "6+",
@@ -15406,7 +14532,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/lilya-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -15482,7 +14608,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/zima-v-prostokvashino-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2026,
         "age": "6+",
@@ -15532,7 +14658,7 @@
       "language": "SUB",
       "tags": [],
       "url": "https://rodinakino.ru/events/unesennye-prizrakami-2001",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2001,
         "age": "12+",
@@ -15556,7 +14682,7 @@
       "language": "SUB",
       "tags": [],
       "url": "https://rodinakino.ru/events/5-santimetrov-v-sekundu-2025",
-      "source_url": "https://rodinakino.ru/?date=2026/12/11",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
       "extra": {
         "year": 2025,
         "age": "16+",
@@ -15697,6 +14823,568 @@
         "country": "Россия",
         "free_places": 194,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "942dfea4decb",
+      "title": "5 сантиметров в секунду",
+      "start": "2026-12-18T10:00:00+03:00",
+      "hall": "Малый 1 зал",
+      "price_min": 250,
+      "price_max": 250,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/5-santimetrov-v-sekundu-2025",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2025,
+        "age": "16+",
+        "duration_min": 121,
+        "synopsis": "Ещё в начальной школе Такаки и Акари стали лучшими друзьями. Но через несколько лет ребята вынужденно расстаются, когда семьи обоих переезжают. После года разлуки Такаки садится в поезд и едет на встречу с Акари, а в его голове проносятся воспоминания о проведённом вместе времени.",
+        "director": "Ёсиюки Окаяма",
+        "genres": [
+          "мелодрама",
+          "драма"
+        ],
+        "country": "Япония"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "469751706095",
+      "title": "Три богатыря и Гуси-лебеди",
+      "start": "2026-12-18T10:30:00+03:00",
+      "hall": "Малый 2 зал",
+      "price_min": 250,
+      "price_max": 250,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/tri-bogatyrya-i-gusi-lebedi-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "6+",
+        "duration_min": 81,
+        "synopsis": "Гуси-лебеди похитили детей прямо из-под носа у отцов-молодцов: Ильи, Добрыни и Алёши. Делать нечего, пора в квест-дорогу собираться вдоль молочных рек и кисельных берегов, а по пути отбиваться от разных сказочных злодеев не руками и ногами, а больше головой. Смекалка — первое дело в борьбе с гусями, лебедями и птицами…",
+        "director": "Федор Дмитриев",
+        "genres": [
+          "мультфильм",
+          "приключения",
+          "семейный"
+        ],
+        "country": "Россия"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "46ea0626c6dd",
+      "title": "Ёлки 13",
+      "start": "2026-12-18T11:45:00+03:00",
+      "hall": "Большой зал",
+      "price_min": 250,
+      "price_max": 250,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/yolki-13-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "12+",
+        "duration_min": 86,
+        "synopsis": "В канун Нового года в студенческом общежитии Томска четыре сердца оказываются втянуты в череду забавных недоразумений. Тайный подарок, перепутанные признания, ревность, случайные совпадения и одна травма на катке превращают обычный праздник в настоящий эмоциональный квест. Пока каждый уверен, что его чувства…",
+        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников, Антон Федотов",
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "country": "Пушкинская карта, Россия"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "dd1198ba4120",
+      "title": "Зима в Простоквашино",
+      "start": "2026-12-18T12:05:00+03:00",
+      "hall": "Малый 2 зал",
+      "price_min": 250,
+      "price_max": 250,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/zima-v-prostokvashino-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "6+",
+        "duration_min": 95,
+        "synopsis": "В Простоквашино наступила зима, но холодно не только на улице: Матроскин и Шарик поссорились и разделили дом, а в семье Дяди Фёдора назревают свои проблемы. Чтобы помирить друзей и собрать всех вместе на Новый год, Дядя Фёдор отправляется в деревню. Тем временем в Простоквашино съезжаются его родители и почтальоны из…",
+        "director": "Сарик Андреасян",
+        "genres": [
+          "семейный",
+          "приключения"
+        ],
+        "country": "Россия"
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b16acd93e00004a0044e870",
+      "title": "Унесенные призраками. 25 лет. Версия с субтитрами",
+      "start": "2026-12-18T12:15:00+03:00",
+      "hall": "1",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [
+        "SUB"
+      ],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-18",
+      "extra": {
+        "release_id": 26447,
+        "year": 2001,
+        "duration_min": 124,
+        "age": "12+",
+        "genres": [
+          "анимационное приключение"
+        ],
+        "country": "Япония",
+        "free_places": 192,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "f7add4e67253",
+      "title": "Песни джиннов",
+      "start": "2026-12-18T12:15:00+03:00",
+      "hall": "Малый 1 зал",
+      "price_min": 250,
+      "price_max": 250,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/pesni-dzhinnov-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 93,
+        "synopsis": "Две актрисы блуждают по улицам Варанаси в новогоднюю ночь. Тем временем герои из Гоа готовят музыкальное мероприятие с участием звезд эстрады. Однажды они окажутся на корабле, где будут по очереди рассказывать свои истории. Корабль поплывет по тихой реке, а на берегу все-все-все будут прислушиваться: и летучие мыши в…",
+        "director": "Роман Михайлов",
+        "genres": [
+          "музыка",
+          "драма"
+        ],
+        "country": "Россия, Индия"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "a62d72bbb6f3",
+      "title": "Мазерати",
+      "start": "2026-12-18T13:25:00+03:00",
+      "hall": "Большой зал",
+      "price_min": 270,
+      "price_max": 270,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/mazerati-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 92,
+        "synopsis": "В 1914 году Альфьери Мазерати открывает свою автомастерскую, а вскоре вместе с младшими братьями Биндо и Эрнесто они создают свой первый спортивный автомобиль. Так начинается история одной из известнейших автомобильных марок — Maserati. Семейному бизнесу предстоит нелегкий путь и соперничество с такими гигантами…",
+        "director": "Роберт Мореско",
+        "genres": [
+          "драма",
+          "биография",
+          "спорт"
+        ],
+        "country": "США, Германия, Великобритания"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "ac504a1e1190",
+      "title": "Падший",
+      "start": "2026-12-18T13:55:00+03:00",
+      "hall": "Малый 2 зал",
+      "price_min": 250,
+      "price_max": 250,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/padshij-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 117,
+        "synopsis": "Генетик Иван Розин, не сумев смириться с утратой любимой матери, одержимо работает над научным проектом с целью найти лекарство от смерти и улучшить человеческий геном. Нарушая всё больше этических норм, поглощённый этой идеей учёный похищает двоих детей. Их матери предстоит остановить Ивана и доказать, что его…",
+        "director": "Олег Витвицки",
+        "genres": [
+          "триллер"
+        ],
+        "country": "Россия"
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b16ac3a3f00004e0017e056",
+      "title": "Дневник Бриджит Джонс (версия с субтитрами)",
+      "start": "2026-12-18T14:45:00+03:00",
+      "hall": "1",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [
+        "SUB"
+      ],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-18",
+      "extra": {
+        "release_id": 26322,
+        "year": 2001,
+        "duration_min": 97,
+        "age": "18+",
+        "genres": [
+          "романтическая комедия"
+        ],
+        "country": "Великобритания, Франция, Ирландия, США",
+        "free_places": 193,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "2771bbd41349",
+      "title": "Созданный в Бездне: Тайна пробуждения",
+      "start": "2026-12-18T15:10:00+03:00",
+      "hall": "Большой зал",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/sozdannyj-v-bezdne-tajna-probuzhdeniya-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 70,
+        "synopsis": "Маленькая Рико отправляется в Бездну на поиски пропавшей без вести мамы. В этом зловещем месте опасность подстерегает девочку на каждом шагу, но рядом с ней всегда её верный друг Рэг — робот с человеческой душой. К ним присоединяются Нанати, ставшая жертвой проклятия, и загадочная принцесса Фапута. Друзей ждут суровые…",
+        "director": "Масаюки Кодзима",
+        "genres": [
+          "аниме",
+          "мультфильм",
+          "фэнтези",
+          "фантастика",
+          "приключения"
+        ],
+        "country": "Япония"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "e929216a105f",
+      "title": "Унесенные призраками",
+      "start": "2026-12-18T16:10:00+03:00",
+      "hall": "Малый 2 зал",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/unesennye-prizrakami-2001",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2001,
+        "age": "12+",
+        "duration_min": 125,
+        "synopsis": "Тихиро с мамой и папой переезжают в новый дом. Заблудившись по дороге, они оказываются в странном пустынном городе, где их ждет великолепный пир. Родители с жадностью набрасываются на еду и к ужасу девочки превращаются в свиней, став пленниками злой колдуньи Юбабы. Теперь, оказавшись одна среди волшебных существ и…",
+        "director": "Хаяо Миядзаки",
+        "genres": [
+          "аниме"
+        ],
+        "country": "Япония"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "8ea48fcbf5c6",
+      "title": "Три богатыря и Гуси-лебеди",
+      "start": "2026-12-18T16:20:00+03:00",
+      "hall": "Малый 1 зал",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/tri-bogatyrya-i-gusi-lebedi-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "6+",
+        "duration_min": 81,
+        "synopsis": "Гуси-лебеди похитили детей прямо из-под носа у отцов-молодцов: Ильи, Добрыни и Алёши. Делать нечего, пора в квест-дорогу собираться вдоль молочных рек и кисельных берегов, а по пути отбиваться от разных сказочных злодеев не руками и ногами, а больше головой. Смекалка — первое дело в борьбе с гусями, лебедями и птицами…",
+        "director": "Федор Дмитриев",
+        "genres": [
+          "мультфильм",
+          "приключения",
+          "семейный"
+        ],
+        "country": "Россия"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "c59caadd248b",
+      "title": "Дива",
+      "start": "2026-12-18T16:35:00+03:00",
+      "hall": "Большой зал",
+      "price_min": 350,
+      "price_max": 350,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/diva-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "16+",
+        "duration_min": 125,
+        "synopsis": "Юная Майя обладает феноменальным голосом и мгновенно становится сенсацией большой сцены. Невероятный успех вызывает зависть у признанных примадонн, и вокруг певицы складывается заговор. Майя открывает обратную сторону триумфа и пытается понять, чем же на самом деле является её голос ― даром, способным изменить судьбу…",
+        "director": "Анна Меликян",
+        "genres": [
+          "драма",
+          "фэнтези"
+        ],
+        "country": "Пушкинская карта, Россия"
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b169bb73f000026004bcc28",
+      "title": "Созданный в бездне: Тайна пробуждения",
+      "start": "2026-12-18T16:45:00+03:00",
+      "hall": "1",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-18",
+      "extra": {
+        "release_id": 26141,
+        "year": 2026,
+        "duration_min": 70,
+        "age": "18+",
+        "genres": [
+          "приключения",
+          "драма",
+          "фэнтези",
+          "фантастика"
+        ],
+        "country": "Япония",
+        "free_places": 194,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "7fe0697f1f6c",
+      "title": "Лиля",
+      "start": "2026-12-18T18:00:00+03:00",
+      "hall": "Малый 1 зал",
+      "price_min": 350,
+      "price_max": 350,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/lilya-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 146,
+        "synopsis": "1915 год, Первая мировая война. В Петрограде молодой поэт-футурист Владимир Маяковский знакомится с семейной парой — Лилей и Осипом Бриками. Он читает им свою поэму «Облако в штанах», Лиля и Осип сразу и навсегда влюбляются в поэзию Маяковского, понимая, что перед ними необыкновенный талант, поэтический гений. А…",
+        "director": "Вера Сторожева",
+        "genres": [
+          "драма",
+          "мелодрама"
+        ],
+        "country": "Россия"
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b15a43c3f0000a600484605",
+      "title": "Времена любви",
+      "start": "2026-12-18T18:20:00+03:00",
+      "hall": "1",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-18",
+      "extra": {
+        "release_id": 26328,
+        "year": 2026,
+        "duration_min": 73,
+        "age": "18+",
+        "genres": [
+          "драма"
+        ],
+        "country": "Россия",
+        "free_places": 194,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "3c67c0505ad2",
+      "title": "Сумерки. Сага. Рассвет: Часть 1",
+      "start": "2026-12-18T18:35:00+03:00",
+      "hall": "Малый 2 зал",
+      "price_min": 350,
+      "price_max": 350,
+      "language": "SUB",
+      "tags": [],
+      "url": "https://rodinakino.ru/events/sumerki-saga-rassvet-chast-1-2011",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2011,
+        "age": "18+",
+        "duration_min": 117,
+        "synopsis": "Белла и Эдвард наконец решают пожениться и начать новую жизнь вместе. Но вскоре после свадьбы Белла узнает, что ждет ребенка. Джейкоб, который все еще любит Беллу, тяжело переживает ее выбор и беспокоится, что беременность угрожает ее жизни. Эдвард и его семья делают все возможное, чтобы спасти Беллу и защитить…",
+        "director": "Билл Кондон",
+        "genres": [
+          "фэнтези",
+          "драма",
+          "мелодрама"
+        ],
+        "country": "США"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "bacdbe560b6a",
+      "title": "Персона. АртПоказ",
+      "start": "2026-12-18T19:00:00+03:00",
+      "hall": "Большой зал",
+      "price_min": 600,
+      "price_max": 600,
+      "language": "SUB",
+      "tags": [],
+      "url": "https://rodinakino.ru/events/persona-artpokaz-1966",
+      "source_url": "https://rodinakino.ru/?date=2026/12/12",
+      "extra": {
+        "year": 1966,
+        "age": "18+",
+        "duration_min": 85,
+        "synopsis": "Знаменитая актриса Элизабет Фоглер внезапно замолкает прямо во время спектакля и с тех пор перестает разговаривать со всеми. Физически и психически она здорова, но как будто оцепенела. Вывести ее из этого состояния призвана медсестра Альма, и вдвоем они отправляются в изолированный домик у моря. Элизабет будто бы…",
+        "director": "Ингмар Бергман",
+        "genres": [
+          "драма",
+          "триллер"
+        ],
+        "country": "Швеция"
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b1129eb3c00008100f5aa9a",
+      "title": "Дебют (версия с субтитрами)",
+      "start": "2026-12-18T20:00:00+03:00",
+      "hall": "1",
+      "price_min": 600,
+      "price_max": 600,
+      "language": null,
+      "tags": [
+        "SUB"
+      ],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-18",
+      "extra": {
+        "release_id": 26487,
+        "year": 2026,
+        "duration_min": 105,
+        "age": "18+",
+        "free_places": 138,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "8e8339b423d5",
+      "title": "Ведьмин лес",
+      "start": "2026-12-18T20:45:00+03:00",
+      "hall": "Малый 1 зал",
+      "price_min": 350,
+      "price_max": 350,
+      "language": "SUB",
+      "tags": [],
+      "url": "https://rodinakino.ru/events/vedmin-les-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 130,
+        "synopsis": "Издавна мир людей и земли сказочных существ разделяли дремучие леса. Пробраться через них не удавалось никому. Но сейчас обычная девчонка Прю просто обязана это сделать — ведь её младшего брата унесла прилетевшая из волшебной страны стая ворон. Ей придётся не только пройти опасными тропами и повстречаться с…",
+        "director": "Трэвис Найт",
+        "genres": [
+          "мультфильм",
+          "фэнтези",
+          "приключения"
+        ],
+        "country": "США, Великобритания, Канада"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "dbb721bd7277",
+      "title": "5 сантиметров в секунду",
+      "start": "2026-12-18T20:50:00+03:00",
+      "hall": "Малый 2 зал",
+      "price_min": 350,
+      "price_max": 350,
+      "language": "SUB",
+      "tags": [],
+      "url": "https://rodinakino.ru/events/5-santimetrov-v-sekundu-2025",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2025,
+        "age": "16+",
+        "duration_min": 121,
+        "synopsis": "Ещё в начальной школе Такаки и Акари стали лучшими друзьями. Но через несколько лет ребята вынужденно расстаются, когда семьи обоих переезжают. После года разлуки Такаки садится в поезд и едет на встречу с Акари, а в его голове проносятся воспоминания о проведённом вместе времени.",
+        "director": "Ёсиюки Окаяма",
+        "genres": [
+          "мелодрама",
+          "драма"
+        ],
+        "country": "Япония"
+      }
+    },
+    {
+      "venue": "rodina",
+      "source_id": "0eb2d826ad62",
+      "title": "Чернила",
+      "start": "2026-12-18T21:00:00+03:00",
+      "hall": "Большой зал",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://rodinakino.ru/events/chernila-2026",
+      "source_url": "https://rodinakino.ru/?date=2026/12/18",
+      "extra": {
+        "year": 2026,
+        "age": "18+",
+        "duration_min": 117,
+        "synopsis": "Амбициозный медиамагнат Руперт Мердок покупает убыточную газету и поручает дерзкому журналисту Ларри Лэмбу превратить ее в машину сенсаций, используя громкие заголовки, скандалы и сплетни. Но чем выше взлетают продажи, тем быстрее каждый из них становится заложником собственной игры без правил.",
+        "director": "Дэнни Бойл",
+        "genres": [
+          "триллер",
+          "драма",
+          "биография"
+        ],
+        "country": "Великобритания, Франция, США"
       }
     }
   ]
