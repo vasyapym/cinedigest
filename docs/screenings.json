@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:03:36.258952+03:00",
+  "generated_at": "2026-12-13T23:00:18.723709+03:00",
   "window_start": "2026-12-13",
   "window_end": "2026-12-19",
   "statuses": [
@@ -7,85 +7,85 @@
       "venue": "domkino",
       "ok": true,
       "count": 63,
-      "fetched_at": "2026-12-13T22:03:52.260726+03:00",
+      "fetched_at": "2026-12-13T23:00:53.487171+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 16.002
+      "seconds": 34.763
     },
     {
       "venue": "rodina",
       "ok": true,
       "count": 103,
-      "fetched_at": "2026-12-13T22:04:39.951268+03:00",
+      "fetched_at": "2026-12-13T23:01:40.537349+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 31,
-      "seconds": 47.691
+      "seconds": 47.05
     },
     {
       "venue": "avrora",
-      "ok": true,
+      "ok": false,
       "count": 25,
       "fetched_at": "2026-12-13T22:04:46.914559+03:00",
-      "stale": false,
+      "stale": true,
       "suspicious": false,
-      "error": null,
+      "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='kinokassa.kinoplan24.ru', port=443): Max retries exceeded with url: /api/v2/release/playbill?city_id=2&date=2026-12-13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kinokassa.kinoplan24.ru', port=443) at 0x7864a227e2d0>, 'Connection to kinokassa.kinoplan24.ru timed out. (connect timeout=5.0)'))",
       "warning": null,
       "requests": 8,
-      "seconds": 6.963
+      "seconds": 58.601
     },
     {
       "venue": "poravkino",
       "ok": true,
-      "count": 60,
-      "fetched_at": "2026-12-13T22:04:52.498424+03:00",
+      "count": 59,
+      "fetched_at": "2026-12-13T23:02:44.763984+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 5.584
+      "seconds": 5.624
     },
     {
       "venue": "lenfilm",
-      "ok": true,
+      "ok": false,
       "count": 25,
       "fetched_at": "2026-12-13T22:04:58.745173+03:00",
-      "stale": false,
+      "stale": true,
       "suspicious": false,
-      "error": null,
+      "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='kinokassa.kinoplan24.ru', port=443): Max retries exceeded with url: /api/v2/app?with_cities=true&cinema_id=2387 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kinokassa.kinoplan24.ru', port=443) at 0x7864a227fd70>, 'Connection to kinokassa.kinoplan24.ru timed out. (connect timeout=5.0)'))",
       "warning": null,
-      "requests": 8,
-      "seconds": 6.247
+      "requests": 4,
+      "seconds": 27.606
     },
     {
       "venue": "outcinema",
       "ok": true,
-      "count": 19,
-      "fetched_at": "2026-12-13T22:04:59.192737+03:00",
+      "count": 14,
+      "fetched_at": "2026-12-13T23:03:12.781398+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 1,
-      "seconds": 0.448
+      "seconds": 0.411
     },
     {
       "venue": "mirage",
       "ok": true,
-      "count": 113,
-      "fetched_at": "2026-12-13T22:05:07.143399+03:00",
+      "count": 109,
+      "fetched_at": "2026-12-13T23:03:20.913804+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 7.95
+      "seconds": 8.132
     }
   ],
   "screenings": [
@@ -188,30 +188,6 @@
       }
     },
     {
-      "venue": "outcinema",
-      "source_id": "887079773561",
-      "title": "ОРФЕЙ",
-      "start": "2026-12-13T11:20:00+03:00",
-      "hall": null,
-      "price_min": 590,
-      "price_max": 590,
-      "language": "Французский язык, русские субтитры",
-      "tags": [
-        "ЭКСПЕРИМЕНТАЛЬНОЕ"
-      ],
-      "url": "https://kinowidget.kinoplan.ru/seats/8588/10018027/6b141eae3f0000af0045872b",
-      "source_url": "https://store.tildaapi.com/api/getproductslist/?storepartuid=292580911081&recid=496330277",
-      "extra": {
-        "synopsis": "Древний миф о любви поэта и дриады переезжает в отрешенную от реальности Францию 50-х",
-        "director": "Жан Кокто",
-        "country": "Франция",
-        "year": 1950,
-        "duration_min": 95,
-        "age": "16+",
-        "genres": "фэнтези, драма, мелодрама"
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "0d017fb2e537",
       "title": "Патерсон",
@@ -285,30 +261,6 @@
         "genres": [
           "драма"
         ]
-      }
-    },
-    {
-      "venue": "outcinema",
-      "source_id": "277913456342",
-      "title": "ФАУСТ",
-      "start": "2026-12-13T13:20:00+03:00",
-      "hall": null,
-      "price_min": 590,
-      "price_max": 590,
-      "language": "Немое кино, русские субтитры",
-      "tags": [
-        "МУРНАУ"
-      ],
-      "url": "https://kinowidget.kinoplan.ru/seats/8588/10049618/6b141eb63e00008900034282",
-      "source_url": "https://store.tildaapi.com/api/getproductslist/?storepartuid=292580911081&recid=496330277",
-      "extra": {
-        "synopsis": "Классическая трагедия Гете играет новыми красками и живет безмолвными звуками в величественном немом монохроме, созданном рукой Фридриха Мурнау",
-        "director": "Фридрих Вильгельм Мурнау",
-        "country": "Германия",
-        "year": 1926,
-        "duration_min": 107,
-        "age": "12+",
-        "genres": "ужасы, драма, фэнтези"
       }
     },
     {
@@ -386,30 +338,6 @@
       }
     },
     {
-      "venue": "outcinema",
-      "source_id": "109684290531",
-      "title": "ТОКИЙСКАЯ ПОВЕСТЬ",
-      "start": "2026-12-13T15:35:00+03:00",
-      "hall": null,
-      "price_min": 630,
-      "price_max": 630,
-      "language": "Японский язык, русские субтитры",
-      "tags": [
-        "ЯПОНСКАЯ КЛАССИКА"
-      ],
-      "url": "https://kinowidget.kinoplan.ru/seats/8588/10027240/6b141ebe3d0000c500f780de",
-      "source_url": "https://store.tildaapi.com/api/getproductslist/?storepartuid=292580911081&recid=496330277",
-      "extra": {
-        "synopsis": "Сказ о родителях и детях, чьи узы рискуют разорваться в любой момент",
-        "director": "Ясудзиро Одзу",
-        "country": "Япония",
-        "year": 1953,
-        "duration_min": 136,
-        "age": "16+",
-        "genres": "драма"
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "0a5f0a2e25ff",
       "title": "Параллельные истории",
@@ -483,30 +411,6 @@
       }
     },
     {
-      "venue": "outcinema",
-      "source_id": "543305934492",
-      "title": "ЧУДО НА 34-Й УЛИЦЕ",
-      "start": "2026-12-13T18:20:00+03:00",
-      "hall": null,
-      "price_min": 660,
-      "price_max": 660,
-      "language": "Английский язык, русские субтитры",
-      "tags": [
-        "РОЖДЕСТВЕНСКИЙ ГОЛЛИВУД"
-      ],
-      "url": "https://kinowidget.kinoplan.ru/seats/8588/10020369/6b141ece3d0000b200f780ee",
-      "source_url": "https://store.tildaapi.com/api/getproductslist/?storepartuid=292580911081&recid=496330277",
-      "extra": {
-        "synopsis": "Милая история о том, как старик, наряженный в костюм Санта-Клауса, внезапно становится спасителем Рождества",
-        "director": "Джордж Ситон",
-        "country": "США",
-        "year": 1947,
-        "duration_min": 96,
-        "age": "12+",
-        "genres": "драма, комедия, семейный"
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "7e7b182b7596",
       "title": "Дневник Бриджит Джонс (субтитры)",
@@ -574,30 +478,6 @@
         "genres": [
           "хоррор"
         ]
-      }
-    },
-    {
-      "venue": "outcinema",
-      "source_id": "919375200211",
-      "title": "КВАРТИРА",
-      "start": "2026-12-13T20:25:00+03:00",
-      "hall": null,
-      "price_min": 660,
-      "price_max": 660,
-      "language": "Английский язык, русские субтитры",
-      "tags": [
-        "РОЖДЕСТВЕНСКИЙ ГОЛЛИВУД"
-      ],
-      "url": "https://kinowidget.kinoplan.ru/seats/8588/10020663/6b141edf3e000054000342aa",
-      "source_url": "https://store.tildaapi.com/api/getproductslist/?storepartuid=292580911081&recid=496330277",
-      "extra": {
-        "synopsis": "Умное и веселое кино, которое умело притворяется «всего лишь голливудской комедией», однако несет в себе гораздо больше",
-        "director": "Билли Уайлдер",
-        "country": "США",
-        "year": 1960,
-        "duration_min": 125,
-        "age": "16+",
-        "genres": "драма, мелодрама, комедия"
       }
     },
     {
@@ -727,94 +607,6 @@
     },
     {
       "venue": "mirage",
-      "source_id": "2315609c-5f1b-47d5-8708-922cef9f541e",
-      "title": "Чернила",
-      "start": "2026-12-13T21:30:00+03:00",
-      "hall": "5",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/2315609c-5f1b-47d5-8708-922cef9f541e/",
-      "source_url": "https://www.mirage.ru/spb/schedule/13.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "драма",
-          "биография"
-        ],
-        "age": "18+",
-        "film_id": 7720
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "fe233327-ae5d-47cd-a240-97090417482c",
-      "title": "Сумерки. Сага. Рассвет: Часть 1",
-      "start": "2026-12-13T21:40:00+03:00",
-      "hall": "2",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/fe233327-ae5d-47cd-a240-97090417482c/",
-      "source_url": "https://www.mirage.ru/spb/schedule/13.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "мелодрама",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7719
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "79e03cbd-ca69-4424-bd8a-ed734d1e5c5c",
-      "title": "Ноябрь 63",
-      "start": "2026-12-13T22:00:00+03:00",
-      "hall": "6",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/79e03cbd-ca69-4424-bd8a-ed734d1e5c5c/",
-      "source_url": "https://www.mirage.ru/spb/schedule/13.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "триллер",
-          "криминал",
-          "биография"
-        ],
-        "age": "18+",
-        "film_id": 7715
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "f9c65e7b-1d9b-4c57-a0c4-e83764b6e774",
-      "title": "Отпуск по обмену",
-      "start": "2026-12-13T22:10:00+03:00",
-      "hall": "4",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/f9c65e7b-1d9b-4c57-a0c4-e83764b6e774/",
-      "source_url": "https://www.mirage.ru/spb/schedule/13.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "мелодрама",
-          "Мираж х Охта Парк"
-        ],
-        "age": "18+",
-        "film_id": 7726
-      }
-    },
-    {
-      "venue": "mirage",
       "source_id": "f32583a1-ab9c-4638-9d03-b9d3cb8f40b1",
       "title": "Знакомство с Факерами: Новая глава",
       "start": "2026-12-13T22:20:00+03:00",
@@ -832,35 +624,6 @@
         ],
         "age": "18+",
         "film_id": 7723
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "45880",
-      "title": "Плетёный муж",
-      "start": "2026-12-13T22:25:00+03:00",
-      "hall": "VIP",
-      "price_min": 800,
-      "price_max": 800,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-13",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания, Австралия",
-        "director": "Алекс Хьюстон Фишер, Элинор Уилсон",
-        "original_title": "Плетеный муж",
-        "duration_min": 110,
-        "age": 18,
-        "genres": [
-          "драма",
-          "комедия",
-          "мелодрама",
-          "фантастика",
-          "фэнтези"
-        ],
-        "is_pushkin": false
       }
     },
     {
