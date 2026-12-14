@@ -2,85 +2,85 @@
   {
     "venue": "domkino",
     "ok": true,
-    "count": 63,
-    "fetched_at": "2026-12-13T23:00:53.487171+03:00",
+    "count": 42,
+    "fetched_at": "2026-12-14T06:17:41.803660+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 7,
-    "seconds": 34.763
+    "seconds": 15.568
   },
   {
     "venue": "rodina",
     "ok": true,
-    "count": 103,
-    "fetched_at": "2026-12-13T23:01:40.537349+03:00",
+    "count": 118,
+    "fetched_at": "2026-12-14T06:18:33.404101+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
-    "requests": 31,
-    "seconds": 47.05
+    "requests": 32,
+    "seconds": 51.6
   },
   {
     "venue": "avrora",
-    "ok": false,
+    "ok": true,
     "count": 25,
-    "fetched_at": "2026-12-13T22:04:46.914559+03:00",
-    "stale": true,
+    "fetched_at": "2026-12-14T06:18:41.658399+03:00",
+    "stale": false,
     "suspicious": false,
-    "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='kinokassa.kinoplan24.ru', port=443): Max retries exceeded with url: /api/v2/release/playbill?city_id=2&date=2026-12-13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kinokassa.kinoplan24.ru', port=443) at 0x7864a227e2d0>, 'Connection to kinokassa.kinoplan24.ru timed out. (connect timeout=5.0)'))",
+    "error": null,
     "warning": null,
     "requests": 8,
-    "seconds": 58.601
+    "seconds": 8.254
   },
   {
     "venue": "poravkino",
     "ok": true,
-    "count": 59,
-    "fetched_at": "2026-12-13T23:02:44.763984+03:00",
+    "count": 54,
+    "fetched_at": "2026-12-14T06:18:48.030788+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 7,
-    "seconds": 5.624
+    "seconds": 6.372
   },
   {
     "venue": "lenfilm",
-    "ok": false,
-    "count": 25,
-    "fetched_at": "2026-12-13T22:04:58.745173+03:00",
-    "stale": true,
+    "ok": true,
+    "count": 30,
+    "fetched_at": "2026-12-14T06:18:55.948957+03:00",
+    "stale": false,
     "suspicious": false,
-    "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='kinokassa.kinoplan24.ru', port=443): Max retries exceeded with url: /api/v2/app?with_cities=true&cinema_id=2387 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kinokassa.kinoplan24.ru', port=443) at 0x7864a227fd70>, 'Connection to kinokassa.kinoplan24.ru timed out. (connect timeout=5.0)'))",
+    "error": null,
     "warning": null,
-    "requests": 4,
-    "seconds": 27.606
+    "requests": 9,
+    "seconds": 7.918
   },
   {
     "venue": "outcinema",
     "ok": true,
-    "count": 14,
-    "fetched_at": "2026-12-13T23:03:12.781398+03:00",
+    "count": 19,
+    "fetched_at": "2026-12-14T06:18:56.530518+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 1,
-    "seconds": 0.411
+    "seconds": 0.582
   },
   {
     "venue": "mirage",
     "ok": true,
-    "count": 109,
-    "fetched_at": "2026-12-13T23:03:20.913804+03:00",
+    "count": 107,
+    "fetched_at": "2026-12-14T06:19:06.554226+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 7,
-    "seconds": 8.132
+    "seconds": 10.023
   }
 ]
