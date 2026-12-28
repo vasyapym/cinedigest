@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:03:09.554005+03:00",
+  "generated_at": "2026-12-28T17:29:02.951506+03:00",
   "window_start": "2026-12-28",
   "window_end": "2027-01-03",
   "statuses": [
@@ -13,79 +13,79 @@
       "error": "fetch failed: HttpError: ConnectionError: HTTPSConnectionPool(host='www.domkino.spb.ru', port=443): Max retries exceeded with url: /schedule/2026/12/28/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.domkino.spb.ru', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
       "warning": null,
       "requests": 4,
-      "seconds": 9.131
+      "seconds": 9.509
     },
     {
       "venue": "rodina",
       "ok": true,
-      "count": 105,
-      "fetched_at": "2026-12-28T16:04:06.649814+03:00",
+      "count": 102,
+      "fetched_at": "2026-12-28T17:30:03.844223+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 30,
-      "seconds": 47.965
+      "seconds": 51.383
     },
     {
       "venue": "avrora",
       "ok": true,
-      "count": 67,
-      "fetched_at": "2026-12-28T16:04:14.065984+03:00",
+      "count": 66,
+      "fetched_at": "2026-12-28T17:30:11.798795+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 7.412
+      "seconds": 7.951
     },
     {
       "venue": "poravkino",
       "ok": true,
-      "count": 130,
-      "fetched_at": "2026-12-28T16:04:19.991282+03:00",
+      "count": 125,
+      "fetched_at": "2026-12-28T17:30:17.798567+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 5.925
+      "seconds": 6.0
     },
     {
       "venue": "lenfilm",
       "ok": true,
       "count": 19,
-      "fetched_at": "2026-12-28T16:04:25.448622+03:00",
+      "fetched_at": "2026-12-28T17:30:23.346660+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 5.457
+      "seconds": 5.548
     },
     {
       "venue": "outcinema",
       "ok": true,
       "count": 14,
-      "fetched_at": "2026-12-28T16:04:25.838151+03:00",
+      "fetched_at": "2026-12-28T17:30:25.086919+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 1,
-      "seconds": 0.39
+      "seconds": 1.74
     },
     {
       "venue": "mirage",
       "ok": true,
-      "count": 96,
-      "fetched_at": "2026-12-28T16:04:34.343541+03:00",
+      "count": 92,
+      "fetched_at": "2026-12-28T17:30:34.030073+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 8.505
+      "seconds": 8.943
     }
   ],
   "screenings": [
@@ -285,177 +285,6 @@
       }
     },
     {
-      "venue": "mirage",
-      "source_id": "c757d482-c76c-480a-aeb7-acdeeef5dea9",
-      "title": "Дебют",
-      "start": "2026-12-28T15:45:00+03:00",
-      "hall": "6",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/c757d482-c76c-480a-aeb7-acdeeef5dea9/",
-      "source_url": "https://www.mirage.ru/spb/schedule/28.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма"
-        ],
-        "age": "18+",
-        "film_id": 7744
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46681",
-      "title": "Чернила",
-      "start": "2026-12-28T16:05:00+03:00",
-      "hall": "VIP",
-      "price_min": 700,
-      "price_max": 700,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-28",
-      "extra": {
-        "year": 2026,
-        "country": "США, Франция, Великобритания",
-        "director": "Дэнни Бойл",
-        "original_title": "Чернила",
-        "duration_min": 125,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "драма",
-          "триллер"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "99a002ec2f86",
-      "title": "Лиля",
-      "start": "2026-12-28T16:10:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 200,
-      "price_max": 200,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/lilya-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/28",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 146,
-        "synopsis": "1915 год, Первая мировая война. В Петрограде молодой поэт-футурист Владимир Маяковский знакомится с семейной парой — Лилей и Осипом Бриками. Он читает им свою поэму «Облако в штанах», Лиля и Осип сразу и навсегда влюбляются в поэзию Маяковского, понимая, что перед ними необыкновенный талант, поэтический гений. А…",
-        "director": "Вера Сторожева",
-        "genres": [
-          "драма",
-          "мелодрама"
-        ],
-        "country": "Россия"
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "efbcabcf-921b-4ed7-b703-893b305b2a6d",
-      "title": "Гарри Поттер и Дары Смерти: Часть II",
-      "start": "2026-12-28T16:20:00+03:00",
-      "hall": "4",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/efbcabcf-921b-4ed7-b703-893b305b2a6d/",
-      "source_url": "https://www.mirage.ru/spb/schedule/28.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "детектив",
-          "приключения",
-          "фэнтези",
-          "семейный",
-          "Гарри Поттер на Большом"
-        ],
-        "age": "12+",
-        "price_raw": "2200 ₽ 3300 ₽",
-        "film_id": 6546
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b28f6d34000005000feb622",
-      "title": "Баста. Начало игры",
-      "start": "2026-12-28T16:25:00+03:00",
-      "hall": "Большой",
-      "price_min": 500,
-      "price_max": 650,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-28",
-      "extra": {
-        "release_id": 25243,
-        "year": 2026,
-        "duration_min": 120,
-        "age": "18+",
-        "genres": [
-          "биография",
-          "музыка"
-        ],
-        "country": "Россия",
-        "free_places": 422,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "53e0d843-57f6-4e78-a6cd-751e41e45425",
-      "title": "Зима в Простоквашино",
-      "start": "2026-12-28T16:25:00+03:00",
-      "hall": "3",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/53e0d843-57f6-4e78-a6cd-751e41e45425/",
-      "source_url": "https://www.mirage.ru/spb/schedule/28.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "приключения",
-          "семейный"
-        ],
-        "age": "6+",
-        "film_id": 7734
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46682",
-      "title": "БАСТА. Начало игры",
-      "start": "2026-12-28T16:25:00+03:00",
-      "hall": "2",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-28",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Стас Иванов",
-        "original_title": "Баста. Начало игры",
-        "duration_min": 130,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "5a26feedc9c6",
       "title": "Дневник Бриджит Джонс (субтитры)",
@@ -480,83 +309,6 @@
       }
     },
     {
-      "venue": "mirage",
-      "source_id": "f1daf122-cde8-6301-0844-459363cd31db",
-      "title": "Один дома",
-      "start": "2026-12-28T16:30:00+03:00",
-      "hall": "7",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/f1daf122-cde8-6301-0844-459363cd31db/",
-      "source_url": "https://www.mirage.ru/spb/schedule/28.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "семейный",
-          "Мираж х Охта Парк"
-        ],
-        "age": "0+",
-        "price_raw": "40000 ₽",
-        "film_id": 7727
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46683",
-      "title": "Зима в Простоквашино",
-      "start": "2026-12-28T16:30:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-28",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Сарик Андреасян",
-        "original_title": "Зима в Простоквашино",
-        "duration_min": 105,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46684",
-      "title": "Гарри Поттер (сериал, 1-2 серии)",
-      "start": "2026-12-28T16:45:00+03:00",
-      "hall": "Премьер",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-28",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "director": "Марк Майлод",
-        "original_title": "Гарри Поттер (сериал, 1-2 серии)",
-        "duration_min": 130,
-        "age": 12,
-        "genres": [
-          "фэнтези",
-          "семейный",
-          "приключения",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "e4bd09b36c8c",
       "title": "Ноябрь 63",
@@ -578,56 +330,6 @@
         "genres": [
           "триллер"
         ]
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "111b02325f25",
-      "title": "Ведьмин лес",
-      "start": "2026-12-28T16:50:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 200,
-      "price_max": 200,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/vedmin-les-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/28",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 130,
-        "synopsis": "Издавна мир людей и земли сказочных существ разделяли дремучие леса. Пробраться через них не удавалось никому. Но сейчас обычная девчонка Прю просто обязана это сделать — ведь её младшего брата унесла прилетевшая из волшебной страны стая ворон. Ей придётся не только пройти опасными тропами и повстречаться с…",
-        "director": "Трэвис Найт",
-        "genres": [
-          "мультфильм",
-          "фэнтези",
-          "приключения"
-        ],
-        "country": "США, Великобритания, Канада"
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "418dd9881cf0",
-      "title": "Унесенные призраками",
-      "start": "2026-12-28T16:55:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 200,
-      "price_max": 200,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/unesennye-prizrakami-2001",
-      "source_url": "https://rodinakino.ru/?date=2026/12/28",
-      "extra": {
-        "year": 2001,
-        "age": "12+",
-        "duration_min": 125,
-        "synopsis": "Тихиро с мамой и папой переезжают в новый дом. Заблудившись по дороге, они оказываются в странном пустынном городе, где их ждет великолепный пир. Родители с жадностью набрасываются на еду и к ужасу девочки превращаются в свиней, став пленниками злой колдуньи Юбабы. Теперь, оказавшись одна среди волшебных существ и…",
-        "director": "Хаяо Миядзаки",
-        "genres": [
-          "аниме"
-        ],
-        "country": "Япония"
       }
     },
     {
@@ -677,32 +379,6 @@
         ],
         "age": "16+",
         "film_id": 7559
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46685",
-      "title": "Зима в Простоквашино",
-      "start": "2026-12-28T17:00:00+03:00",
-      "hall": "3",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-28",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Сарик Андреасян",
-        "original_title": "Зима в Простоквашино",
-        "duration_min": 105,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "семейный"
-        ],
-        "is_pushkin": false
       }
     },
     {
@@ -1596,7 +1272,7 @@
           "музыка"
         ],
         "country": "Россия",
-        "free_places": 100,
+        "free_places": 98,
         "online_sale": true
       }
     },
@@ -1766,7 +1442,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 428,
+        "free_places": 425,
         "online_sale": true
       }
     },
@@ -2571,7 +2247,7 @@
           "приключения"
         ],
         "country": "Россия",
-        "free_places": 110,
+        "free_places": 109,
         "online_sale": true
       }
     },
@@ -3003,7 +2679,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 93,
+        "free_places": 94,
         "online_sale": true
       }
     },
@@ -3341,7 +3017,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/lilya-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
+      "source_url": "https://rodinakino.ru/?date=2026/12/28",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -3877,7 +3553,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/unesennye-prizrakami-2001",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
+      "source_url": "https://rodinakino.ru/?date=2026/12/28",
       "extra": {
         "year": 2001,
         "age": "12+",
@@ -4373,7 +4049,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/vedmin-les-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
+      "source_url": "https://rodinakino.ru/?date=2026/12/28",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -4592,7 +4268,7 @@
           "спектакль"
         ],
         "country": "Великобритания",
-        "free_places": 35,
+        "free_places": 34,
         "online_sale": true
       }
     },
@@ -6452,7 +6128,7 @@
           "триллер"
         ],
         "country": "Великобритания, США, Франция",
-        "free_places": 435,
+        "free_places": 434,
         "online_sale": true
       }
     },
@@ -8188,7 +7864,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 191,
+        "free_places": 189,
         "online_sale": true
       }
     },
@@ -9378,7 +9054,7 @@
           "балет"
         ],
         "country": "Россия",
-        "free_places": 257,
+        "free_places": 256,
         "online_sale": true
       }
     },
@@ -9543,7 +9219,7 @@
           "спектакль"
         ],
         "country": "Великобритания",
-        "free_places": 288,
+        "free_places": 286,
         "online_sale": true
       }
     },
@@ -9569,7 +9245,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 84,
+        "free_places": 83,
         "online_sale": true
       }
     },
@@ -9636,7 +9312,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 373,
+        "free_places": 369,
         "online_sale": true
       }
     },
@@ -9865,7 +9541,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 340,
+        "free_places": 338,
         "online_sale": true
       }
     },
@@ -10037,7 +9713,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 375,
+        "free_places": 371,
         "online_sale": true
       }
     },
@@ -10191,7 +9867,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 108,
+        "free_places": 106,
         "online_sale": true
       }
     },
@@ -10317,7 +9993,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 418,
+        "free_places": 414,
         "online_sale": true
       }
     },
@@ -10573,7 +10249,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 91,
+        "free_places": 89,
         "online_sale": true
       }
     },
@@ -10725,7 +10401,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 87,
+        "free_places": 83,
         "online_sale": true
       }
     },
@@ -11484,7 +11160,7 @@
         "genres": [
           "сказка"
         ],
-        "free_places": 188,
+        "free_places": 186,
         "online_sale": true
       }
     },
@@ -11841,7 +11517,7 @@
           "спектакль"
         ],
         "country": "Россия",
-        "free_places": 191,
+        "free_places": 188,
         "online_sale": true
       }
     },
