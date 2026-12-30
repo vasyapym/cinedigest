@@ -1,86 +1,86 @@
 [
   {
     "venue": "domkino",
-    "ok": true,
+    "ok": false,
     "count": 27,
     "fetched_at": "2026-12-30T13:50:14.604691+03:00",
-    "stale": false,
+    "stale": true,
     "suspicious": false,
-    "error": null,
+    "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='www.domkino.spb.ru', port=443): Max retries exceeded with url: /schedule/2026/12/30/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.domkino.spb.ru', port=443) at 0x7fc68040f140>, 'Connection to www.domkino.spb.ru timed out. (connect timeout=5.0)'))",
     "warning": null,
-    "requests": 7,
-    "seconds": 14.22
+    "requests": 4,
+    "seconds": 27.427
   },
   {
     "venue": "rodina",
-    "ok": true,
+    "ok": false,
     "count": 107,
     "fetched_at": "2026-12-30T13:51:06.044304+03:00",
-    "stale": false,
+    "stale": true,
     "suspicious": false,
-    "error": null,
+    "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='rodinakino.ru', port=443): Max retries exceeded with url: /?date=2026/12/30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='rodinakino.ru', port=443) at 0x7fc68040fcb0>, 'Connection to rodinakino.ru timed out. (connect timeout=5.0)'))",
     "warning": null,
-    "requests": 31,
-    "seconds": 51.44
+    "requests": 4,
+    "seconds": 27.218
   },
   {
     "venue": "avrora",
     "ok": true,
     "count": 74,
-    "fetched_at": "2026-12-30T13:51:13.212637+03:00",
+    "fetched_at": "2026-12-30T14:52:50.035678+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 8,
-    "seconds": 7.165
+    "seconds": 7.62
   },
   {
     "venue": "poravkino",
-    "ok": true,
+    "ok": false,
     "count": 32,
     "fetched_at": "2026-12-30T13:51:18.947991+03:00",
-    "stale": false,
+    "stale": true,
     "suspicious": false,
-    "error": null,
+    "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='poravkino.ru', port=443): Max retries exceeded with url: /api/schedule?date=2026-12-30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='poravkino.ru', port=443) at 0x7fc680c5d8b0>, 'Connection to poravkino.ru timed out. (connect timeout=5.0)'))",
     "warning": null,
-    "requests": 7,
-    "seconds": 5.735
+    "requests": 4,
+    "seconds": 27.309
   },
   {
     "venue": "lenfilm",
     "ok": true,
-    "count": 24,
-    "fetched_at": "2026-12-30T13:51:25.219038+03:00",
+    "count": 23,
+    "fetched_at": "2026-12-30T14:53:24.006223+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 8,
-    "seconds": 6.271
+    "seconds": 6.661
   },
   {
     "venue": "outcinema",
     "ok": true,
     "count": 11,
-    "fetched_at": "2026-12-30T13:51:26.016365+03:00",
+    "fetched_at": "2026-12-30T14:53:25.023420+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 1,
-    "seconds": 0.797
+    "seconds": 1.017
   },
   {
     "venue": "mirage",
     "ok": true,
-    "count": 166,
-    "fetched_at": "2026-12-30T13:51:34.478125+03:00",
+    "count": 164,
+    "fetched_at": "2026-12-30T14:53:33.279805+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 7,
-    "seconds": 8.462
+    "seconds": 8.256
   }
 ]
