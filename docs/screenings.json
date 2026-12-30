@@ -1,1820 +1,94 @@
 {
-  "generated_at": "2026-12-29T16:39:44.029034+03:00",
-  "window_start": "2026-12-29",
-  "window_end": "2027-01-04",
+  "generated_at": "2026-12-30T06:17:49.538758+03:00",
+  "window_start": "2026-12-30",
+  "window_end": "2027-01-05",
   "statuses": [
     {
       "venue": "domkino",
       "ok": false,
-      "count": 32,
+      "count": 24,
       "fetched_at": "2026-12-27T14:52:58.448988+03:00",
       "stale": true,
       "suspicious": false,
-      "error": "fetch failed: HttpError: ConnectionError: HTTPSConnectionPool(host='www.domkino.spb.ru', port=443): Max retries exceeded with url: /schedule/2026/12/29/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.domkino.spb.ru', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='www.domkino.spb.ru', port=443): Max retries exceeded with url: /schedule/2026/12/30/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.domkino.spb.ru', port=443) at 0x7f190381fb30>, 'Connection to www.domkino.spb.ru timed out. (connect timeout=5.0)'))",
       "warning": null,
       "requests": 4,
-      "seconds": 8.541
+      "seconds": 27.235
     },
     {
       "venue": "rodina",
-      "ok": true,
-      "count": 104,
+      "ok": false,
+      "count": 95,
       "fetched_at": "2026-12-29T16:40:47.290233+03:00",
-      "stale": false,
+      "stale": true,
       "suspicious": false,
-      "error": null,
+      "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='rodinakino.ru', port=443): Max retries exceeded with url: /?date=2026/12/30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='rodinakino.ru', port=443) at 0x7f1903824740>, 'Connection to rodinakino.ru timed out. (connect timeout=5.0)'))",
       "warning": null,
-      "requests": 31,
-      "seconds": 54.72
+      "requests": 4,
+      "seconds": 27.087
     },
     {
       "venue": "avrora",
       "ok": true,
-      "count": 71,
-      "fetched_at": "2026-12-29T16:40:54.908743+03:00",
+      "count": 78,
+      "fetched_at": "2026-12-30T06:18:51.253198+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 7.616
+      "seconds": 7.392
     },
     {
       "venue": "poravkino",
-      "ok": true,
-      "count": 75,
+      "ok": false,
+      "count": 52,
       "fetched_at": "2026-12-29T16:41:00.732693+03:00",
-      "stale": false,
+      "stale": true,
       "suspicious": false,
-      "error": null,
+      "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='poravkino.ru', port=443): Max retries exceeded with url: /api/schedule?date=2026-12-30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='poravkino.ru', port=443) at 0x7f19038245c0>, 'Connection to poravkino.ru timed out. (connect timeout=5.0)'))",
       "warning": null,
-      "requests": 7,
-      "seconds": 5.824
+      "requests": 4,
+      "seconds": 27.09
     },
     {
       "venue": "lenfilm",
       "ok": true,
-      "count": 22,
-      "fetched_at": "2026-12-29T16:41:07.186404+03:00",
+      "count": 25,
+      "fetched_at": "2026-12-30T06:19:25.148166+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 6.454
+      "seconds": 6.805
     },
     {
       "venue": "outcinema",
       "ok": true,
-      "count": 12,
-      "fetched_at": "2026-12-29T16:41:08.304085+03:00",
+      "count": 11,
+      "fetched_at": "2026-12-30T06:19:26.173880+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 1,
-      "seconds": 1.118
+      "seconds": 1.026
     },
     {
       "venue": "mirage",
       "ok": true,
-      "count": 59,
-      "fetched_at": "2026-12-29T16:41:17.045350+03:00",
+      "count": 175,
+      "fetched_at": "2026-12-30T06:19:34.166179+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 8.741
+      "seconds": 7.992
     }
   ],
   "screenings": [
-    {
-      "venue": "domkino",
-      "source_id": "31b8dd5068d9",
-      "title": "Пятый элемент",
-      "start": "2026-12-29T13:45:00+03:00",
-      "hall": "Сиреневый зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/pyaty_element/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/29/",
-      "extra": {
-        "year": 1997,
-        "country": "Франция, Великобритания",
-        "duration_min": 126,
-        "age": "18+",
-        "original_title": "The Fifth Element",
-        "director": "Люк Бессон",
-        "genres": [
-          "комедия",
-          "фантастика",
-          "триллер",
-          "боевик"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "f94f7c1d65a1",
-      "title": "Мужчина и женщина",
-      "start": "2026-12-29T14:35:00+03:00",
-      "hall": "Белый зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/muzhchina_i_zhenschina/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/29/",
-      "extra": {
-        "year": 1966,
-        "country": "Франция",
-        "duration_min": 103,
-        "age": "16+",
-        "original_title": "Un homme et une femme",
-        "director": "Клод Лелуш",
-        "genres": [
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "bb7a63c742b5",
-      "title": "Плетеный муж (субтитры)",
-      "start": "2026-12-29T16:10:00+03:00",
-      "hall": "Сиреневый зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": "английский, русские субтитры",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/pleteny_muzh_subtitry/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/29/",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "duration_min": 105,
-        "age": "18+",
-        "original_title": "Wicker",
-        "director": "Алекс Хьюстон Фишер, Элинор Уилсон",
-        "genres": [
-          "фантастика",
-          "хоррор",
-          "мелодрама",
-          "комедия"
-        ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "22a0d955-e625-4706-b18b-e2fca3e4d103",
-      "title": "Гарри Поттер и Дары Смерти: Часть II",
-      "start": "2026-12-29T16:20:00+03:00",
-      "hall": "4",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/22a0d955-e625-4706-b18b-e2fca3e4d103/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "детектив",
-          "приключения",
-          "фэнтези",
-          "семейный",
-          "Гарри Поттер на Большом"
-        ],
-        "age": "12+",
-        "price_raw": "2200 ₽ 3300 ₽",
-        "film_id": 6546
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "159d793d-a6b9-4435-ab63-79c42063d28f",
-      "title": "Зима в Простоквашино",
-      "start": "2026-12-29T16:25:00+03:00",
-      "hall": "3",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/159d793d-a6b9-4435-ab63-79c42063d28f/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "приключения",
-          "семейный"
-        ],
-        "age": "6+",
-        "film_id": 7734
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "c950cde9-b3f8-3f41-7217-88e3315a14a3",
-      "title": "Один дома",
-      "start": "2026-12-29T16:30:00+03:00",
-      "hall": "7",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/c950cde9-b3f8-3f41-7217-88e3315a14a3/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "семейный",
-          "Мираж х Охта Парк"
-        ],
-        "age": "0+",
-        "price_raw": "40000 ₽",
-        "film_id": 7727
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "2e009ee4b407",
-      "title": "Фьорд",
-      "start": "2026-12-29T16:35:00+03:00",
-      "hall": "Белый зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/ford/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/29/",
-      "extra": {
-        "year": 2026,
-        "country": "Румыния, Франция, Норвегия, Дания, Финляндия, Швеция",
-        "duration_min": 146,
-        "age": "18+",
-        "original_title": "Fjord",
-        "director": "Кристиан Мунджиу",
-        "genres": [
-          "драма",
-          "триллер"
-        ]
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b28fac3410000c0002fe5dd",
-      "title": "Дебют",
-      "start": "2026-12-29T16:45:00+03:00",
-      "hall": "Большой",
-      "price_min": 450,
-      "price_max": 600,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-29",
-      "extra": {
-        "release_id": 25919,
-        "year": 2026,
-        "duration_min": 105,
-        "age": "18+",
-        "genres": [
-          "драма",
-          "комедия"
-        ],
-        "country": "США",
-        "free_places": 395,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46736",
-      "title": "Гарри Поттер (сериал, 1-2 серии)",
-      "start": "2026-12-29T16:45:00+03:00",
-      "hall": "Премьер",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "director": "Марк Майлод",
-        "original_title": "Гарри Поттер (сериал, 1-2 серии)",
-        "duration_min": 130,
-        "age": 12,
-        "genres": [
-          "фэнтези",
-          "семейный",
-          "приключения",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "eb83ed6ce9a3",
-      "title": "Баста. Начало игры",
-      "start": "2026-12-29T16:50:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/basta-nachalo-igry-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 120,
-        "synopsis": "Фильм рассказывает историю Василия Вакуленко, будущего Басты. Ростов-на-Дону начала 2000-х — колыбель русского хип-хопа: клубы, квартирники, уличные разборки. Баста ищет свой голос, сталкиваясь с недоверием и враждебно настроенными конкурентами, но именно его честные тексты и харизма впервые «взрывают» ростовскую…",
-        "director": "Стас Иванов",
-        "genres": [
-          "драма",
-          "музыка",
-          "биография"
-        ],
-        "country": "Россия"
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "2835006ae9a5",
-      "title": "Унесенные призраками",
-      "start": "2026-12-29T16:55:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 300,
-      "price_max": 300,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/unesennye-prizrakami-2001",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
-      "extra": {
-        "year": 2001,
-        "age": "12+",
-        "duration_min": 125,
-        "synopsis": "Тихиро с мамой и папой переезжают в новый дом. Заблудившись по дороге, они оказываются в странном пустынном городе, где их ждет великолепный пир. Родители с жадностью набрасываются на еду и к ужасу девочки превращаются в свиней, став пленниками злой колдуньи Юбабы. Теперь, оказавшись одна среди волшебных существ и…",
-        "director": "Хаяо Миядзаки",
-        "genres": [
-          "аниме"
-        ],
-        "country": "Япония"
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "448d7e44-88e9-4083-8c24-e549c9abef0c",
-      "title": "Скрудж",
-      "start": "2026-12-29T17:00:00+03:00",
-      "hall": "5",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/448d7e44-88e9-4083-8c24-e549c9abef0c/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "16+",
-        "film_id": 7559
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46737",
-      "title": "Зима в Простоквашино",
-      "start": "2026-12-29T17:00:00+03:00",
-      "hall": "3",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Сарик Андреасян",
-        "original_title": "Зима в Простоквашино",
-        "duration_min": 105,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "ad8b0ab7-e509-4036-9b1f-49360ebd289f",
-      "title": "Один дома",
-      "start": "2026-12-29T17:25:00+03:00",
-      "hall": "2",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/ad8b0ab7-e509-4036-9b1f-49360ebd289f/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "семейный",
-          "Мираж х Охта Парк"
-        ],
-        "age": "0+",
-        "price_raw": "600 ₽ 650 ₽ 3000 ₽ 4500 ₽",
-        "film_id": 7727
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "81a247f7-fe95-4584-9936-f5b9e5bd1376",
-      "title": "Дебют",
-      "start": "2026-12-29T17:30:00+03:00",
-      "hall": "6",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/81a247f7-fe95-4584-9936-f5b9e5bd1376/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма"
-        ],
-        "age": "18+",
-        "film_id": 7744
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46738",
-      "title": "Три богатыря и гуси-лебеди",
-      "start": "2026-12-29T17:35:00+03:00",
-      "hall": "4",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Федор Дмитриев",
-        "original_title": "Три богатыря и Гуси-лебеди",
-        "duration_min": 90,
-        "age": 6,
-        "genres": [
-          "мультфильм",
-          "приключения",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "394a301a8156",
-      "title": "Созданный в Бездне: Тайна пробуждения",
-      "start": "2026-12-29T17:35:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/sozdannyj-v-bezdne-tajna-probuzhdeniya-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 70,
-        "synopsis": "Маленькая Рико отправляется в Бездну на поиски пропавшей без вести мамы. В этом зловещем месте опасность подстерегает девочку на каждом шагу, но рядом с ней всегда её верный друг Рэг — робот с человеческой душой. К ним присоединяются Нанати, ставшая жертвой проклятия, и загадочная принцесса Фапута. Друзей ждут суровые…",
-        "director": "Масаюки Кодзима",
-        "genres": [
-          "аниме",
-          "мультфильм",
-          "фэнтези",
-          "фантастика",
-          "приключения"
-        ],
-        "country": "Япония"
-      }
-    },
-    {
-      "venue": "lenfilm",
-      "source_id": "6b193b233f00005300dbe8fb",
-      "title": "Дебют (версия с субтитрами)",
-      "start": "2026-12-29T17:45:00+03:00",
-      "hall": "1",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [
-        "SUB"
-      ],
-      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-29",
-      "extra": {
-        "release_id": 26487,
-        "year": 2026,
-        "duration_min": 105,
-        "age": "18+",
-        "genres": [
-          "драма",
-          "комедия"
-        ],
-        "country": "США",
-        "free_places": 172,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "cd3c0315-40c2-42ec-92a6-0028a97ed433",
-      "title": "Гарри Поттер (сериал, 1-2 серии)",
-      "start": "2026-12-29T17:45:00+03:00",
-      "hall": "1",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/cd3c0315-40c2-42ec-92a6-0028a97ed433/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "приключения",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "12+",
-        "film_id": 7759
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b28fab141000099002fe4fc",
-      "title": "Как пережить брак",
-      "start": "2026-12-29T17:50:00+03:00",
-      "hall": "Малый",
-      "price_min": 500,
-      "price_max": 500,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-29",
-      "extra": {
-        "release_id": 26128,
-        "year": 2026,
-        "duration_min": 79,
-        "age": "18+",
-        "genres": [
-          "комедия"
-        ],
-        "country": "Россия",
-        "free_places": 94,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46739",
-      "title": "Как пережить брак",
-      "start": "2026-12-29T17:55:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Юлия Трофимова",
-        "original_title": "Как пережить брак",
-        "duration_min": 80,
-        "age": 18,
-        "genres": [
-          "комедия",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "b92bda316442",
-      "title": "Рокки - это я (субтитры)",
-      "start": "2026-12-29T18:10:00+03:00",
-      "hall": "Сиреневый зал",
-      "price_min": 400,
-      "price_max": 400,
-      "language": "английский, русские субтитры",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/roki_-_eto_ya_subtitry/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/29/",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "duration_min": 129,
-        "age": "18+",
-        "original_title": "I Play Rocky",
-        "director": "Питер Фаррелли",
-        "genres": [
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "f4fb9639-b748-48ad-a684-f08b8e2ec532",
-      "title": "Знакомство с Факерами: Новая глава",
-      "start": "2026-12-29T18:30:00+03:00",
-      "hall": "3",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/f4fb9639-b748-48ad-a684-f08b8e2ec532/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма"
-        ],
-        "age": "16+",
-        "film_id": 7723
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46740",
-      "title": "БАСТА. Начало игры",
-      "start": "2026-12-29T18:30:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Стас Иванов",
-        "original_title": "Баста. Начало игры",
-        "duration_min": 130,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46741",
-      "title": "Новые похождения Клиффа Бута",
-      "start": "2026-12-29T18:30:00+03:00",
-      "hall": "VIP",
-      "price_min": 900,
-      "price_max": 900,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Дэвид Финчер",
-        "original_title": "Новые похождения Клиффа Бута",
-        "duration_min": 145,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "драма",
-          "комедия",
-          "криминал",
-          "триллер"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "fd0efcca-272f-704a-760c-3b61dcc70fd0",
-      "title": "Баста. Начало игры",
-      "start": "2026-12-29T18:40:00+03:00",
-      "hall": "7",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/fd0efcca-272f-704a-760c-3b61dcc70fd0/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "драма",
-          "биография",
-          "музыка"
-        ],
-        "age": "18+",
-        "price_raw": "50000 ₽",
-        "film_id": 7743
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46742",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-29T18:45:00+03:00",
-      "hall": "1",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b28fa954000009900fedb36",
-      "title": "Лиля",
-      "start": "2026-12-29T18:50:00+03:00",
-      "hall": "Большой",
-      "price_min": 500,
-      "price_max": 650,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-29",
-      "extra": {
-        "release_id": 26080,
-        "year": 2026,
-        "duration_min": 146,
-        "age": "18+",
-        "genres": [
-          "драма",
-          "биография"
-        ],
-        "country": "Россия",
-        "free_places": 406,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "726a8ca2-0dd6-444d-91ab-827b49fb8885",
-      "title": "Гарри Поттер (сериал, 1-2 серии)",
-      "start": "2026-12-29T18:50:00+03:00",
-      "hall": "4",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/726a8ca2-0dd6-444d-91ab-827b49fb8885/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "приключения",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "12+",
-        "film_id": 7759
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46743",
-      "title": "Увидеть всё",
-      "start": "2026-12-29T18:55:00+03:00",
-      "hall": "2",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Нэйтан Филдер, Лэнс Оппенгейм",
-        "original_title": "Увидеть всё",
-        "duration_min": 180,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "документальный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "5f69bd618cce",
-      "title": "Ведьмин лес",
-      "start": "2026-12-29T19:00:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/vedmin-les-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 130,
-        "synopsis": "Издавна мир людей и земли сказочных существ разделяли дремучие леса. Пробраться через них не удавалось никому. Но сейчас обычная девчонка Прю просто обязана это сделать — ведь её младшего брата унесла прилетевшая из волшебной страны стая ворон. Ей придётся не только пройти опасными тропами и повстречаться с…",
-        "director": "Трэвис Найт",
-        "genres": [
-          "мультфильм",
-          "фэнтези",
-          "приключения"
-        ],
-        "country": "США, Великобритания, Канада"
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46744",
-      "title": "Ёлки 13",
-      "start": "2026-12-29T19:05:00+03:00",
-      "hall": "3",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
-        "original_title": "Ёлки 13",
-        "duration_min": 95,
-        "age": 12,
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "d1c8065fe5a1",
-      "title": "Дебют (версия с субтитрами)",
-      "start": "2026-12-29T19:05:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 400,
-      "price_max": 400,
-      "language": "SUB",
-      "tags": [],
-      "url": "https://rodinakino.ru/events/debyut-versiya-s-subtitrami-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 105,
-        "synopsis": "Мона всю жизнь жила ради других, откладывая собственные мечты на потом. Но когда она неожиданно для своей семьи решает присоединиться к труппе небольшого местного театра, всё меняется. Есть лишь одна проблема: энтузиазма у Моны хоть отбавляй, а актёрских навыков не хватает. Помочь ей раскрыться берётся суровый…",
-        "director": "Джесси Айзенберг",
-        "genres": [
-          "драма",
-          "комедия"
-        ],
-        "country": "США"
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46745",
-      "title": "Гарри Поттер (сериал, 1-2 серии)",
-      "start": "2026-12-29T19:15:00+03:00",
-      "hall": "Премьер",
-      "price_min": 500,
-      "price_max": 500,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "director": "Марк Майлод",
-        "original_title": "Гарри Поттер (сериал, 1-2 серии)",
-        "duration_min": 130,
-        "age": 12,
-        "genres": [
-          "фэнтези",
-          "семейный",
-          "приключения",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "8c258959fb54",
-      "title": "Ёлки 13",
-      "start": "2026-12-29T19:15:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/yolki-13-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
-      "extra": {
-        "year": 2026,
-        "age": "12+",
-        "duration_min": 86,
-        "synopsis": "В канун Нового года в студенческом общежитии Томска четыре сердца оказываются втянуты в череду забавных недоразумений. Тайный подарок, перепутанные признания, ревность, случайные совпадения и одна травма на катке превращают обычный праздник в настоящий эмоциональный квест. Пока каждый уверен, что его чувства…",
-        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников, Антон Федотов",
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "6128fcdaa9db",
-      "title": "Плетёный муж",
-      "start": "2026-12-29T19:20:00+03:00",
-      "hall": "Белый зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": "дублирование",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/plet_ny_muzh/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/29/",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "duration_min": 106,
-        "age": "18+",
-        "original_title": "Wicker",
-        "director": "Алекс Хьюстон Фишер, Элинор Уилсон",
-        "genres": [
-          "фантастика",
-          "фэнтези",
-          "мелодрама",
-          "комедия"
-        ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "25bf55aa-5ed7-4de1-a73b-6d0d7be98e58",
-      "title": "Скрудж",
-      "start": "2026-12-29T19:20:00+03:00",
-      "hall": "5",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/25bf55aa-5ed7-4de1-a73b-6d0d7be98e58/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "16+",
-        "film_id": 7559
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46746",
-      "title": "Скрудж",
-      "start": "2026-12-29T19:20:00+03:00",
-      "hall": "4",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "director": "Тай Уэст",
-        "original_title": "Скрудж",
-        "duration_min": 115,
-        "age": 12,
-        "genres": [
-          "драма",
-          "комедия",
-          "триллер",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6afdb3ef3d0000b600adad01",
-      "title": "TheatreHD: Глобус: Зимняя сказка",
-      "start": "2026-12-29T19:30:00+03:00",
-      "hall": "Малый",
-      "price_min": 700,
-      "price_max": 700,
-      "language": null,
-      "tags": [
-        "SUB"
-      ],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-29",
-      "extra": {
-        "release_id": 11849,
-        "year": 2018,
-        "duration_min": 177,
-        "age": "16+",
-        "genres": [
-          "спектакль"
-        ],
-        "country": "Великобритания",
-        "free_places": 26,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "f489ff73-d965-43cf-969c-f2facd50c6a1",
-      "title": "Гарри Поттер (сериал, 1-2 серии)",
-      "start": "2026-12-29T19:30:00+03:00",
-      "hall": "2",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/f489ff73-d965-43cf-969c-f2facd50c6a1/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "приключения",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "12+",
-        "film_id": 7759
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46747",
-      "title": "Чернила",
-      "start": "2026-12-29T19:35:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США, Франция, Великобритания",
-        "director": "Дэнни Бойл",
-        "original_title": "Чернила",
-        "duration_min": 125,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "драма",
-          "триллер"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "410c1f01-20bb-44de-9f59-ade0b61e840d",
-      "title": "Баста. Начало игры",
-      "start": "2026-12-29T19:45:00+03:00",
-      "hall": "6",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/410c1f01-20bb-44de-9f59-ade0b61e840d/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "драма",
-          "биография",
-          "музыка"
-        ],
-        "age": "18+",
-        "film_id": 7743
-      }
-    },
-    {
-      "venue": "lenfilm",
-      "source_id": "6b192d5f3f00004a0034ffda",
-      "title": "Анжелика — Маркиза Ангелов",
-      "start": "2026-12-29T20:00:00+03:00",
-      "hall": "1",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [
-        "SUB"
-      ],
-      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-29",
-      "extra": {
-        "release_id": 3431,
-        "duration_min": 116,
-        "age": "18+",
-        "genres": [
-          "мелодрама",
-          "приключения",
-          "исторический"
-        ],
-        "country": "Франция",
-        "free_places": 185,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "fb288ae67b39",
-      "title": "Фьорд (субтитры)",
-      "start": "2026-12-29T20:35:00+03:00",
-      "hall": "Сиреневый зал",
-      "price_min": 450,
-      "price_max": 450,
-      "language": "оригинальный, русские субтитры",
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/ford_subtitry/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/29/",
-      "extra": {
-        "year": 2026,
-        "country": "Румыния, Франция, Норвегия, Дания, Финляндия, Швеция",
-        "duration_min": 146,
-        "age": "18+",
-        "original_title": "Fjord",
-        "director": "Кристиан Мунджиу",
-        "genres": [
-          "триллер",
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "d7d8f7de-a38e-4549-9692-8dc076e64311",
-      "title": "Ёлки 13",
-      "start": "2026-12-29T20:40:00+03:00",
-      "hall": "3",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/d7d8f7de-a38e-4549-9692-8dc076e64311/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "age": "12+",
-        "film_id": 7713
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46749",
-      "title": "Вершина",
-      "start": "2026-12-29T20:55:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Юрий Быков",
-        "original_title": "Вершина",
-        "duration_min": 120,
-        "age": 18,
-        "genres": [
-          "драма",
-          "триллер"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46748",
-      "title": "Дебют",
-      "start": "2026-12-29T20:55:00+03:00",
-      "hall": "3",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Джесси Айзенберг",
-        "original_title": "Дебют",
-        "duration_min": 110,
-        "age": 18,
-        "genres": [
-          "драма",
-          "комедия"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "46072677efb8",
-      "title": "Чернила",
-      "start": "2026-12-29T20:55:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": "SUB",
-      "tags": [],
-      "url": "https://rodinakino.ru/events/chernila-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 117,
-        "synopsis": "Амбициозный медиамагнат Руперт Мердок покупает убыточную газету и поручает дерзкому журналисту Ларри Лэмбу превратить ее в машину сенсаций, используя громкие заголовки, скандалы и сплетни. Но чем выше взлетают продажи, тем быстрее каждый из них становится заложником собственной игры без правил.",
-        "director": "Дэнни Бойл",
-        "genres": [
-          "триллер",
-          "драма",
-          "биография"
-        ],
-        "country": "Великобритания, Франция, США"
-      }
-    },
-    {
-      "venue": "outcinema",
-      "source_id": "291822312942",
-      "title": "ВЗРЫВ ТИШИНЫ",
-      "start": "2026-12-29T21:00:00+03:00",
-      "hall": null,
-      "price_min": 690,
-      "price_max": 690,
-      "language": "Английский язык, русские субтитры",
-      "tags": [
-        "РОЖДЕСТВЕНСКИЙ ГОЛЛИВУД"
-      ],
-      "url": "https://kinowidget.kinoplan.ru/seats/8588/10051362/6b2f96633e00008c00606055",
-      "source_url": "https://store.tildaapi.com/api/getproductslist/?storepartuid=292580911081&recid=496330277",
-      "extra": {
-        "synopsis": "История наемного убийцы, выполняющего задание в Манхэттене во время Рождественских праздников",
-        "director": "Аллен Барон",
-        "country": "США",
-        "year": 1961,
-        "duration_min": 77,
-        "age": "16+",
-        "genres": "триллер, драма, криминал"
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "5c5f997ee65b",
-      "title": "Баста. Начало игры",
-      "start": "2026-12-29T21:05:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/basta-nachalo-igry-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 120,
-        "synopsis": "Фильм рассказывает историю Василия Вакуленко, будущего Басты. Ростов-на-Дону начала 2000-х — колыбель русского хип-хопа: клубы, квартирники, уличные разборки. Баста ищет свой голос, сталкиваясь с недоверием и враждебно настроенными конкурентами, но именно его честные тексты и харизма впервые «взрывают» ростовскую…",
-        "director": "Стас Иванов",
-        "genres": [
-          "драма",
-          "музыка",
-          "биография"
-        ],
-        "country": "Россия"
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46750",
-      "title": "Новые похождения Клиффа Бута",
-      "start": "2026-12-29T21:15:00+03:00",
-      "hall": "VIP",
-      "price_min": 900,
-      "price_max": 900,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Дэвид Финчер",
-        "original_title": "Новые похождения Клиффа Бута",
-        "duration_min": 145,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "драма",
-          "комедия",
-          "криминал",
-          "триллер"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "domkino",
-      "source_id": "cc3ac9d59c59",
-      "title": "Песни джиннов",
-      "start": "2026-12-29T21:20:00+03:00",
-      "hall": "Белый зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://www.domkino.spb.ru/films/pesni_dzhinnov/",
-      "source_url": "https://www.domkino.spb.ru/schedule/2026/12/29/",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "duration_min": 93,
-        "age": "18+",
-        "original_title": "Jinn Songs",
-        "director": "Роман Михайлов",
-        "genres": [
-          "музыка",
-          "драма"
-        ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "f9a70aa1-32ad-4a31-a09b-f161792ed29d",
-      "title": "Гарри Поттер (сериал, 1-2 серии)",
-      "start": "2026-12-29T21:20:00+03:00",
-      "hall": "4",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/f9a70aa1-32ad-4a31-a09b-f161792ed29d/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "приключения",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "12+",
-        "film_id": 7759
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "5bcf8dd0-60e5-ea0b-ff48-4b4a4127cb47",
-      "title": "Дебют",
-      "start": "2026-12-29T21:20:00+03:00",
-      "hall": "7",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/5bcf8dd0-60e5-ea0b-ff48-4b4a4127cb47/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма"
-        ],
-        "age": "18+",
-        "price_raw": "50000 ₽",
-        "film_id": 7744
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "03f5ac354a3c",
-      "title": "Встреча одноклассников",
-      "start": "2026-12-29T21:20:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 350,
-      "price_max": 350,
-      "language": "SUB",
-      "tags": [],
-      "url": "https://rodinakino.ru/events/vstrecha-odnoklassnikov-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/29",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 106,
-        "synopsis": "Спустя семнадцать лет бывшие одноклассники собираются на ужин в память о друге, который мечтал стать режиссером, но так и не успел. Ночью компания пробирается в родной лицей — тряхнуть стариной — а утром просыпается в разгромленной школе, ничего не помня о происшедшем. Теперь им нужно выбраться и по кусочкам…",
-        "director": "Франческо Манделли",
-        "genres": [
-          "комедия"
-        ],
-        "country": "Италия"
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b28fa8841000045002fe311",
-      "title": "Баста. Начало игры",
-      "start": "2026-12-29T21:35:00+03:00",
-      "hall": "Большой",
-      "price_min": 500,
-      "price_max": 650,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-29",
-      "extra": {
-        "release_id": 25243,
-        "year": 2026,
-        "duration_min": 120,
-        "age": "18+",
-        "genres": [
-          "биография",
-          "музыка"
-        ],
-        "country": "Россия",
-        "free_places": 435,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46751",
-      "title": "Ёлки 13",
-      "start": "2026-12-29T21:35:00+03:00",
-      "hall": "4",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
-        "original_title": "Ёлки 13",
-        "duration_min": 95,
-        "age": 12,
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "dd1903ce-f8d9-43ee-90b4-d8ca3cd1aa76",
-      "title": "Скрудж",
-      "start": "2026-12-29T21:40:00+03:00",
-      "hall": "5",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/dd1903ce-f8d9-43ee-90b4-d8ca3cd1aa76/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "16+",
-        "film_id": 7559
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46752",
-      "title": "Гарри Поттер (сериал, 1-2 серии)",
-      "start": "2026-12-29T21:45:00+03:00",
-      "hall": "Премьер",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "director": "Марк Майлод",
-        "original_title": "Гарри Поттер (сериал, 1-2 серии)",
-        "duration_min": 130,
-        "age": 12,
-        "genres": [
-          "фэнтези",
-          "семейный",
-          "приключения",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46753",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-29T21:50:00+03:00",
-      "hall": "1",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "0077eaa0-29be-469c-a867-fa4530fdee7b",
-      "title": "Гарри Поттер (сериал, 1-2 серии)",
-      "start": "2026-12-29T22:00:00+03:00",
-      "hall": "2",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/0077eaa0-29be-469c-a867-fa4530fdee7b/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "приключения",
-          "драма",
-          "фэнтези"
-        ],
-        "age": "12+",
-        "film_id": 7759
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46754",
-      "title": "Рокки — это я",
-      "start": "2026-12-29T22:00:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Питер Фаррелли",
-        "original_title": "Рокки – это я",
-        "duration_min": 135,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "8f6a4caa-02e7-4aec-8130-d30e48fea06e",
-      "title": "Ведьмин лес",
-      "start": "2026-12-29T22:15:00+03:00",
-      "hall": "6",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/8f6a4caa-02e7-4aec-8130-d30e48fea06e/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "приключения",
-          "мультфильм",
-          "фэнтези"
-        ],
-        "age": "18+",
-        "film_id": 7702
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46755",
-      "title": "Человек с мешком",
-      "start": "2026-12-29T22:15:00+03:00",
-      "hall": "2",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Адам Шенкман",
-        "original_title": "Человек с мешком",
-        "duration_min": 115,
-        "age": 16,
-        "genres": [
-          "боевик",
-          "комедия",
-          "семейный",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "8eb582d1-9b31-4265-b407-1a283b7d4490",
-      "title": "Знакомство с Факерами: Новая глава",
-      "start": "2026-12-29T22:35:00+03:00",
-      "hall": "3",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/8eb582d1-9b31-4265-b407-1a283b7d4490/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "комедия",
-          "драма"
-        ],
-        "age": "16+",
-        "film_id": 7723
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "6cf3da4c-7683-4dd6-a3fa-69a18dd6e3fd",
-      "title": "Баста. Начало игры",
-      "start": "2026-12-29T22:45:00+03:00",
-      "hall": "1",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/6cf3da4c-7683-4dd6-a3fa-69a18dd6e3fd/",
-      "source_url": "https://www.mirage.ru/spb/schedule/29.12.2026/cinema/1/",
-      "extra": {
-        "genres": [
-          "драма",
-          "биография",
-          "музыка"
-        ],
-        "age": "18+",
-        "film_id": 7743
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46756",
-      "title": "Жестокая ночь 2",
-      "start": "2026-12-29T23:00:00+03:00",
-      "hall": "3",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Томми Виркола",
-        "original_title": "Жестокая ночь 2",
-        "duration_min": 110,
-        "age": 18,
-        "genres": [
-          "комедия",
-          "боевик"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46757",
-      "title": "Чернила",
-      "start": "2026-12-29T23:10:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "США, Франция, Великобритания",
-        "director": "Дэнни Бойл",
-        "original_title": "Чернила",
-        "duration_min": 125,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "драма",
-          "триллер"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46758",
-      "title": "Ёлки 13",
-      "start": "2026-12-29T23:25:00+03:00",
-      "hall": "4",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-29",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
-        "original_title": "Ёлки 13",
-        "duration_min": 95,
-        "age": 12,
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
     {
       "venue": "poravkino",
       "source_id": "46759",
@@ -2070,7 +344,7 @@
           "музыка"
         ],
         "country": "Россия",
-        "free_places": 108,
+        "free_places": 102,
         "online_sale": true
       }
     },
@@ -2147,7 +421,7 @@
           "биография"
         ],
         "country": "Россия",
-        "free_places": 437,
+        "free_places": 435,
         "online_sale": true
       }
     },
@@ -2369,7 +643,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 192,
+        "free_places": 190,
         "online_sale": true
       }
     },
@@ -2825,7 +1099,7 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 193,
+        "free_places": 192,
         "online_sale": true
       }
     },
@@ -2927,7 +1201,7 @@
           "триллер"
         ],
         "country": "Великобритания, США, Франция",
-        "free_places": 434,
+        "free_places": 433,
         "online_sale": true
       }
     },
@@ -3247,7 +1521,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 100,
+        "free_places": 82,
         "online_sale": true
       }
     },
@@ -3489,7 +1763,7 @@
           "биография"
         ],
         "country": "Россия",
-        "free_places": 422,
+        "free_places": 419,
         "online_sale": true
       }
     },
@@ -3814,7 +2088,7 @@
           "анимационное приключение"
         ],
         "country": "Япония",
-        "free_places": 86,
+        "free_places": 70,
         "online_sale": true
       }
     },
@@ -3841,7 +2115,7 @@
           "анимационное приключение"
         ],
         "country": "Япония",
-        "free_places": 194,
+        "free_places": 192,
         "online_sale": true
       }
     },
@@ -4257,7 +2531,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 415,
+        "free_places": 404,
         "online_sale": true
       }
     },
@@ -4663,7 +2937,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 189,
+        "free_places": 180,
         "online_sale": true
       }
     },
@@ -4735,7 +3009,6 @@
           "Мираж х Охта Парк"
         ],
         "age": "18+",
-        "price_raw": "1600 ₽ 3200 ₽ 4800 ₽",
         "film_id": 7726
       }
     },
@@ -4758,7 +3031,6 @@
           "Мираж х Охта Парк"
         ],
         "age": "0+",
-        "price_raw": "600 ₽ 650 ₽ 3000 ₽ 4500 ₽",
         "film_id": 7727
       }
     },
@@ -4856,7 +3128,7 @@
           "драма"
         ],
         "country": "США",
-        "free_places": 434,
+        "free_places": 426,
         "online_sale": true
       }
     },
@@ -5202,7 +3474,7 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 102,
+        "free_places": 98,
         "online_sale": true
       }
     },
@@ -5634,6 +3906,92 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "c632d172-4ef7-4e9c-886c-794e08eb4ea2",
+      "title": "Гарри Поттер (сериал, 1-2 серии)",
+      "start": "2026-12-31T11:30:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/c632d172-4ef7-4e9c-886c-794e08eb4ea2/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "драма",
+          "фэнтези"
+        ],
+        "age": "12+",
+        "film_id": 7759
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "191657dc-ce05-4ca6-bec2-bc9c64ee6eda",
+      "title": "Зима в Простоквашино",
+      "start": "2026-12-31T11:40:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/191657dc-ce05-4ca6-bec2-bc9c64ee6eda/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "семейный"
+        ],
+        "age": "6+",
+        "film_id": 7734
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "ed2f9ab5-22b7-4a6b-9646-cb8f04b362f9",
+      "title": "Ёлки 13",
+      "start": "2026-12-31T11:45:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/ed2f9ab5-22b7-4a6b-9646-cb8f04b362f9/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "age": "12+",
+        "film_id": 7713
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "d24ead68-4b23-423e-bb44-d77c9d19007a",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2026-12-31T11:50:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/d24ead68-4b23-423e-bb44-d77c9d19007a/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "триллер",
+          "приключения",
+          "фэнтези"
+        ],
+        "age": "18+",
+        "film_id": 7662
+      }
+    },
+    {
       "venue": "lenfilm",
       "source_id": "6b16ac113e0000a70044e37d",
       "title": "Дневник Бриджит Джонс (версия с субтитрами)",
@@ -5656,8 +4014,75 @@
           "романтическая комедия"
         ],
         "country": "Великобритания, Франция, Ирландия, США",
-        "free_places": 125,
+        "free_places": 123,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "efb77614-78c4-42ca-9781-93ca30f25175",
+      "title": "Скрудж",
+      "start": "2026-12-31T12:00:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/efb77614-78c4-42ca-9781-93ca30f25175/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "драма",
+          "фэнтези"
+        ],
+        "age": "16+",
+        "film_id": 7559
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "9b16759a-6289-9465-ab21-e2e79d2ef75c",
+      "title": "Ведьмин лес",
+      "start": "2026-12-31T12:10:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/9b16759a-6289-9465-ab21-e2e79d2ef75c/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "мультфильм",
+          "фэнтези"
+        ],
+        "age": "18+",
+        "price_raw": "75000 ₽",
+        "film_id": 7702
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "59d61e12-c3ad-412f-9438-b566dd6e7cb0",
+      "title": "Гарри Поттер (сериал, 1-2 серии)",
+      "start": "2026-12-31T12:30:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/59d61e12-c3ad-412f-9438-b566dd6e7cb0/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "драма",
+          "фэнтези"
+        ],
+        "age": "12+",
+        "film_id": 7759
       }
     },
     {
@@ -5708,7 +4133,7 @@
           "приключения"
         ],
         "country": "Россия",
-        "free_places": 436,
+        "free_places": 432,
         "online_sale": true
       }
     },
@@ -5783,7 +4208,7 @@
           "исторический"
         ],
         "country": "Франция",
-        "free_places": 98,
+        "free_places": 96,
         "online_sale": true
       }
     },
@@ -5808,6 +4233,48 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "53309b75-6db3-4697-aa98-6ceb6e3b1969",
+      "title": "Дебют",
+      "start": "2026-12-31T13:40:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/53309b75-6db3-4697-aa98-6ceb6e3b1969/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "драма"
+        ],
+        "age": "18+",
+        "film_id": 7744
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "431c24e0-fef9-4a7b-b770-9bca98c13f00",
+      "title": "Ёлки 13",
+      "start": "2026-12-31T13:50:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/431c24e0-fef9-4a7b-b770-9bca98c13f00/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "age": "12+",
+        "film_id": 7713
+      }
+    },
+    {
       "venue": "lenfilm",
       "source_id": "6afad5383f00004c00d501f3",
       "title": "TheatreHD: Дрезден: Щелкунчик",
@@ -5828,8 +4295,52 @@
           "балет"
         ],
         "country": "Германия",
-        "free_places": 121,
+        "free_places": 122,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "9db7675f-36cd-4cae-a9b8-bcdd127aa608",
+      "title": "Гарри Поттер (сериал, 1-2 серии)",
+      "start": "2026-12-31T14:00:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/9db7675f-36cd-4cae-a9b8-bcdd127aa608/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "драма",
+          "фэнтези"
+        ],
+        "age": "12+",
+        "film_id": 7759
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "f3521677-f46f-4c6a-ba55-cf7f27dabea5",
+      "title": "Одиссея",
+      "start": "2026-12-31T14:20:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/f3521677-f46f-4c6a-ba55-cf7f27dabea5/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "боевик",
+          "приключения",
+          "фэнтези"
+        ],
+        "age": "18+",
+        "film_id": 7450
       }
     },
     {
@@ -5853,7 +4364,7 @@
           "балет"
         ],
         "country": "Россия",
-        "free_places": 251,
+        "free_places": 248,
         "online_sale": true
       }
     },
@@ -5882,6 +4393,28 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "79385312-dbee-4c9e-7270-b26e4b3e1459",
+      "title": "Зима в Простоквашино",
+      "start": "2026-12-31T14:50:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/79385312-dbee-4c9e-7270-b26e4b3e1459/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "семейный"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7734
+      }
+    },
+    {
       "venue": "domkino",
       "source_id": "fea7fc151c06",
       "title": "Музыкальная киноэпопея",
@@ -5895,6 +4428,28 @@
       "source_url": "https://www.domkino.spb.ru/schedule/2026/12/31/",
       "extra": {
         "age": "6+"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "d2809d65-13a3-4b58-843c-be74b45120a3",
+      "title": "Гарри Поттер (сериал, 1-2 серии)",
+      "start": "2026-12-31T15:00:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/d2809d65-13a3-4b58-843c-be74b45120a3/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "драма",
+          "фэнтези"
+        ],
+        "age": "12+",
+        "film_id": 7759
       }
     },
     {
@@ -5943,6 +4498,28 @@
           "комедия"
         ],
         "country": "США"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "a8f2d148-8228-4dd2-8354-99a7fbe4b349",
+      "title": "Баста. Начало игры",
+      "start": "2026-12-31T15:10:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/a8f2d148-8228-4dd2-8354-99a7fbe4b349/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма",
+          "биография",
+          "музыка"
+        ],
+        "age": "18+",
+        "film_id": 7743
       }
     },
     {
@@ -5996,6 +4573,71 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "b1014cf1-5995-4824-9bf6-229bd7c057a2",
+      "title": "Знакомство с Факерами: Новая глава",
+      "start": "2026-12-31T15:50:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b1014cf1-5995-4824-9bf6-229bd7c057a2/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "драма"
+        ],
+        "age": "16+",
+        "film_id": 7723
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "34a6b6e1-00d3-41e3-8883-7a3a1eaca4c5",
+      "title": "Мазерати",
+      "start": "2026-12-31T15:55:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/34a6b6e1-00d3-41e3-8883-7a3a1eaca4c5/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма",
+          "биография",
+          "спорт"
+        ],
+        "age": "18+",
+        "film_id": 7707
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "3bc202ca-9f51-4de8-8ed8-4372655e3622",
+      "title": "Гарри Поттер (сериал, 1-2 серии)",
+      "start": "2026-12-31T16:30:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/3bc202ca-9f51-4de8-8ed8-4372655e3622/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "драма",
+          "фэнтези"
+        ],
+        "age": "12+",
+        "film_id": 7759
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6af5c6b53e0000a70034d9dd",
       "title": "TheatreHD: Глобус: Двенадцатая ночь",
@@ -6018,8 +4660,119 @@
           "спектакль"
         ],
         "country": "Великобритания",
-        "free_places": 276,
+        "free_places": 269,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "84a955d5-ff75-f508-ec01-007bc2b9b301",
+      "title": "Баста. Начало игры",
+      "start": "2026-12-31T17:00:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/84a955d5-ff75-f508-ec01-007bc2b9b301/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма",
+          "биография",
+          "музыка"
+        ],
+        "age": "18+",
+        "price_raw": "75000 ₽",
+        "film_id": 7743
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "8b7f3f90-b2a5-4de1-bcf6-714de3a96b94",
+      "title": "Гарри Поттер (сериал, 1-2 серии)",
+      "start": "2026-12-31T17:30:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/8b7f3f90-b2a5-4de1-bcf6-714de3a96b94/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "драма",
+          "фэнтези"
+        ],
+        "age": "12+",
+        "film_id": 7759
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "acd28138-6a82-4147-b154-33eee8a17d4f",
+      "title": "Скрудж",
+      "start": "2026-12-31T17:40:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/acd28138-6a82-4147-b154-33eee8a17d4f/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "драма",
+          "фэнтези"
+        ],
+        "age": "16+",
+        "film_id": 7559
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "07f55d78-8457-4604-8234-3b29123c7dd6",
+      "title": "Один дома",
+      "start": "2026-12-31T17:45:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/07f55d78-8457-4604-8234-3b29123c7dd6/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "семейный",
+          "Мираж х Охта Парк"
+        ],
+        "age": "0+",
+        "film_id": 7727
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "9c8677e1-8a73-414f-95f0-8e51ae6abc09",
+      "title": "Отпуск по обмену",
+      "start": "2026-12-31T17:55:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/9c8677e1-8a73-414f-95f0-8e51ae6abc09/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "мелодрама",
+          "Мираж х Охта Парк"
+        ],
+        "age": "18+",
+        "film_id": 7726
       }
     },
     {
@@ -6044,8 +4797,29 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 83,
+        "free_places": 77,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "d740442f-73e8-4bb3-aa98-2180e5cc856b",
+      "title": "Ёлки 13",
+      "start": "2026-12-31T18:00:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/d740442f-73e8-4bb3-aa98-2180e5cc856b/",
+      "source_url": "https://www.mirage.ru/spb/schedule/31.12.2026/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "age": "12+",
+        "film_id": 7713
       }
     },
     {
@@ -6062,6 +4836,29 @@
       "source_url": "https://www.domkino.spb.ru/schedule/2026/12/31/",
       "extra": {
         "age": "6+"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "a1ab166b-65ca-4286-86c8-82d2c7c26a9e",
+      "title": "Умка",
+      "start": "2027-01-01T11:50:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/a1ab166b-65ca-4286-86c8-82d2c7c26a9e/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейный",
+          "сказка",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "800 ₽",
+        "film_id": 7748
       }
     },
     {
@@ -6091,6 +4888,94 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "7c3e171a-21c6-444d-bbb4-e163222b05c2",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T12:00:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/7c3e171a-21c6-444d-bbb4-e163222b05c2/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "75d60c3f-26fc-4e27-ba36-2b07d5894700",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-01T12:10:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/75d60c3f-26fc-4e27-ba36-2b07d5894700/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "900 ₽ 950 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "1e0ef4a9-39fd-4308-9f55-fb89140a7144",
+      "title": "Хоттабыч",
+      "start": "2027-01-01T12:10:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/1e0ef4a9-39fd-4308-9f55-fb89140a7144/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "фэнтези",
+          "сказка"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽ 7500 ₽",
+        "film_id": 7749
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "e30a0701-8589-4da9-8def-a6231dfa7d14",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T12:40:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/e30a0701-8589-4da9-8def-a6231dfa7d14/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b2a377f3f0000a100c440b4",
       "title": "Чебурашка 3",
@@ -6111,8 +4996,52 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 360,
+        "free_places": 350,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "fa4c9878-27c0-4836-aada-14cae28621ae",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-01T13:00:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/fa4c9878-27c0-4836-aada-14cae28621ae/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "eddeb82d-f225-54fa-67c6-41e3f8a25566",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T13:20:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/eddeb82d-f225-54fa-67c6-41e3f8a25566/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -6137,8 +5066,119 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 21,
+        "free_places": 16,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "3b18a618-0d90-469a-93fc-6e689d6dc4b5",
+      "title": "Хоттабыч",
+      "start": "2027-01-01T14:10:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/3b18a618-0d90-469a-93fc-6e689d6dc4b5/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "фэнтези",
+          "сказка"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽",
+        "film_id": 7749
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "5b264d82-c78b-42b8-a886-21b2a88a98a7",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T14:20:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/5b264d82-c78b-42b8-a886-21b2a88a98a7/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b9fd5526-fc9a-4cd3-84e8-db7d01b0c8c2",
+      "title": "Умка",
+      "start": "2027-01-01T14:25:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b9fd5526-fc9a-4cd3-84e8-db7d01b0c8c2/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейный",
+          "сказка",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽ 7500 ₽",
+        "film_id": 7748
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "91616e8b-46fc-4ae3-bc76-77104671082d",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-01T14:35:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/91616e8b-46fc-4ae3-bc76-77104671082d/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽ 1000 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "a959e0d7-b41f-46a7-8407-c9d4380d7c34",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T15:00:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/a959e0d7-b41f-46a7-8407-c9d4380d7c34/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4500 ₽ 6750 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -6214,7 +5254,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 398,
+        "free_places": 388,
         "online_sale": true
       }
     },
@@ -6244,6 +5284,51 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "92fbf0e1-7fa3-4633-8bc7-8603a596f9b4",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-01T15:25:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/92fbf0e1-7fa3-4633-8bc7-8603a596f9b4/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "941c377c-73c0-efed-759c-993f1b859526",
+      "title": "Зима в Простоквашино",
+      "start": "2027-01-01T15:40:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/941c377c-73c0-efed-759c-993f1b859526/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "семейный"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7734
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b2a39ba3b000046005add97",
       "title": "Дебют",
@@ -6265,8 +5350,50 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 33,
+        "free_places": 25,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "3798dab9-cf58-4106-8080-6852edac5f27",
+      "title": "Ёлки 13",
+      "start": "2027-01-01T16:25:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/3798dab9-cf58-4106-8080-6852edac5f27/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "age": "12+",
+        "film_id": 7713
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b12a4e50-d372-4d99-983a-f75acd0dee2a",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T16:40:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b12a4e50-d372-4d99-983a-f75acd0dee2a/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -6291,6 +5418,51 @@
           "аниме"
         ],
         "country": "Япония"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "79c68b46-7ae7-4a09-890c-cf23a6045f1c",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2027-01-01T16:45:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/79c68b46-7ae7-4a09-890c-cf23a6045f1c/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "триллер",
+          "приключения",
+          "фэнтези"
+        ],
+        "age": "18+",
+        "film_id": 7662
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b0e569a2-7b4a-4159-8754-708cd40f181a",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-01T17:00:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b0e569a2-7b4a-4159-8754-708cd40f181a/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽ 1000 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7725
       }
     },
     {
@@ -6340,7 +5512,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 302,
+        "free_places": 290,
         "online_sale": true
       }
     },
@@ -6368,6 +5540,94 @@
           "приключения"
         ],
         "country": "Пушкинская карта, Россия"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "6cba867e-95b2-4f8e-a0f8-8192d75e94dc",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T17:20:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/6cba867e-95b2-4f8e-a0f8-8192d75e94dc/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "dd5bfdeb-57f7-c75d-400d-e61e99d78e2e",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T17:50:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/dd5bfdeb-57f7-c75d-400d-e61e99d78e2e/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "fcf0abcd-2907-4a3f-bee5-03d6704a653d",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-01T17:55:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/fcf0abcd-2907-4a3f-bee5-03d6704a653d/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "3a6ff315-fc74-44d8-a915-92f7334f350b",
+      "title": "Умка",
+      "start": "2027-01-01T18:20:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/3a6ff315-fc74-44d8-a915-92f7334f350b/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейный",
+          "сказка",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽",
+        "film_id": 7748
       }
     },
     {
@@ -6416,6 +5676,27 @@
         "genres": [
           "балет"
         ]
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "d6e0039c-2c73-4f8e-ad99-a4f1d2011257",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T19:00:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/d6e0039c-2c73-4f8e-ad99-a4f1d2011257/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -6512,8 +5793,96 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 353,
+        "free_places": 343,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "81d4fe29-14c2-4de0-8a4d-4b1976705928",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-01T19:25:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/81d4fe29-14c2-4de0-8a4d-4b1976705928/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽ 1000 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "821ba86f-df02-418a-9964-65536d45551e",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T19:40:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/821ba86f-df02-418a-9964-65536d45551e/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "9ba196c7-a6e8-9eaf-d095-4de80fc1b224",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-01T20:10:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/9ba196c7-a6e8-9eaf-d095-4de80fc1b224/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "139c281e-ce8b-413f-9462-e15c22c9222e",
+      "title": "Ёлки 13",
+      "start": "2027-01-01T20:20:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/139c281e-ce8b-413f-9462-e15c22c9222e/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "age": "12+",
+        "film_id": 7713
       }
     },
     {
@@ -6540,6 +5909,29 @@
         "country": "Россия",
         "free_places": 104,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b14aea95-168f-43de-8c0c-81c12eee04bd",
+      "title": "Хоттабыч",
+      "start": "2027-01-01T20:40:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b14aea95-168f-43de-8c0c-81c12eee04bd/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "фэнтези",
+          "сказка"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽",
+        "film_id": 7749
       }
     },
     {
@@ -6620,6 +6012,27 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "88ae4833-3a58-41a0-80ee-8945a8233fc7",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T21:20:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/88ae4833-3a58-41a0-80ee-8945a8233fc7/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b2a37c23f00008600c4426c",
       "title": "Чебурашка 3",
@@ -6640,8 +6053,94 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 430,
+        "free_places": 427,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "42e77c23-d192-4fa8-a24f-732a028e90f1",
+      "title": "Баста. Начало игры",
+      "start": "2027-01-01T21:50:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/42e77c23-d192-4fa8-a24f-732a028e90f1/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма",
+          "биография",
+          "музыка"
+        ],
+        "age": "18+",
+        "film_id": 7743
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "4473b5c7-dd99-4f28-a978-641b48d4a048",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2027-01-01T22:00:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/4473b5c7-dd99-4f28-a978-641b48d4a048/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "триллер",
+          "приключения",
+          "фэнтези"
+        ],
+        "age": "18+",
+        "film_id": 7662
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "98a328d9-31fd-4697-8b20-a370837d660e",
+      "title": "Новая эра",
+      "start": "2027-01-01T22:15:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/98a328d9-31fd-4697-8b20-a370837d660e/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма"
+        ],
+        "age": "8+",
+        "price_raw": "1500 ₽ 3000 ₽",
+        "film_id": 7753
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "c5f441cd-5f43-eb2f-2c02-4e1f8b5d00cd",
+      "title": "Чебурашка 3",
+      "start": "2027-01-01T22:35:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/c5f441cd-5f43-eb2f-2c02-4e1f8b5d00cd/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -6668,6 +6167,72 @@
         "country": "США",
         "free_places": 106,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "920256e7-2b40-405b-8fee-e56542742506",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-01T22:50:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/920256e7-2b40-405b-8fee-e56542742506/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b05d26c6-384d-48dd-8293-db99f82a187a",
+      "title": "Ведьмин лес",
+      "start": "2027-01-01T23:05:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b05d26c6-384d-48dd-8293-db99f82a187a/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "мультфильм",
+          "фэнтези"
+        ],
+        "age": "18+",
+        "film_id": 7702
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "f23ccabb-c7ca-4327-8482-2f16c93a2687",
+      "title": "Заклятье. Повелитель душ",
+      "start": "2027-01-01T23:40:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/f23ccabb-c7ca-4327-8482-2f16c93a2687/",
+      "source_url": "https://www.mirage.ru/spb/schedule/01.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "ужасы"
+        ],
+        "age": "18+",
+        "price_raw": "950 ₽ 1350 ₽ 2700 ₽ 4050 ₽",
+        "film_id": 7752
       }
     },
     {
@@ -6771,6 +6336,73 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "707a3471-2a59-452b-9d22-b57827c7bed2",
+      "title": "Умка",
+      "start": "2027-01-02T10:50:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/707a3471-2a59-452b-9d22-b57827c7bed2/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейный",
+          "сказка",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "800 ₽",
+        "film_id": 7748
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "35ae5937-6481-42d0-aa99-41101dfcf8a3",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T11:00:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/35ae5937-6481-42d0-aa99-41101dfcf8a3/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "800 ₽ 2000 ₽ 4000 ₽ 6000 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "19e781df-60ff-4ade-bda9-c2524321dc3f",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-02T11:10:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/19e781df-60ff-4ade-bda9-c2524321dc3f/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "750 ₽ 800 ₽ 4000 ₽ 6000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b2a46f040000088009a1064",
       "title": "Волшебник Изумрудного города. Великий и Ужасный",
@@ -6792,8 +6424,50 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 412,
+        "free_places": 409,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "98e6ebc6-ed91-45a4-afb7-6ad2dd0960eb",
+      "title": "Зима в Простоквашино",
+      "start": "2027-01-02T11:20:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/98e6ebc6-ed91-45a4-afb7-6ad2dd0960eb/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "семейный"
+        ],
+        "age": "6+",
+        "film_id": 7734
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "171e913b-a9b6-4bae-ba64-ea6ebd13c042",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T11:40:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/171e913b-a9b6-4bae-ba64-ea6ebd13c042/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4000 ₽ 6000 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -6823,6 +6497,29 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "7236646d-7dc6-4e9c-90e0-9f889781903f",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-02T12:10:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/7236646d-7dc6-4e9c-90e0-9f889781903f/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "9c1d47b98a45",
       "title": "ХОТТАБЫЧ",
@@ -6845,6 +6542,27 @@
           "приключения"
         ],
         "country": "Пушкинская карта, Россия"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "78e092e6-f3d8-a7b1-0a82-c6abd756d748",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T12:20:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/78e092e6-f3d8-a7b1-0a82-c6abd756d748/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -6895,8 +6613,52 @@
           "приключения"
         ],
         "country": "Россия",
-        "free_places": 88,
+        "free_places": 85,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "9f7a11d6-512b-46ef-93a8-f5ace0263ef3",
+      "title": "Хоттабыч",
+      "start": "2027-01-02T13:10:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/9f7a11d6-512b-46ef-93a8-f5ace0263ef3/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "фэнтези",
+          "сказка"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽",
+        "film_id": 7749
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "e920d780-e162-44be-be19-5d0aa8bf5f4d",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T13:20:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/e920d780-e162-44be-be19-5d0aa8bf5f4d/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -6920,7 +6682,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 428,
+        "free_places": 422,
         "online_sale": true
       }
     },
@@ -6951,6 +6713,52 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "6ad0b9c2-62cd-4a25-bf86-d2fb939e047e",
+      "title": "Умка",
+      "start": "2027-01-02T13:30:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/6ad0b9c2-62cd-4a25-bf86-d2fb939e047e/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейный",
+          "сказка",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽ 7500 ₽",
+        "film_id": 7748
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b3300dcc-d885-454e-ab44-efa099c24c80",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-02T13:35:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b3300dcc-d885-454e-ab44-efa099c24c80/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽ 1000 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7725
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "60857a4b02a5",
       "title": "Волшебник Изумрудного города. Великий и ужасный",
@@ -6974,6 +6782,27 @@
           "семейный"
         ],
         "country": "Пушкинская карта, Россия"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "2095726c-bded-4245-94f9-ad4f9c813046",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T14:00:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/2095726c-bded-4245-94f9-ad4f9c813046/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4500 ₽ 6750 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -7027,6 +6856,29 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "bdcb04a0-5843-4c1a-8b76-8ddb8c0881c9",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-02T14:35:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/bdcb04a0-5843-4c1a-8b76-8ddb8c0881c9/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b2a47f54000004e009a1a09",
       "title": "Дебют",
@@ -7048,8 +6900,53 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 82,
+        "free_places": 80,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "cd755a6c-6b69-9f32-62bc-c2aa46ab507e",
+      "title": "Зима в Простоквашино",
+      "start": "2027-01-02T14:45:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/cd755a6c-6b69-9f32-62bc-c2aa46ab507e/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "семейный"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7734
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "2b89ccbc-9742-4ecf-b1e2-c83cbc3e49c2",
+      "title": "Умка",
+      "start": "2027-01-02T15:25:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/2b89ccbc-9742-4ecf-b1e2-c83cbc3e49c2/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейный",
+          "сказка",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽",
+        "film_id": 7748
       }
     },
     {
@@ -7073,7 +6970,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 420,
+        "free_places": 416,
         "online_sale": true
       }
     },
@@ -7130,6 +7027,27 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "b098b263-37c2-4d61-b84d-ec150c08681c",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T15:40:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b098b263-37c2-4d61-b84d-ec150c08681c/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
       "venue": "lenfilm",
       "source_id": "6b2bd2ca3f0000ba001aff70",
       "title": "Хоттабыч",
@@ -7152,6 +7070,73 @@
         "country": "Россия",
         "free_places": 186,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "8dc59655-f577-4e9d-a98c-58bb8d01fdc1",
+      "title": "Хоттабыч",
+      "start": "2027-01-02T15:50:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/8dc59655-f577-4e9d-a98c-58bb8d01fdc1/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "фэнтези",
+          "сказка"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽ 7500 ₽",
+        "film_id": 7749
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "2dde2298-cae2-41e3-9b5a-6904a46891fc",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-02T16:00:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/2dde2298-cae2-41e3-9b5a-6904a46891fc/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽ 1000 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "9f7d51b5-09e4-4672-8179-cde87602ec3d",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T16:20:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/9f7d51b5-09e4-4672-8179-cde87602ec3d/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4500 ₽ 6750 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -7202,6 +7187,50 @@
         "country": "Россия",
         "free_places": 81,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b5944208-5644-532e-f034-17a3e5a76437",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T16:55:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b5944208-5644-532e-f034-17a3e5a76437/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "ecc062e6-4462-4777-803c-e2c2b3088675",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-02T17:00:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/ecc062e6-4462-4777-803c-e2c2b3088675/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7725
       }
     },
     {
@@ -7282,6 +7311,27 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "5b259839-4a5e-4d6b-bb48-a2f18b3db112",
+      "title": "Ёлки 13",
+      "start": "2027-01-02T17:45:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/5b259839-4a5e-4d6b-bb48-a2f18b3db112/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "age": "12+",
+        "film_id": 7713
+      }
+    },
+    {
       "venue": "lenfilm",
       "source_id": "6b23fc5f3f0000870017950d",
       "title": "Дебют (версия с субтитрами)",
@@ -7305,8 +7355,94 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 168,
+        "free_places": 167,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "657bbd38-c32c-406a-a22f-7f0f7d99cf1f",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T18:00:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/657bbd38-c32c-406a-a22f-7f0f7d99cf1f/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "eb6e6e37-f1fc-490a-b524-5824e03fba79",
+      "title": "Дебют",
+      "start": "2027-01-02T18:10:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/eb6e6e37-f1fc-490a-b524-5824e03fba79/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "драма"
+        ],
+        "age": "18+",
+        "film_id": 7744
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "ae040675-1e6e-4735-8a58-2b429ae6e9c9",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-02T18:25:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/ae040675-1e6e-4735-8a58-2b429ae6e9c9/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽ 1000 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "2becc867-bb3a-433c-957a-7850e0ecaa8b",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T18:40:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/2becc867-bb3a-433c-957a-7850e0ecaa8b/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4500 ₽ 6750 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -7384,6 +7520,29 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "418db2ea-5d22-7a9e-a8db-8e5357ca2084",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-02T19:15:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/418db2ea-5d22-7a9e-a8db-8e5357ca2084/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "40c0ab13d44c",
       "title": "Дебют (версия с субтитрами)",
@@ -7409,6 +7568,27 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "0485d906-85d4-4a32-8fbf-12e3be1c8a61",
+      "title": "Ёлки 13",
+      "start": "2027-01-02T19:30:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/0485d906-85d4-4a32-8fbf-12e3be1c8a61/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "age": "12+",
+        "film_id": 7713
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "d3aaddc6a4e3",
       "title": "Новая эра",
@@ -7430,6 +7610,29 @@
           "драма"
         ],
         "country": "США, Марокко, Мексика"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "e8620bc1-4d53-46e0-aa02-d4b811100650",
+      "title": "Хоттабыч",
+      "start": "2027-01-02T19:45:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/e8620bc1-4d53-46e0-aa02-d4b811100650/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "фэнтези",
+          "сказка"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽",
+        "film_id": 7749
       }
     },
     {
@@ -7480,8 +7683,95 @@
           "драма"
         ],
         "country": "США, Франция, Великобритания",
-        "free_places": 187,
+        "free_places": 186,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "108b4325-2c14-40d2-8c65-e0a7b657b722",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T20:20:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/108b4325-2c14-40d2-8c65-e0a7b657b722/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "6141bf32-d949-4541-b58e-0710bb2f4952",
+      "title": "Мазерати",
+      "start": "2027-01-02T20:30:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/6141bf32-d949-4541-b58e-0710bb2f4952/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма",
+          "биография",
+          "спорт"
+        ],
+        "age": "18+",
+        "film_id": 7707
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "ad07ff30-fc3e-4f16-bfa1-61e174020d8b",
+      "title": "Баста. Начало игры",
+      "start": "2027-01-02T20:50:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/ad07ff30-fc3e-4f16-bfa1-61e174020d8b/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма",
+          "биография",
+          "музыка"
+        ],
+        "age": "18+",
+        "film_id": 7743
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "0d8e2466-ca9c-43b8-b106-61ec127e9877",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2027-01-02T21:00:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/0d8e2466-ca9c-43b8-b106-61ec127e9877/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "триллер",
+          "приключения",
+          "фэнтези"
+        ],
+        "age": "18+",
+        "film_id": 7662
       }
     },
     {
@@ -7537,6 +7827,27 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "d08f0888-1368-4666-9cdd-2d2ef9d0d79f",
+      "title": "Новая эра",
+      "start": "2027-01-02T21:25:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/d08f0888-1368-4666-9cdd-2d2ef9d0d79f/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма"
+        ],
+        "age": "8+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7753
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "84f53cc39230",
       "title": "Встреча одноклассников",
@@ -7586,6 +7897,27 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "979a3f14-bae5-23dc-5101-c52120c535e9",
+      "title": "Чебурашка 3",
+      "start": "2027-01-02T21:40:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/979a3f14-bae5-23dc-5101-c52120c535e9/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7663
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b2a469a40000098009a0e27",
       "title": "Хоттабыч",
@@ -7608,6 +7940,94 @@
         "country": "Россия",
         "free_places": 437,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b337ec05-147a-4673-9d80-e03afdd79f49",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-02T22:00:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b337ec05-147a-4673-9d80-e03afdd79f49/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "a4d67188-f5c6-4333-8d4a-e7363cd72cab",
+      "title": "Баста. Начало игры",
+      "start": "2027-01-02T22:30:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/a4d67188-f5c6-4333-8d4a-e7363cd72cab/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма",
+          "биография",
+          "музыка"
+        ],
+        "age": "18+",
+        "film_id": 7743
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "699fc72e-d517-4ec9-8e2d-bec51d8547a8",
+      "title": "Ведьмин лес",
+      "start": "2027-01-02T22:40:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/699fc72e-d517-4ec9-8e2d-bec51d8547a8/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "мультфильм",
+          "фэнтези"
+        ],
+        "age": "18+",
+        "film_id": 7702
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "a5c25817-044e-49e4-961d-a2d8b4d7b36a",
+      "title": "Заклятье. Повелитель душ",
+      "start": "2027-01-02T23:20:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/a5c25817-044e-49e4-961d-a2d8b4d7b36a/",
+      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "ужасы"
+        ],
+        "age": "18+",
+        "price_raw": "900 ₽ 950 ₽ 2700 ₽ 4050 ₽",
+        "film_id": 7752
       }
     },
     {
@@ -7713,6 +8133,29 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "13ac8024-55e1-4960-89c1-0ed22a3f604f",
+      "title": "Умка",
+      "start": "2027-01-03T10:50:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/13ac8024-55e1-4960-89c1-0ed22a3f604f/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейный",
+          "сказка",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "800 ₽",
+        "film_id": 7748
+      }
+    },
+    {
       "venue": "lenfilm",
       "source_id": "6b169b523e0000bf00094659",
       "title": "Унесенные призраками. 25 лет. Дубляж «Студийная банда»",
@@ -7733,8 +8176,52 @@
           "анимационное приключение"
         ],
         "country": "Япония",
-        "free_places": 163,
+        "free_places": 161,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "6c938862-ca1c-4fc6-890f-55a0cb5bd4cf",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T11:00:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/6c938862-ca1c-4fc6-890f-55a0cb5bd4cf/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "800 ₽ 2000 ₽ 4000 ₽ 6000 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "5851e9d8-d341-4425-8004-9dbde3edf407",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-03T11:10:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/5851e9d8-d341-4425-8004-9dbde3edf407/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "750 ₽ 800 ₽ 4000 ₽ 6000 ₽",
+        "film_id": 7725
       }
     },
     {
@@ -7763,6 +8250,27 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "81919835-e8fb-4978-ae4e-614abf18084b",
+      "title": "Зима в Простоквашино",
+      "start": "2027-01-03T11:20:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/81919835-e8fb-4978-ae4e-614abf18084b/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "семейный"
+        ],
+        "age": "6+",
+        "film_id": 7734
+      }
+    },
+    {
       "venue": "outcinema",
       "source_id": "165973713252",
       "title": "ПРАЗДНИК",
@@ -7784,6 +8292,27 @@
         "duration_min": 95,
         "age": "0+",
         "genres": "мелодрама, комедия"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "5022e12c-5651-4628-a24a-f2b0142274f6",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T11:40:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/5022e12c-5651-4628-a24a-f2b0142274f6/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4000 ₽ 6000 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -7809,6 +8338,50 @@
           "комедия"
         ],
         "country": "США"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "6183bca1-ef8d-435e-a498-cb7b52e16713",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-03T12:10:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/6183bca1-ef8d-435e-a498-cb7b52e16713/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "15ae3b9d-6286-f1b2-a489-ea4f3f4abaed",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T12:20:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/15ae3b9d-6286-f1b2-a489-ea4f3f4abaed/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -7890,6 +8463,50 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "b5040cd8-b6c4-4c74-a23c-3ad126ebe4d6",
+      "title": "Хоттабыч",
+      "start": "2027-01-03T13:10:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b5040cd8-b6c4-4c74-a23c-3ad126ebe4d6/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "фэнтези",
+          "сказка"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽",
+        "film_id": 7749
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b4456418-c8fb-4019-bc08-709a0346a897",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T13:20:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b4456418-c8fb-4019-bc08-709a0346a897/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
       "venue": "outcinema",
       "source_id": "131343278412",
       "title": "ЭТО СЛУЧИЛОСЬ НА ПЯТОЙ АВЕНЮ",
@@ -7964,6 +8581,73 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "42da9d1a-955e-4875-9ea6-965fb4c01c9c",
+      "title": "Умка",
+      "start": "2027-01-03T13:30:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/42da9d1a-955e-4875-9ea6-965fb4c01c9c/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейный",
+          "сказка",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽ 7500 ₽",
+        "film_id": 7748
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "509dfc94-ac03-49c7-b3ee-c64190ad244e",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-03T13:35:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/509dfc94-ac03-49c7-b3ee-c64190ad244e/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽ 1000 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "5aa7200e-8a81-4acd-804f-7949a4fd1ff2",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T14:00:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/5aa7200e-8a81-4acd-804f-7949a4fd1ff2/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "eff2bd41122c",
       "title": "Новая эра",
@@ -7988,6 +8672,29 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "946efa76-fdad-4605-9319-38e88e29ce36",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-03T14:35:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/946efa76-fdad-4605-9319-38e88e29ce36/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b2a4ea640000046009a6282",
       "title": "Анжелика — Маркиза Ангелов",
@@ -8009,8 +8716,30 @@
           "исторический"
         ],
         "country": "Франция",
-        "free_places": 105,
+        "free_places": 101,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "4c4ea525-8ef3-fb3f-b1fc-48fee9b4408c",
+      "title": "Зима в Простоквашино",
+      "start": "2027-01-03T14:45:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/4c4ea525-8ef3-fb3f-b1fc-48fee9b4408c/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "семейный"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7734
       }
     },
     {
@@ -8040,6 +8769,29 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "160c7eb9-d7ac-4c76-9e8d-adee5d7c328e",
+      "title": "Умка",
+      "start": "2027-01-03T15:25:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/160c7eb9-d7ac-4c76-9e8d-adee5d7c328e/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейный",
+          "сказка",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽",
+        "film_id": 7748
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b2a4e8e400000b9009a5c08",
       "title": "Чебурашка 3",
@@ -8065,6 +8817,50 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "c2870d95-7618-4d8b-b46a-e7b2f21bf0d3",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T15:40:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/c2870d95-7618-4d8b-b46a-e7b2f21bf0d3/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "ba4451cd-2be6-4948-8ce2-60f464d3c10c",
+      "title": "Хоттабыч",
+      "start": "2027-01-03T15:50:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/ba4451cd-2be6-4948-8ce2-60f464d3c10c/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "фэнтези",
+          "сказка"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽ 7500 ₽",
+        "film_id": 7749
+      }
+    },
+    {
       "venue": "outcinema",
       "source_id": "366621053822",
       "title": "МАГАЗИНЧИК ЗА УГЛОМ",
@@ -8086,6 +8882,29 @@
         "duration_min": 99,
         "age": "0+",
         "genres": "драма, мелодрама, комедия"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "9b6f892f-5392-41b3-a593-3683a0d697ab",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-03T16:00:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/9b6f892f-5392-41b3-a593-3683a0d697ab/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽ 1000 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7725
       }
     },
     {
@@ -8141,8 +8960,29 @@
           "криминал"
         ],
         "country": "США",
-        "free_places": 173,
+        "free_places": 168,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "9f394b48-c006-4f55-b69e-78b5fc20950f",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T16:20:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/9f394b48-c006-4f55-b69e-78b5fc20950f/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4500 ₽ 6750 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -8197,6 +9037,27 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "d76d8dee-a9c1-9cc9-aaf2-237d2bf2f785",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T16:55:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/d76d8dee-a9c1-9cc9-aaf2-237d2bf2f785/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7663
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b2a4f203b00009b005bbd02",
       "title": "Дебют",
@@ -8223,6 +9084,29 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "66337cbc-c6e1-4514-a565-be5d6b72f89f",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-03T17:00:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/66337cbc-c6e1-4514-a565-be5d6b72f89f/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "4f88c738c213",
       "title": "Новая эра",
@@ -8244,6 +9128,27 @@
           "драма"
         ],
         "country": "США, Марокко, Мексика"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "7cebd427-0ab9-4b08-a191-213491fe4903",
+      "title": "Ёлки 13",
+      "start": "2027-01-03T17:45:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/7cebd427-0ab9-4b08-a191-213491fe4903/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "age": "12+",
+        "film_id": 7713
       }
     },
     {
@@ -8272,6 +9177,27 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "f7c8db26-b0db-4dce-87e0-ebfe4c324672",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T18:00:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/f7c8db26-b0db-4dce-87e0-ebfe4c324672/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
       "venue": "outcinema",
       "source_id": "900160041912",
       "title": "ЭТА ЗАМЕЧАТЕЛЬНАЯ ЖИЗНЬ (ЦВЕТНАЯ ВЕРСИЯ)",
@@ -8293,6 +9219,50 @@
         "duration_min": 130,
         "age": "12+",
         "genres": "драма, фэнтези, мелодрама, семейный"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b6b4dac8-4a71-45d3-8d05-1fd07357303f",
+      "title": "Дебют",
+      "start": "2027-01-03T18:10:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b6b4dac8-4a71-45d3-8d05-1fd07357303f/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "драма"
+        ],
+        "age": "18+",
+        "film_id": 7744
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b72462f1-1e25-44c3-bad7-9fa89f9e3b47",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-03T18:25:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b72462f1-1e25-44c3-bad7-9fa89f9e3b47/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽ 1000 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7725
       }
     },
     {
@@ -8318,6 +9288,27 @@
         "country": "Россия",
         "free_places": 188,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "5763d5c2-169a-437f-95f0-9dbd16083a2b",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T18:40:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/5763d5c2-169a-437f-95f0-9dbd16083a2b/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "4500 ₽ 6750 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -8397,6 +9388,50 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "d5fcc35c-9487-9a4a-fad6-1cacca56192c",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-03T19:15:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/d5fcc35c-9487-9a4a-fad6-1cacca56192c/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "b7342803-3caf-4505-94b4-347987e8224a",
+      "title": "Ёлки 13",
+      "start": "2027-01-03T19:30:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b7342803-3caf-4505-94b4-347987e8224a/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "комедия",
+          "семейный"
+        ],
+        "age": "12+",
+        "film_id": 7713
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "a238ddef10cc",
       "title": "Дебют (версия с субтитрами)",
@@ -8422,6 +9457,29 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "a9ebada3-d87f-4820-a6d8-7661e64ff199",
+      "title": "Хоттабыч",
+      "start": "2027-01-03T19:45:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/a9ebada3-d87f-4820-a6d8-7661e64ff199/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "приключения",
+          "фэнтези",
+          "сказка"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽",
+        "film_id": 7749
+      }
+    },
+    {
       "venue": "avrora",
       "source_id": "6b2a4f324000004e009a6b97",
       "title": "Чебурашка 3",
@@ -8442,8 +9500,51 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 437,
+        "free_places": 435,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "d73795c0-4fae-4f44-b2d4-42a9eb88aea8",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T20:20:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/d73795c0-4fae-4f44-b2d4-42a9eb88aea8/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "1000 ₽ 2250 ₽ 4500 ₽ 6750 ₽",
+        "film_id": 7663
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "31ea3691-d3fe-409c-b937-21c8c90b374d",
+      "title": "Мазерати",
+      "start": "2027-01-03T20:30:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/31ea3691-d3fe-409c-b937-21c8c90b374d/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма",
+          "биография",
+          "спорт"
+        ],
+        "age": "18+",
+        "film_id": 7707
       }
     },
     {
@@ -8496,6 +9597,28 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "b2bf9475-5a48-4e39-9b72-85a31902933b",
+      "title": "Баста. Начало игры",
+      "start": "2027-01-03T20:50:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/b2bf9475-5a48-4e39-9b72-85a31902933b/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма",
+          "биография",
+          "музыка"
+        ],
+        "age": "18+",
+        "film_id": 7743
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "3b6027435c01",
       "title": "Баста. Начало игры",
@@ -8519,6 +9642,28 @@
           "биография"
         ],
         "country": "Россия"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "f46e1c04-49ab-4634-bbb0-2735cab8872f",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "start": "2027-01-03T21:00:00+03:00",
+      "hall": "4",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/f46e1c04-49ab-4634-bbb0-2735cab8872f/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "триллер",
+          "приключения",
+          "фэнтези"
+        ],
+        "age": "18+",
+        "film_id": 7662
       }
     },
     {
@@ -8574,6 +9719,27 @@
       }
     },
     {
+      "venue": "mirage",
+      "source_id": "5f073052-57a2-4382-973b-b8d7534d3715",
+      "title": "Новая эра",
+      "start": "2027-01-03T21:25:00+03:00",
+      "hall": "5",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/5f073052-57a2-4382-973b-b8d7534d3715/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма"
+        ],
+        "age": "8+",
+        "price_raw": "2500 ₽ 5000 ₽",
+        "film_id": 7753
+      }
+    },
+    {
       "venue": "rodina",
       "source_id": "3ab3a0d293a3",
       "title": "Встреча одноклассников",
@@ -8595,6 +9761,27 @@
           "комедия"
         ],
         "country": "Италия"
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "a8a427af-afda-8540-20c9-51467cc2b4b7",
+      "title": "Чебурашка 3",
+      "start": "2027-01-03T21:40:00+03:00",
+      "hall": "7",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/a8a427af-afda-8540-20c9-51467cc2b4b7/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "семейная комедия"
+        ],
+        "age": "6+",
+        "price_raw": "75000 ₽",
+        "film_id": 7663
       }
     },
     {
@@ -8621,6 +9808,94 @@
         "country": "США",
         "free_places": 438,
         "online_sale": true
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "5414fe91-20f7-4b3d-862c-61c455d6ed98",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-03T22:00:00+03:00",
+      "hall": "3",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/5414fe91-20f7-4b3d-862c-61c455d6ed98/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "фэнтези",
+          "семейный",
+          "Умка х ВИГ"
+        ],
+        "age": "6+",
+        "price_raw": "950 ₽",
+        "film_id": 7725
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "e30a2064-8c3f-4e93-9b30-e5319880a275",
+      "title": "Баста. Начало игры",
+      "start": "2027-01-03T22:30:00+03:00",
+      "hall": "6",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/e30a2064-8c3f-4e93-9b30-e5319880a275/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "драма",
+          "биография",
+          "музыка"
+        ],
+        "age": "18+",
+        "film_id": 7743
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "fa1d010b-0c84-4508-86c9-a8059c0aa8ca",
+      "title": "Унесенные призраками",
+      "start": "2027-01-03T22:40:00+03:00",
+      "hall": "1",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/fa1d010b-0c84-4508-86c9-a8059c0aa8ca/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "мультфильм",
+          "фэнтези",
+          "аниме"
+        ],
+        "age": "12+",
+        "film_id": 7739
+      }
+    },
+    {
+      "venue": "mirage",
+      "source_id": "dbfe98b7-d0b9-4474-9527-55dce67fcbf9",
+      "title": "Заклятье. Повелитель душ",
+      "start": "2027-01-03T23:20:00+03:00",
+      "hall": "2",
+      "price_min": null,
+      "price_max": null,
+      "language": null,
+      "tags": [],
+      "url": "https://www.mirage.ru/ticket_new/dbfe98b7-d0b9-4474-9527-55dce67fcbf9/",
+      "source_url": "https://www.mirage.ru/spb/schedule/03.01.2027/cinema/1/",
+      "extra": {
+        "genres": [
+          "ужасы"
+        ],
+        "age": "18+",
+        "price_raw": "900 ₽ 950 ₽ 2700 ₽ 4050 ₽",
+        "film_id": 7752
       }
     },
     {
@@ -8900,7 +10175,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 430,
+        "free_places": 424,
         "online_sale": true
       }
     },
@@ -8925,7 +10200,7 @@
           "сказка"
         ],
         "country": "СССР",
-        "free_places": 182,
+        "free_places": 180,
         "online_sale": true
       }
     },
@@ -8951,7 +10226,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 102,
+        "free_places": 98,
         "online_sale": true
       }
     },
@@ -9212,7 +10487,7 @@
           "драма"
         ],
         "country": "Италия, Франция",
-        "free_places": 180,
+        "free_places": 177,
         "online_sale": true
       }
     },
@@ -9337,7 +10612,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 434,
+        "free_places": 432,
         "online_sale": true
       }
     },
@@ -9414,7 +10689,7 @@
           "исторический"
         ],
         "country": "Франция",
-        "free_places": 108,
+        "free_places": 106,
         "online_sale": true
       }
     },
@@ -9489,6 +10764,441 @@
         ],
         "country": "Россия",
         "free_places": 437,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2bed6c3f0000c00015d4ad",
+      "title": "Умка",
+      "start": "2027-01-05T10:35:00+03:00",
+      "hall": "Малый",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 23991,
+        "year": 2026,
+        "duration_min": 107,
+        "age": "6+",
+        "genres": [
+          "семейный",
+          "сказка"
+        ],
+        "country": "Россия",
+        "free_places": 108,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2bed8d3f00004b001b6d73",
+      "title": "Чебурашка 3",
+      "start": "2027-01-05T11:10:00+03:00",
+      "hall": "Большой",
+      "price_min": 450,
+      "price_max": 600,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 25323,
+        "year": 2026,
+        "duration_min": 107,
+        "age": "6+",
+        "genres": [
+          "семейная комедия"
+        ],
+        "country": "Россия",
+        "free_places": 434,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b2bd30d3f00004a001b0012",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-05T11:15:00+03:00",
+      "hall": "1",
+      "price_min": 250,
+      "price_max": 250,
+      "language": null,
+      "tags": [],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2027-01-05",
+      "extra": {
+        "release_id": 23805,
+        "year": 2026,
+        "duration_min": 110,
+        "age": "6+",
+        "genres": [
+          "фэнтези",
+          "семейный"
+        ],
+        "country": "Россия",
+        "free_places": 194,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2bed603f0000ba0015d460",
+      "title": "Хоттабыч",
+      "start": "2027-01-05T12:45:00+03:00",
+      "hall": "Малый",
+      "price_min": 500,
+      "price_max": 500,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 22679,
+        "year": 2025,
+        "duration_min": 99,
+        "age": "6+",
+        "genres": [
+          "сказка"
+        ],
+        "country": "Россия",
+        "free_places": 98,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2bed873f00004f0015d534",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-05T13:20:00+03:00",
+      "hall": "Большой",
+      "price_min": 500,
+      "price_max": 650,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 23805,
+        "year": 2026,
+        "duration_min": 110,
+        "age": "6+",
+        "genres": [
+          "фэнтези",
+          "семейный"
+        ],
+        "country": "Россия",
+        "free_places": 434,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b12b1fa3f0000be0042f617",
+      "title": "Полосатый рейс",
+      "start": "2027-01-05T13:30:00+03:00",
+      "hall": "1",
+      "price_min": 300,
+      "price_max": 300,
+      "language": null,
+      "tags": [],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2027-01-05",
+      "extra": {
+        "release_id": 10070668,
+        "year": 2026,
+        "duration_min": 87,
+        "age": "12+",
+        "free_places": 184,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2be1674000004a00604529",
+      "title": "Дебют",
+      "start": "2027-01-05T14:45:00+03:00",
+      "hall": "Малый",
+      "price_min": 550,
+      "price_max": 550,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 25919,
+        "year": 2026,
+        "duration_min": 105,
+        "age": "18+",
+        "genres": [
+          "драма",
+          "комедия"
+        ],
+        "country": "США",
+        "free_places": 101,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2bec644000004b00607f89",
+      "title": "Чебурашка 3",
+      "start": "2027-01-05T15:30:00+03:00",
+      "hall": "Большой",
+      "price_min": 550,
+      "price_max": 700,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 25323,
+        "year": 2026,
+        "duration_min": 107,
+        "age": "6+",
+        "genres": [
+          "семейная комедия"
+        ],
+        "country": "Россия",
+        "free_places": 432,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b2d3d303e000046005943bb",
+      "title": "Хоттабыч",
+      "start": "2027-01-05T15:45:00+03:00",
+      "hall": "1",
+      "price_min": 400,
+      "price_max": 400,
+      "language": null,
+      "tags": [],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2027-01-05",
+      "extra": {
+        "release_id": 22679,
+        "year": 2025,
+        "duration_min": 99,
+        "age": "6+",
+        "genres": [
+          "сказка"
+        ],
+        "country": "Россия",
+        "free_places": 194,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2be1443f00004500159f5b",
+      "title": "Хоттабыч",
+      "start": "2027-01-05T16:50:00+03:00",
+      "hall": "Малый",
+      "price_min": 600,
+      "price_max": 600,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 22679,
+        "year": 2025,
+        "duration_min": 99,
+        "age": "6+",
+        "genres": [
+          "сказка"
+        ],
+        "country": "Россия",
+        "free_places": 106,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2be15b3f0000be0015a037",
+      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "start": "2027-01-05T17:40:00+03:00",
+      "hall": "Большой",
+      "price_min": 600,
+      "price_max": 750,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 23805,
+        "year": 2026,
+        "duration_min": 110,
+        "age": "6+",
+        "genres": [
+          "фэнтези",
+          "семейный"
+        ],
+        "country": "Россия",
+        "free_places": 428,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b1932fd3f00009c00352088",
+      "title": "Унесенные призраками. 25 лет. Версия с субтитрами",
+      "start": "2027-01-05T18:30:00+03:00",
+      "hall": "1",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [
+        "SUB"
+      ],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2027-01-05",
+      "extra": {
+        "release_id": 26447,
+        "year": 2001,
+        "duration_min": 124,
+        "age": "12+",
+        "genres": [
+          "анимационное приключение"
+        ],
+        "country": "Япония",
+        "free_places": 175,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2d09c33c0000bc00be7586",
+      "title": "TheatreHD: Сказки Пушкина",
+      "start": "2027-01-05T18:50:00+03:00",
+      "hall": "Малый",
+      "price_min": 800,
+      "price_max": 800,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 26202,
+        "year": 2020,
+        "duration_min": 123,
+        "age": "18+",
+        "genres": [
+          "спектакль",
+          "театр в кино"
+        ],
+        "country": "Россия",
+        "free_places": 93,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2be1133f0000bb00159d57",
+      "title": "Чебурашка 3",
+      "start": "2027-01-05T19:50:00+03:00",
+      "hall": "Большой",
+      "price_min": 600,
+      "price_max": 750,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 25323,
+        "year": 2026,
+        "duration_min": 107,
+        "age": "6+",
+        "genres": [
+          "семейная комедия"
+        ],
+        "country": "Россия",
+        "free_places": 437,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "lenfilm",
+      "source_id": "6b1932703f00004800dbb967",
+      "title": "Разговор",
+      "start": "2027-01-05T21:00:00+03:00",
+      "hall": "1",
+      "price_min": 450,
+      "price_max": 450,
+      "language": null,
+      "tags": [
+        "SUB"
+      ],
+      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2027-01-05",
+      "extra": {
+        "release_id": 20335,
+        "year": 1974,
+        "duration_min": 113,
+        "age": "16+",
+        "genres": [
+          "триллер",
+          "драма",
+          "детектив"
+        ],
+        "country": "США",
+        "free_places": 181,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2d07903e00005200580561",
+      "title": "Баста. Начало игры",
+      "start": "2027-01-05T21:20:00+03:00",
+      "hall": "Малый",
+      "price_min": 600,
+      "price_max": 600,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 25243,
+        "year": 2026,
+        "duration_min": 120,
+        "age": "18+",
+        "genres": [
+          "биография",
+          "музыка"
+        ],
+        "country": "Россия",
+        "free_places": 110,
+        "online_sale": true
+      }
+    },
+    {
+      "venue": "avrora",
+      "source_id": "6b2bed243f00008b001b6a77",
+      "title": "Дебют (версия с субтитрами)",
+      "start": "2027-01-05T22:00:00+03:00",
+      "hall": "Большой",
+      "price_min": 600,
+      "price_max": 750,
+      "language": null,
+      "tags": [],
+      "url": "https://avrora.spb.ru/",
+      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-05",
+      "extra": {
+        "release_id": 26487,
+        "year": 2026,
+        "duration_min": 105,
+        "age": "18+",
+        "genres": [
+          "драма",
+          "комедия"
+        ],
+        "country": "США",
+        "free_places": 439,
         "online_sale": true
       }
     }
