@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:17:31.173677+03:00",
+  "generated_at": "2026-12-31T16:13:56.651219+03:00",
   "window_start": "2026-12-31",
   "window_end": "2027-01-06",
   "statuses": [
@@ -7,73 +7,73 @@
       "venue": "domkino",
       "ok": true,
       "count": 79,
-      "fetched_at": "2026-12-31T15:17:50.593412+03:00",
+      "fetched_at": "2026-12-31T16:14:13.994652+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 19.42
+      "seconds": 17.343
     },
     {
       "venue": "rodina",
       "ok": true,
-      "count": 107,
-      "fetched_at": "2026-12-31T15:18:31.883762+03:00",
+      "count": 105,
+      "fetched_at": "2026-12-31T16:14:54.199621+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 25,
-      "seconds": 41.29
+      "seconds": 40.205
     },
     {
       "venue": "avrora",
       "ok": true,
-      "count": 74,
-      "fetched_at": "2026-12-31T15:18:39.832411+03:00",
+      "count": 73,
+      "fetched_at": "2026-12-31T16:15:02.561592+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 7.946
+      "seconds": 8.36
     },
     {
       "venue": "poravkino",
       "ok": true,
-      "count": 110,
-      "fetched_at": "2026-12-31T15:18:46.040269+03:00",
+      "count": 107,
+      "fetched_at": "2026-12-31T16:15:08.665889+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 6.208
+      "seconds": 6.104
     },
     {
       "venue": "lenfilm",
       "ok": true,
       "count": 24,
-      "fetched_at": "2026-12-31T15:18:51.841005+03:00",
+      "fetched_at": "2026-12-31T16:15:14.521177+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 5.801
+      "seconds": 5.855
     },
     {
       "venue": "outcinema",
       "ok": true,
       "count": 8,
-      "fetched_at": "2026-12-31T15:18:57.952203+03:00",
+      "fetched_at": "2026-12-31T16:15:15.486999+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 1,
-      "seconds": 6.111
+      "seconds": 0.966
     },
     {
       "venue": "mirage",
@@ -82,10 +82,10 @@
       "fetched_at": "2026-12-31T14:04:47.739241+03:00",
       "stale": true,
       "suspicious": false,
-      "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='www.mirage.ru', port=443): Max retries exceeded with url: /spb/schedule/31.12.2026/cinema/1/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mirage.ru', port=443) at 0x7f24aeda8aa0>, 'Connection to www.mirage.ru timed out. (connect timeout=5.0)'))",
+      "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='www.mirage.ru', port=443): Max retries exceeded with url: /spb/schedule/31.12.2026/cinema/1/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mirage.ru', port=443) at 0x7f5eac6a5fa0>, 'Connection to www.mirage.ru timed out. (connect timeout=5.0)'))",
       "warning": null,
       "requests": 4,
-      "seconds": 28.923
+      "seconds": 29.85
     }
   ],
   "screenings": [
@@ -304,31 +304,6 @@
       }
     },
     {
-      "venue": "rodina",
-      "source_id": "0b77a6df7859",
-      "title": "Дебют",
-      "start": "2026-12-31T15:05:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/debyut-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/31",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 105,
-        "synopsis": "Мона всю жизнь жила ради других, откладывая собственные мечты на потом. Но когда она неожиданно для своей семьи решает присоединиться к труппе небольшого местного театра, всё меняется. Есть лишь одна проблема: энтузиазма у Моны хоть отбавляй, а актёрских навыков не хватает. Помочь ей раскрыться берётся суровый…",
-        "director": "Джесси Айзенберг",
-        "genres": [
-          "драма",
-          "комедия"
-        ],
-        "country": "США"
-      }
-    },
-    {
       "venue": "mirage",
       "source_id": "a8f2d148-8228-4dd2-8354-99a7fbe4b349",
       "title": "Баста. Начало игры",
@@ -348,109 +323,6 @@
         ],
         "age": "18+",
         "film_id": 7743
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "6785689f804d",
-      "title": "Встреча одноклассников",
-      "start": "2026-12-31T15:15:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/vstrecha-odnoklassnikov-2026",
-      "source_url": "https://rodinakino.ru/?date=2026/12/31",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 106,
-        "synopsis": "Спустя семнадцать лет бывшие одноклассники собираются на ужин в память о друге, который мечтал стать режиссером, но так и не успел. Ночью компания пробирается в родной лицей — тряхнуть стариной — а утром просыпается в разгромленной школе, ничего не помня о происшедшем. Теперь им нужно выбраться и по кусочкам…",
-        "director": "Франческо Манделли",
-        "genres": [
-          "комедия"
-        ],
-        "country": "Италия"
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b28f85d4000004d00fec71d",
-      "title": "Баста. Начало игры",
-      "start": "2026-12-31T15:40:00+03:00",
-      "hall": "Малый",
-      "price_min": 500,
-      "price_max": 500,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-31",
-      "extra": {
-        "release_id": 25243,
-        "year": 2026,
-        "duration_min": 120,
-        "age": "18+",
-        "genres": [
-          "биография",
-          "музыка"
-        ],
-        "country": "Россия",
-        "free_places": 89,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46835",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2026-12-31T15:40:00+03:00",
-      "hall": "1",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-31",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46836",
-      "title": "Дебют",
-      "start": "2026-12-31T15:45:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-31",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Джесси Айзенберг",
-        "original_title": "Дебют",
-        "duration_min": 110,
-        "age": 18,
-        "genres": [
-          "драма",
-          "комедия"
-        ],
-        "is_pushkin": false
       }
     },
     {
@@ -495,33 +367,6 @@
         ],
         "age": "18+",
         "film_id": 7707
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46837",
-      "title": "Чернила",
-      "start": "2026-12-31T16:05:00+03:00",
-      "hall": "VIP",
-      "price_min": 700,
-      "price_max": 700,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-31",
-      "extra": {
-        "year": 2026,
-        "country": "США, Франция, Великобритания",
-        "director": "Дэнни Бойл",
-        "original_title": "Чернила",
-        "duration_min": 125,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "драма",
-          "триллер"
-        ],
-        "is_pushkin": false
       }
     },
     {
@@ -675,7 +520,7 @@
           "спектакль"
         ],
         "country": "Великобритания",
-        "free_places": 268,
+        "free_places": 267,
         "online_sale": true
       }
     },
@@ -839,7 +684,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 46,
+        "free_places": 43,
         "online_sale": true
       }
     },
@@ -925,7 +770,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 67,
+        "free_places": 64,
         "online_sale": true
       }
     },
@@ -1198,7 +1043,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 293,
+        "free_places": 282,
         "online_sale": true
       }
     },
@@ -2253,7 +2098,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 223,
+        "free_places": 221,
         "online_sale": true
       }
     },
@@ -2735,7 +2580,7 @@
       "language": "SUB",
       "tags": [],
       "url": "https://rodinakino.ru/events/vstrecha-odnoklassnikov-2026",
-      "source_url": "https://rodinakino.ru/?date=2027/01/01",
+      "source_url": "https://rodinakino.ru/?date=2026/12/31",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -2845,7 +2690,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 303,
+        "free_places": 295,
         "online_sale": true
       }
     },
@@ -3067,7 +2912,7 @@
           "музыка"
         ],
         "country": "Россия",
-        "free_places": 95,
+        "free_places": 92,
         "online_sale": true
       }
     },
@@ -3685,7 +3530,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 104,
+        "free_places": 102,
         "online_sale": true
       }
     },
@@ -5658,7 +5503,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 397,
+        "free_places": 393,
         "online_sale": true
       }
     },
@@ -6103,7 +5948,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 74,
+        "free_places": 73,
         "online_sale": true
       }
     },
@@ -6329,7 +6174,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 405,
+        "free_places": 404,
         "online_sale": true
       }
     },
@@ -6673,7 +6518,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 91,
+        "free_places": 93,
         "online_sale": true
       }
     },
@@ -7505,7 +7350,7 @@
       "language": null,
       "tags": [],
       "url": "https://rodinakino.ru/events/debyut-2026",
-      "source_url": "https://rodinakino.ru/?date=2027/01/02",
+      "source_url": "https://rodinakino.ru/?date=2026/12/31",
       "extra": {
         "year": 2026,
         "age": "18+",
@@ -8229,7 +8074,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 433,
+        "free_places": 428,
         "online_sale": true
       }
     },
