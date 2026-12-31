@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:03:22.745574+03:00",
+  "generated_at": "2026-12-31T15:17:31.173677+03:00",
   "window_start": "2026-12-31",
   "window_end": "2027-01-06",
   "statuses": [
@@ -7,85 +7,85 @@
       "venue": "domkino",
       "ok": true,
       "count": 79,
-      "fetched_at": "2026-12-31T14:03:37.109256+03:00",
+      "fetched_at": "2026-12-31T15:17:50.593412+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 14.364
+      "seconds": 19.42
     },
     {
       "venue": "rodina",
       "ok": true,
-      "count": 108,
-      "fetched_at": "2026-12-31T14:04:18.360911+03:00",
+      "count": 107,
+      "fetched_at": "2026-12-31T15:18:31.883762+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
-      "requests": 26,
-      "seconds": 41.252
+      "requests": 25,
+      "seconds": 41.29
     },
     {
       "venue": "avrora",
       "ok": true,
-      "count": 75,
-      "fetched_at": "2026-12-31T14:04:25.886005+03:00",
+      "count": 74,
+      "fetched_at": "2026-12-31T15:18:39.832411+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 7.522
+      "seconds": 7.946
     },
     {
       "venue": "poravkino",
       "ok": true,
-      "count": 114,
-      "fetched_at": "2026-12-31T14:04:31.680765+03:00",
+      "count": 110,
+      "fetched_at": "2026-12-31T15:18:46.040269+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 5.795
+      "seconds": 6.208
     },
     {
       "venue": "lenfilm",
       "ok": true,
-      "count": 25,
-      "fetched_at": "2026-12-31T14:04:38.063065+03:00",
+      "count": 24,
+      "fetched_at": "2026-12-31T15:18:51.841005+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
-      "requests": 8,
-      "seconds": 6.382
+      "requests": 7,
+      "seconds": 5.801
     },
     {
       "venue": "outcinema",
       "ok": true,
       "count": 8,
-      "fetched_at": "2026-12-31T14:04:38.904490+03:00",
+      "fetched_at": "2026-12-31T15:18:57.952203+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 1,
-      "seconds": 0.841
+      "seconds": 6.111
     },
     {
       "venue": "mirage",
-      "ok": true,
+      "ok": false,
       "count": 130,
       "fetched_at": "2026-12-31T14:04:47.739241+03:00",
-      "stale": false,
+      "stale": true,
       "suspicious": false,
-      "error": null,
+      "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='www.mirage.ru', port=443): Max retries exceeded with url: /spb/schedule/31.12.2026/cinema/1/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mirage.ru', port=443) at 0x7f24aeda8aa0>, 'Connection to www.mirage.ru timed out. (connect timeout=5.0)'))",
       "warning": null,
-      "requests": 7,
-      "seconds": 8.835
+      "requests": 4,
+      "seconds": 28.923
     }
   ],
   "screenings": [
@@ -176,31 +176,6 @@
       }
     },
     {
-      "venue": "lenfilm",
-      "source_id": "6afad5383f00004c00d501f3",
-      "title": "TheatreHD: Дрезден: Щелкунчик",
-      "start": "2026-12-31T14:00:00+03:00",
-      "hall": "1",
-      "price_min": 800,
-      "price_max": 800,
-      "language": null,
-      "tags": [],
-      "url": "https://www.lenfilm.ru/service/Kinoteatr-Lenfilm/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?cinema_id=2387&date=2026-12-31",
-      "extra": {
-        "release_id": 24351,
-        "year": 2011,
-        "duration_min": 95,
-        "age": "6+",
-        "genres": [
-          "балет"
-        ],
-        "country": "Германия",
-        "free_places": 125,
-        "online_sale": true
-      }
-    },
-    {
       "venue": "mirage",
       "source_id": "9db7675f-36cd-4cae-a9b8-bcdd127aa608",
       "title": "Гарри Поттер (сериал, 1-2 серии)",
@@ -223,61 +198,6 @@
       }
     },
     {
-      "venue": "poravkino",
-      "source_id": "46831",
-      "title": "Гарри Поттер (сериал, 1-2 серии)",
-      "start": "2026-12-31T14:05:00+03:00",
-      "hall": "Премьер",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-31",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "director": "Марк Майлод",
-        "original_title": "Гарри Поттер (сериал, 1-2 серии)",
-        "duration_min": 130,
-        "age": 12,
-        "genres": [
-          "фэнтези",
-          "семейный",
-          "приключения",
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46832",
-      "title": "Чернила",
-      "start": "2026-12-31T14:10:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-31",
-      "extra": {
-        "year": 2026,
-        "country": "США, Франция, Великобритания",
-        "director": "Дэнни Бойл",
-        "original_title": "Чернила",
-        "duration_min": 125,
-        "age": 18,
-        "genres": [
-          "биографический",
-          "драма",
-          "триллер"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "mirage",
       "source_id": "f3521677-f46f-4c6a-ba55-cf7f27dabea5",
       "title": "Одиссея",
@@ -297,31 +217,6 @@
         ],
         "age": "18+",
         "film_id": 7450
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b1fca703f000054006bb850",
-      "title": "Большой театр: Щелкунчик",
-      "start": "2026-12-31T14:40:00+03:00",
-      "hall": "Большой",
-      "price_min": 900,
-      "price_max": 1050,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2026-12-31",
-      "extra": {
-        "release_id": 22688,
-        "year": 2024,
-        "duration_min": 116,
-        "age": "6+",
-        "genres": [
-          "балет"
-        ],
-        "country": "Россия",
-        "free_places": 233,
-        "online_sale": true
       }
     },
     {
@@ -409,55 +304,6 @@
       }
     },
     {
-      "venue": "poravkino",
-      "source_id": "46833",
-      "title": "Ёлки 13",
-      "start": "2026-12-31T15:00:00+03:00",
-      "hall": "3",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-31",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
-        "original_title": "Ёлки 13",
-        "duration_min": 95,
-        "age": 12,
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "0457f4af4339",
-      "title": "Мариинский театр: Щелкунчик",
-      "start": "2026-12-31T15:00:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 650,
-      "price_max": 650,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/mariinskij-teatr-shelkunchik-2012",
-      "source_url": "https://rodinakino.ru/?date=2026/12/31",
-      "extra": {
-        "year": 2012,
-        "age": "6+",
-        "duration_min": 103,
-        "synopsis": "В спектакле, снятом в Мариинском театре, партию Маши танцует Алина Сомова. Партию Щелкунчика-принца исполнил Владимир Шкляров, артист, которому одинаково блистательно удавалось и романтическое, и героическое амплуа. Памяти Владимира Шклярова, трагически погибшего в ноябре 2024 года, посвящен показ. «Щелкунчик» в…",
-        "genres": [
-          "балет"
-        ],
-        "country": "Россия"
-      }
-    },
-    {
       "venue": "rodina",
       "source_id": "0b77a6df7859",
       "title": "Дебют",
@@ -502,34 +348,6 @@
         ],
         "age": "18+",
         "film_id": 7743
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46834",
-      "title": "Скрудж",
-      "start": "2026-12-31T15:10:00+03:00",
-      "hall": "4",
-      "price_min": 400,
-      "price_max": 400,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2026-12-31",
-      "extra": {
-        "year": 2026,
-        "country": "США, Великобритания",
-        "director": "Тай Уэст",
-        "original_title": "Скрудж",
-        "duration_min": 115,
-        "age": 12,
-        "genres": [
-          "драма",
-          "комедия",
-          "триллер",
-          "фэнтези"
-        ],
-        "is_pushkin": false
       }
     },
     {
@@ -578,7 +396,7 @@
           "музыка"
         ],
         "country": "Россия",
-        "free_places": 92,
+        "free_places": 89,
         "online_sale": true
       }
     },
@@ -1021,7 +839,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 48,
+        "free_places": 46,
         "online_sale": true
       }
     },
@@ -1380,7 +1198,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 296,
+        "free_places": 293,
         "online_sale": true
       }
     },
@@ -1922,7 +1740,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 357,
+        "free_places": 346,
         "online_sale": true
       }
     },
@@ -2435,7 +2253,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 232,
+        "free_places": 223,
         "online_sale": true
       }
     },
@@ -2732,7 +2550,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 78,
+        "free_places": 76,
         "online_sale": true
       }
     },
@@ -3027,7 +2845,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 305,
+        "free_places": 303,
         "online_sale": true
       }
     },
@@ -3249,7 +3067,7 @@
           "музыка"
         ],
         "country": "Россия",
-        "free_places": 97,
+        "free_places": 95,
         "online_sale": true
       }
     },
@@ -5668,7 +5486,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 62,
+        "free_places": 60,
         "online_sale": true
       }
     },
@@ -6285,7 +6103,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 76,
+        "free_places": 74,
         "online_sale": true
       }
     },
@@ -6855,7 +6673,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 96,
+        "free_places": 91,
         "online_sale": true
       }
     },
@@ -9029,7 +8847,7 @@
           "исторический"
         ],
         "country": "Франция",
-        "free_places": 93,
+        "free_places": 92,
         "online_sale": true
       }
     },
@@ -11382,7 +11200,7 @@
           "магическая сказка"
         ],
         "country": "Россия",
-        "free_places": 180,
+        "free_places": 179,
         "online_sale": true
       }
     },
@@ -11938,7 +11756,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 432,
+        "free_places": 430,
         "online_sale": true
       }
     },
@@ -13088,7 +12906,7 @@
           "балет"
         ],
         "country": "Россия",
-        "free_places": 187,
+        "free_places": 186,
         "online_sale": true
       }
     },
@@ -13216,7 +13034,7 @@
           "исторический"
         ],
         "country": "Франция",
-        "free_places": 108,
+        "free_places": 106,
         "online_sale": true
       }
     },

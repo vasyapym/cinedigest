@@ -3,84 +3,84 @@
     "venue": "domkino",
     "ok": true,
     "count": 79,
-    "fetched_at": "2026-12-31T14:03:37.109256+03:00",
+    "fetched_at": "2026-12-31T15:17:50.593412+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 7,
-    "seconds": 14.364
+    "seconds": 19.42
   },
   {
     "venue": "rodina",
     "ok": true,
-    "count": 108,
-    "fetched_at": "2026-12-31T14:04:18.360911+03:00",
+    "count": 107,
+    "fetched_at": "2026-12-31T15:18:31.883762+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
-    "requests": 26,
-    "seconds": 41.252
+    "requests": 25,
+    "seconds": 41.29
   },
   {
     "venue": "avrora",
     "ok": true,
-    "count": 75,
-    "fetched_at": "2026-12-31T14:04:25.886005+03:00",
+    "count": 74,
+    "fetched_at": "2026-12-31T15:18:39.832411+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 8,
-    "seconds": 7.522
+    "seconds": 7.946
   },
   {
     "venue": "poravkino",
     "ok": true,
-    "count": 114,
-    "fetched_at": "2026-12-31T14:04:31.680765+03:00",
+    "count": 110,
+    "fetched_at": "2026-12-31T15:18:46.040269+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 7,
-    "seconds": 5.795
+    "seconds": 6.208
   },
   {
     "venue": "lenfilm",
     "ok": true,
-    "count": 25,
-    "fetched_at": "2026-12-31T14:04:38.063065+03:00",
+    "count": 24,
+    "fetched_at": "2026-12-31T15:18:51.841005+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
-    "requests": 8,
-    "seconds": 6.382
+    "requests": 7,
+    "seconds": 5.801
   },
   {
     "venue": "outcinema",
     "ok": true,
     "count": 8,
-    "fetched_at": "2026-12-31T14:04:38.904490+03:00",
+    "fetched_at": "2026-12-31T15:18:57.952203+03:00",
     "stale": false,
     "suspicious": false,
     "error": null,
     "warning": null,
     "requests": 1,
-    "seconds": 0.841
+    "seconds": 6.111
   },
   {
     "venue": "mirage",
-    "ok": true,
+    "ok": false,
     "count": 130,
     "fetched_at": "2026-12-31T14:04:47.739241+03:00",
-    "stale": false,
+    "stale": true,
     "suspicious": false,
-    "error": null,
+    "error": "fetch failed: HttpError: ConnectTimeout: HTTPSConnectionPool(host='www.mirage.ru', port=443): Max retries exceeded with url: /spb/schedule/31.12.2026/cinema/1/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mirage.ru', port=443) at 0x7f24aeda8aa0>, 'Connection to www.mirage.ru timed out. (connect timeout=5.0)'))",
     "warning": null,
-    "requests": 7,
-    "seconds": 8.835
+    "requests": 4,
+    "seconds": 28.923
   }
 ]
