@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:17:22.773142+03:00",
+  "generated_at": "2027-01-02T13:28:40.972778+03:00",
   "window_start": "2027-01-02",
   "window_end": "2027-01-08",
   "statuses": [
@@ -7,349 +7,88 @@
       "venue": "domkino",
       "ok": true,
       "count": 70,
-      "fetched_at": "2027-01-02T06:17:37.972871+03:00",
+      "fetched_at": "2027-01-02T13:29:18.822386+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 15.2
+      "seconds": 37.85
     },
     {
       "venue": "rodina",
       "ok": true,
-      "count": 132,
-      "fetched_at": "2027-01-02T06:18:25.838434+03:00",
+      "count": 126,
+      "fetched_at": "2027-01-02T13:30:08.966281+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 31,
-      "seconds": 47.866
+      "seconds": 50.144
     },
     {
       "venue": "avrora",
       "ok": true,
-      "count": 84,
-      "fetched_at": "2027-01-02T06:18:33.673972+03:00",
+      "count": 81,
+      "fetched_at": "2027-01-02T13:30:16.076782+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 8,
-      "seconds": 7.833
+      "seconds": 7.109
     },
     {
       "venue": "poravkino",
       "ok": true,
-      "count": 114,
-      "fetched_at": "2027-01-02T06:18:39.559018+03:00",
+      "count": 97,
+      "fetched_at": "2027-01-02T13:30:22.253811+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 5.885
+      "seconds": 6.177
     },
     {
       "venue": "lenfilm",
       "ok": true,
       "count": 34,
-      "fetched_at": "2027-01-02T06:18:47.127919+03:00",
+      "fetched_at": "2027-01-02T13:30:29.851108+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 9,
-      "seconds": 7.569
+      "seconds": 7.597
     },
     {
       "venue": "outcinema",
       "ok": true,
       "count": 5,
-      "fetched_at": "2027-01-02T06:18:48.095028+03:00",
+      "fetched_at": "2027-01-02T13:30:30.904587+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 1,
-      "seconds": 0.967
+      "seconds": 1.053
     },
     {
       "venue": "mirage",
       "ok": true,
-      "count": 78,
-      "fetched_at": "2027-01-02T06:18:57.061707+03:00",
+      "count": 71,
+      "fetched_at": "2027-01-02T13:30:38.821540+03:00",
       "stale": false,
       "suspicious": false,
       "error": null,
       "warning": null,
       "requests": 7,
-      "seconds": 8.967
+      "seconds": 7.917
     }
   ],
   "screenings": [
-    {
-      "venue": "poravkino",
-      "source_id": "46891",
-      "title": "Зима в Простоквашино",
-      "start": "2027-01-02T09:30:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Сарик Андреасян",
-        "original_title": "Зима в Простоквашино",
-        "duration_min": 105,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46888",
-      "title": "Три богатыря и гуси-лебеди",
-      "start": "2027-01-02T09:30:00+03:00",
-      "hall": "4",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Федор Дмитриев",
-        "original_title": "Три богатыря и Гуси-лебеди",
-        "duration_min": 90,
-        "age": 6,
-        "genres": [
-          "мультфильм",
-          "приключения",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46890",
-      "title": "Умка",
-      "start": "2027-01-02T09:30:00+03:00",
-      "hall": "2",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Максим Пешков",
-        "original_title": "Умка",
-        "duration_min": 115,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "семейный",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46889",
-      "title": "Хоттабыч",
-      "start": "2027-01-02T09:30:00+03:00",
-      "hall": "3",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Никита Власов",
-        "original_title": "Хоттабыч",
-        "duration_min": 110,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46893",
-      "title": "Волшебник Изумрудного города. Великий и Ужасный",
-      "start": "2027-01-02T09:40:00+03:00",
-      "hall": "1",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Игорь Волошин",
-        "original_title": "Волшебник Изумрудного города. Великий и Ужасный",
-        "duration_min": 120,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "семейный",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46892",
-      "title": "Чебурашка 3",
-      "start": "2027-01-02T09:40:00+03:00",
-      "hall": "Премьер",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Дмитрий Дьяченко",
-        "original_title": "Чебурашка 3",
-        "duration_min": 115,
-        "age": 6,
-        "genres": [
-          "комедия",
-          "семейный",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46894",
-      "title": "Дива",
-      "start": "2027-01-02T09:50:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 350,
-      "price_max": 350,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Анна Меликян",
-        "original_title": "Дива",
-        "duration_min": 130,
-        "age": 16,
-        "genres": [
-          "драма",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "11b8296208c6",
-      "title": "ХОТТАБЫЧ",
-      "start": "2027-01-02T10:00:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/hottabych-2026",
-      "source_url": "https://rodinakino.ru/?date=2027/01/02",
-      "extra": {
-        "year": 2026,
-        "age": "6+",
-        "duration_min": 99,
-        "synopsis": "Волька, непросто переживающий развод родителей, случайно освобождает заколдованного джинна Хоттабыча, который мечтает стать человеком и найти свою дочь. Их жизни неожиданно связываются одной «волей» — и теперь им вместе предстоит разобраться со своими желаниями, обрести настоящих друзей, сразиться с могущественным…",
-        "director": "Никита Власов",
-        "genres": [
-          "фэнтези",
-          "приключения"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "4cf847034bd5",
-      "title": "Новая эра",
-      "start": "2027-01-02T10:10:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/novaya-era-2026",
-      "source_url": "https://rodinakino.ru/?date=2027/01/02",
-      "extra": {
-        "year": 2026,
-        "age": "18+",
-        "duration_min": 114,
-        "synopsis": "Когда древнее пророчество предрекает падение царя Ирода, рождение младенца превращается в угрозу империи. Одержимый страхом потерять власть царь посылает войско на поиски ребёнка, способного изменить судьбу мира.",
-        "director": "Алехандро Гомес Монтеверде",
-        "genres": [
-          "драма"
-        ],
-        "country": "США, Марокко, Мексика"
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "f48fe4ecede9",
-      "title": "Чебурашка 3",
-      "start": "2027-01-02T10:10:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 250,
-      "price_max": 250,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/cheburashka-3-2026",
-      "source_url": "https://rodinakino.ru/?date=2027/01/02",
-      "extra": {
-        "year": 2026,
-        "age": "6+",
-        "duration_min": 107,
-        "synopsis": "Жизнь Чебурашки и его друзей меняется навсегда, когда в приморский город приезжают его настоящие родители, дедушка и старший брат. Пока ушастик знакомит родных со своим миром, Гена вновь обретает любовь, хотя был уверен, что в его возрасте это уже невозможно.",
-        "director": "Дмитрий Дьяченко",
-        "genres": [
-          "семейный",
-          "комедия",
-          "фэнтези"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
-    },
     {
       "venue": "domkino",
       "source_id": "ce10312d32e6",
@@ -399,31 +138,6 @@
       }
     },
     {
-      "venue": "poravkino",
-      "source_id": "46895",
-      "title": "Новая эра",
-      "start": "2027-01-02T10:25:00+03:00",
-      "hall": "VIP",
-      "price_min": 550,
-      "price_max": 550,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "США, Мексика, Марокко",
-        "director": "Алехандро Гомес Монтеверде",
-        "original_title": "Новая эра",
-        "duration_min": 120,
-        "age": 18,
-        "genres": [
-          "драма"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "050d805946f6",
       "title": "Плетёный муж",
@@ -448,31 +162,6 @@
           "мелодрама",
           "комедия"
         ]
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b2a47a440000048009a175d",
-      "title": "Чебурашка 3",
-      "start": "2027-01-02T10:40:00+03:00",
-      "hall": "Малый",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-02",
-      "extra": {
-        "release_id": 25323,
-        "year": 2026,
-        "duration_min": 107,
-        "age": "6+",
-        "genres": [
-          "семейная комедия"
-        ],
-        "country": "Россия",
-        "free_places": 38,
-        "online_sale": true
       }
     },
     {
@@ -526,327 +215,6 @@
       }
     },
     {
-      "venue": "mirage",
-      "source_id": "707a3471-2a59-452b-9d22-b57827c7bed2",
-      "title": "Умка",
-      "start": "2027-01-02T10:50:00+03:00",
-      "hall": "3",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/707a3471-2a59-452b-9d22-b57827c7bed2/",
-      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
-      "extra": {
-        "genres": [
-          "семейный",
-          "сказка",
-          "Умка х ВИГ"
-        ],
-        "age": "6+",
-        "price_raw": "800 ₽",
-        "film_id": 7748
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "35ae5937-6481-42d0-aa99-41101dfcf8a3",
-      "title": "Чебурашка 3",
-      "start": "2027-01-02T11:00:00+03:00",
-      "hall": "1",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/35ae5937-6481-42d0-aa99-41101dfcf8a3/",
-      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
-      "extra": {
-        "genres": [
-          "семейная комедия"
-        ],
-        "age": "6+",
-        "price_raw": "800 ₽ 2000 ₽ 4000 ₽ 6000 ₽",
-        "film_id": 7663
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "19e781df-60ff-4ade-bda9-c2524321dc3f",
-      "title": "Волшебник Изумрудного города. Великий и Ужасный",
-      "start": "2027-01-02T11:10:00+03:00",
-      "hall": "2",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/19e781df-60ff-4ade-bda9-c2524321dc3f/",
-      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
-      "extra": {
-        "genres": [
-          "фэнтези",
-          "семейный",
-          "Умка х ВИГ"
-        ],
-        "age": "6+",
-        "price_raw": "750 ₽ 800 ₽ 4000 ₽ 6000 ₽",
-        "film_id": 7725
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46896",
-      "title": "Ёлки 13",
-      "start": "2027-01-02T11:15:00+03:00",
-      "hall": "4",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Жора Крыжовников, Ольга Долматовская, Юрий Коробейников",
-        "original_title": "Ёлки 13",
-        "duration_min": 95,
-        "age": 12,
-        "genres": [
-          "комедия",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b2a46f040000088009a1064",
-      "title": "Волшебник Изумрудного города. Великий и Ужасный",
-      "start": "2027-01-02T11:20:00+03:00",
-      "hall": "Большой",
-      "price_min": 450,
-      "price_max": 600,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-02",
-      "extra": {
-        "release_id": 23805,
-        "year": 2026,
-        "duration_min": 110,
-        "age": "6+",
-        "genres": [
-          "фэнтези",
-          "семейный"
-        ],
-        "country": "Россия",
-        "free_places": 347,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "98e6ebc6-ed91-45a4-afb7-6ad2dd0960eb",
-      "title": "Зима в Простоквашино",
-      "start": "2027-01-02T11:20:00+03:00",
-      "hall": "6",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/98e6ebc6-ed91-45a4-afb7-6ad2dd0960eb/",
-      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
-      "extra": {
-        "genres": [
-          "приключения",
-          "семейный"
-        ],
-        "age": "6+",
-        "price_raw": "2250 ₽ 4500 ₽ 6750 ₽",
-        "film_id": 7734
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46897",
-      "title": "Зима в Простоквашино",
-      "start": "2027-01-02T11:30:00+03:00",
-      "hall": "Малый синий",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Сарик Андреасян",
-        "original_title": "Зима в Простоквашино",
-        "duration_min": 105,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "семейный"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46898",
-      "title": "Хоттабыч",
-      "start": "2027-01-02T11:35:00+03:00",
-      "hall": "3",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Никита Власов",
-        "original_title": "Хоттабыч",
-        "duration_min": 110,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "171e913b-a9b6-4bae-ba64-ea6ebd13c042",
-      "title": "Чебурашка 3",
-      "start": "2027-01-02T11:40:00+03:00",
-      "hall": "4",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/171e913b-a9b6-4bae-ba64-ea6ebd13c042/",
-      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
-      "extra": {
-        "genres": [
-          "семейная комедия"
-        ],
-        "age": "6+",
-        "price_raw": "4000 ₽ 6000 ₽",
-        "film_id": 7663
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46899",
-      "title": "Умка",
-      "start": "2027-01-02T11:40:00+03:00",
-      "hall": "2",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Максим Пешков",
-        "original_title": "Умка",
-        "duration_min": 115,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "семейный",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "404de4c75a25",
-      "title": "Чебурашка 3",
-      "start": "2027-01-02T11:45:00+03:00",
-      "hall": "Большой зал",
-      "price_min": 270,
-      "price_max": 270,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/cheburashka-3-2026",
-      "source_url": "https://rodinakino.ru/?date=2027/01/02",
-      "extra": {
-        "year": 2026,
-        "age": "6+",
-        "duration_min": 107,
-        "synopsis": "Жизнь Чебурашки и его друзей меняется навсегда, когда в приморский город приезжают его настоящие родители, дедушка и старший брат. Пока ушастик знакомит родных со своим миром, Гена вновь обретает любовь, хотя был уверен, что в его возрасте это уже невозможно.",
-        "director": "Дмитрий Дьяченко",
-        "genres": [
-          "семейный",
-          "комедия",
-          "фэнтези"
-        ],
-        "country": "Пушкинская карта, Россия"
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46900",
-      "title": "Чебурашка 3",
-      "start": "2027-01-02T11:55:00+03:00",
-      "hall": "Премьер",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Дмитрий Дьяченко",
-        "original_title": "Чебурашка 3",
-        "duration_min": 115,
-        "age": 6,
-        "genres": [
-          "комедия",
-          "семейный",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46901",
-      "title": "Волшебник Изумрудного города. Великий и Ужасный",
-      "start": "2027-01-02T12:00:00+03:00",
-      "hall": "1",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Игорь Волошин",
-        "original_title": "Волшебник Изумрудного города. Великий и Ужасный",
-        "duration_min": 120,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "семейный",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "domkino",
       "source_id": "13e238b19390",
       "title": "Взрослые под присмотром",
@@ -868,54 +236,6 @@
         "genres": [
           "драма"
         ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "7236646d-7dc6-4e9c-90e0-9f889781903f",
-      "title": "Волшебник Изумрудного города. Великий и Ужасный",
-      "start": "2027-01-02T12:10:00+03:00",
-      "hall": "5",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/7236646d-7dc6-4e9c-90e0-9f889781903f/",
-      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
-      "extra": {
-        "genres": [
-          "фэнтези",
-          "семейный",
-          "Умка х ВИГ"
-        ],
-        "age": "6+",
-        "price_raw": "2500 ₽ 5000 ₽",
-        "film_id": 7725
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "9c1d47b98a45",
-      "title": "ХОТТАБЫЧ",
-      "start": "2027-01-02T12:15:00+03:00",
-      "hall": "Малый 2 зал",
-      "price_min": 270,
-      "price_max": 270,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/hottabych-2026",
-      "source_url": "https://rodinakino.ru/?date=2027/01/02",
-      "extra": {
-        "year": 2026,
-        "age": "6+",
-        "duration_min": 99,
-        "synopsis": "Волька, непросто переживающий развод родителей, случайно освобождает заколдованного джинна Хоттабыча, который мечтает стать человеком и найти свою дочь. Их жизни неожиданно связываются одной «волей» — и теперь им вместе предстоит разобраться со своими желаниями, обрести настоящих друзей, сразиться с могущественным…",
-        "director": "Никита Власов",
-        "genres": [
-          "фэнтези",
-          "приключения"
-        ],
-        "country": "Пушкинская карта, Россия"
       }
     },
     {
@@ -942,80 +262,6 @@
           "ужасы",
           "комедия"
         ]
-      }
-    },
-    {
-      "venue": "mirage",
-      "source_id": "78e092e6-f3d8-a7b1-0a82-c6abd756d748",
-      "title": "Чебурашка 3",
-      "start": "2027-01-02T12:20:00+03:00",
-      "hall": "7",
-      "price_min": null,
-      "price_max": null,
-      "language": null,
-      "tags": [],
-      "url": "https://www.mirage.ru/ticket_new/78e092e6-f3d8-a7b1-0a82-c6abd756d748/",
-      "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
-      "extra": {
-        "genres": [
-          "семейная комедия"
-        ],
-        "age": "6+",
-        "price_raw": "75000 ₽",
-        "film_id": 7663
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46902",
-      "title": "Умка",
-      "start": "2027-01-02T12:20:00+03:00",
-      "hall": "Малый красный",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Максим Пешков",
-        "original_title": "Умка",
-        "duration_min": 115,
-        "age": 6,
-        "genres": [
-          "приключения",
-          "семейный",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "rodina",
-      "source_id": "c6ab2a56e83d",
-      "title": "Волшебник Изумрудного города. Великий и ужасный",
-      "start": "2027-01-02T12:20:00+03:00",
-      "hall": "Малый 1 зал",
-      "price_min": 270,
-      "price_max": 270,
-      "language": null,
-      "tags": [],
-      "url": "https://rodinakino.ru/events/volshebnik-izumrudnogo-goroda-velikij-i-uzhasnyj-2026",
-      "source_url": "https://rodinakino.ru/?date=2027/01/02",
-      "extra": {
-        "year": 2026,
-        "age": "6+",
-        "duration_min": 110,
-        "synopsis": "Ураганом занесенная в волшебный мир девочка Элли, её пес Тотошка и их друзья — Страшила, Железный Дровосек и Трусливый Лев — добрались до заветного Изумрудного города. Но долгожданная встреча с Гудвином преподносит сюрприз: Волшебник обещает исполнить их заветные желания, если они раздобудут для него колдовскую бурю…",
-        "director": "Игорь Волошин",
-        "genres": [
-          "фэнтези",
-          "приключения",
-          "семейный"
-        ],
-        "country": "Пушкинская карта, Россия"
       }
     },
     {
@@ -1093,86 +339,6 @@
       }
     },
     {
-      "venue": "poravkino",
-      "source_id": "46903",
-      "title": "Голодные игры: Рассвет Жатвы",
-      "start": "2027-01-02T12:45:00+03:00",
-      "hall": "VIP",
-      "price_min": 650,
-      "price_max": 650,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "США",
-        "director": "Фрэнсис Лоуренс",
-        "original_title": "Голодные игры: Рассвет жатвы",
-        "duration_min": 165,
-        "age": 18,
-        "genres": [
-          "боевик",
-          "триллер",
-          "фантастика"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
-      "venue": "avrora",
-      "source_id": "6b2a47cd3f0000b500c4ca45",
-      "title": "Зима в Простоквашино",
-      "start": "2027-01-02T12:50:00+03:00",
-      "hall": "Малый",
-      "price_min": 500,
-      "price_max": 500,
-      "language": null,
-      "tags": [],
-      "url": "https://avrora.spb.ru/",
-      "source_url": "https://kinokassa.kinoplan24.ru/api/v2/release/playbill?city_id=2&date=2027-01-02",
-      "extra": {
-        "release_id": 24847,
-        "year": 2026,
-        "duration_min": 95,
-        "age": "6+",
-        "genres": [
-          "семейный",
-          "приключения"
-        ],
-        "country": "Россия",
-        "free_places": 29,
-        "online_sale": true
-      }
-    },
-    {
-      "venue": "poravkino",
-      "source_id": "46904",
-      "title": "Чебурашка 3",
-      "start": "2027-01-02T13:05:00+03:00",
-      "hall": "4",
-      "price_min": 450,
-      "price_max": 450,
-      "language": null,
-      "tags": [],
-      "url": "https://poravkino.ru/",
-      "source_url": "https://poravkino.ru/api/schedule?date=2027-01-02",
-      "extra": {
-        "year": 2026,
-        "country": "Россия",
-        "director": "Дмитрий Дьяченко",
-        "original_title": "Чебурашка 3",
-        "duration_min": 115,
-        "age": 6,
-        "genres": [
-          "комедия",
-          "семейный",
-          "фэнтези"
-        ],
-        "is_pushkin": false
-      }
-    },
-    {
       "venue": "mirage",
       "source_id": "9f7a11d6-512b-46ef-93a8-f5ace0263ef3",
       "title": "Хоттабыч",
@@ -1237,7 +403,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 378,
+        "free_places": 340,
         "online_sale": true
       }
     },
@@ -1263,7 +429,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 106,
+        "free_places": 82,
         "online_sale": true
       }
     },
@@ -1837,7 +1003,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 240,
+        "free_places": 187,
         "online_sale": true
       }
     },
@@ -1961,7 +1127,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 184,
+        "free_places": 172,
         "online_sale": true
       }
     },
@@ -2308,7 +1474,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 22,
+        "free_places": 11,
         "online_sale": true
       }
     },
@@ -2534,7 +1700,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 312,
+        "free_places": 242,
         "online_sale": true
       }
     },
@@ -2584,7 +1750,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 70,
+        "free_places": 31,
         "online_sale": true
       }
     },
@@ -2880,7 +2046,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 4,
+        "free_places": 0,
         "online_sale": true
       }
     },
@@ -3178,7 +2344,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 412,
+        "free_places": 405,
         "online_sale": true
       }
     },
@@ -3232,7 +2398,7 @@
           "драма"
         ],
         "country": "США, Франция, Великобритания",
-        "free_places": 159,
+        "free_places": 157,
         "online_sale": true
       }
     },
@@ -3531,7 +2697,7 @@
           "музыка"
         ],
         "country": "Россия",
-        "free_places": 73,
+        "free_places": 68,
         "online_sale": true
       }
     },
@@ -3806,7 +2972,7 @@
     {
       "venue": "mirage",
       "source_id": "b337ec05-147a-4673-9d80-e03afdd79f49",
-      "title": "Волшебник Изумрудного города. Великий и Ужасный",
+      "title": "Голодные игры: Рассвет Жатвы",
       "start": "2027-01-02T22:00:00+03:00",
       "hall": "3",
       "price_min": null,
@@ -3817,13 +2983,13 @@
       "source_url": "https://www.mirage.ru/spb/schedule/02.01.2027/cinema/1/",
       "extra": {
         "genres": [
-          "фэнтези",
-          "семейный",
-          "Умка х ВИГ"
+          "триллер",
+          "приключения",
+          "фэнтези"
         ],
-        "age": "6+",
+        "age": "18+",
         "price_raw": "950 ₽",
-        "film_id": 7725
+        "film_id": 7662
       }
     },
     {
@@ -4610,7 +3776,7 @@
           "анимационное приключение"
         ],
         "country": "Япония",
-        "free_places": 142,
+        "free_places": 139,
         "online_sale": true
       }
     },
@@ -4705,7 +3871,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 420,
+        "free_places": 414,
         "online_sale": true
       }
     },
@@ -5103,7 +4269,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 83,
+        "free_places": 81,
         "online_sale": true
       }
     },
@@ -5349,7 +4515,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 398,
+        "free_places": 392,
         "online_sale": true
       }
     },
@@ -5373,7 +4539,7 @@
         "genres": [
           "сказка"
         ],
-        "free_places": 174,
+        "free_places": 172,
         "online_sale": true
       }
     },
@@ -5698,7 +4864,7 @@
           "исторический"
         ],
         "country": "Франция",
-        "free_places": 69,
+        "free_places": 67,
         "online_sale": true
       }
     },
@@ -5930,7 +5096,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 369,
+        "free_places": 357,
         "online_sale": true
       }
     },
@@ -6129,7 +5295,7 @@
           "криминал"
         ],
         "country": "США",
-        "free_places": 142,
+        "free_places": 138,
         "online_sale": true
       }
     },
@@ -6405,7 +5571,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 15,
+        "free_places": 0,
         "online_sale": true
       }
     },
@@ -6628,7 +5794,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 423,
+        "free_places": 419,
         "online_sale": true
       }
     },
@@ -6848,7 +6014,7 @@
           "спектакль"
         ],
         "country": "Россия",
-        "free_places": 185,
+        "free_places": 184,
         "online_sale": true
       }
     },
@@ -7246,7 +6412,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 421,
+        "free_places": 416,
         "online_sale": true
       }
     },
@@ -8370,7 +7536,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 430,
+        "free_places": 428,
         "online_sale": true
       }
     },
@@ -8395,7 +7561,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 182,
+        "free_places": 175,
         "online_sale": true
       }
     },
@@ -8497,7 +7663,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 88,
+        "free_places": 85,
         "online_sale": true
       }
     },
@@ -8522,7 +7688,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 410,
+        "free_places": 405,
         "online_sale": true
       }
     },
@@ -8755,7 +7921,7 @@
           "музыка"
         ],
         "country": "Россия",
-        "free_places": 90,
+        "free_places": 88,
         "online_sale": true
       }
     },
@@ -8831,7 +7997,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 422,
+        "free_places": 420,
         "online_sale": true
       }
     },
@@ -9011,7 +8177,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 415,
+        "free_places": 412,
         "online_sale": true
       }
     },
@@ -9088,7 +8254,7 @@
           "исторический"
         ],
         "country": "Франция",
-        "free_places": 104,
+        "free_places": 103,
         "online_sale": true
       }
     },
@@ -9469,7 +8635,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 428,
+        "free_places": 427,
         "online_sale": true
       }
     },
@@ -9567,7 +8733,7 @@
           "комедия"
         ],
         "country": "США",
-        "free_places": 63,
+        "free_places": 54,
         "online_sale": true
       }
     },
@@ -9618,7 +8784,7 @@
           "семейная комедия"
         ],
         "country": "Россия",
-        "free_places": 423,
+        "free_places": 421,
         "online_sale": true
       }
     },
@@ -9822,7 +8988,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 424,
+        "free_places": 421,
         "online_sale": true
       }
     },
@@ -9849,7 +9015,7 @@
           "анимационное приключение"
         ],
         "country": "Япония",
-        "free_places": 171,
+        "free_places": 169,
         "online_sale": true
       }
     },
@@ -9900,7 +9066,7 @@
           "театр в кино"
         ],
         "country": "Россия",
-        "free_places": 45,
+        "free_places": 41,
         "online_sale": true
       }
     },
@@ -10821,7 +9987,7 @@
           "сказка"
         ],
         "country": "Россия",
-        "free_places": 105,
+        "free_places": 103,
         "online_sale": true
       }
     },
@@ -11002,7 +10168,7 @@
           "фантастика"
         ],
         "country": "США",
-        "free_places": 179,
+        "free_places": 177,
         "online_sale": true
       }
     },
@@ -11030,7 +10196,7 @@
           "фантастика"
         ],
         "country": "США",
-        "free_places": 437,
+        "free_places": 436,
         "online_sale": true
       }
     },
@@ -11258,7 +10424,7 @@
           "фэнтези"
         ],
         "country": "Франция",
-        "free_places": 423,
+        "free_places": 421,
         "online_sale": true
       }
     },
@@ -11685,7 +10851,7 @@
           "семейный"
         ],
         "country": "Россия",
-        "free_places": 102,
+        "free_places": 99,
         "online_sale": true
       }
     },
@@ -11814,7 +10980,7 @@
           "фэнтези"
         ],
         "country": "Франция",
-        "free_places": 83,
+        "free_places": 75,
         "online_sale": true
       }
     },
@@ -11888,7 +11054,7 @@
           "литературно-авантюрная комедия"
         ],
         "country": "Россия",
-        "free_places": 55,
+        "free_places": 54,
         "online_sale": true
       }
     },
@@ -12552,7 +11718,7 @@
           "мелодрама"
         ],
         "country": "Италия, Франция",
-        "free_places": 172,
+        "free_places": 173,
         "online_sale": true
       }
     },
@@ -12753,7 +11919,7 @@
           "драма"
         ],
         "country": "Ирландия, Молдова, Казахстан",
-        "free_places": 192,
+        "free_places": 191,
         "online_sale": true
       }
     },
